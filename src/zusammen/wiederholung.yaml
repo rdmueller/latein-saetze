@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Adjektive der a- und o-Deklination wie bonus, bona, bonum."
+recap: latein/adjektive-a-o-deklination
+blocks:
+  - type: text
+    text: >-
+      In diesem Kapitel hängen Adjektive an Nomen. Dafür brauchst du die Formen der Adjektive. Prüf im Kopf: Ich kann
+      Adjektive der a- und o-Deklination wie bonus, bona, bonum bilden und dem passenden Substantiv zuordnen. Wenn
+      nicht: Im [Deklinationsbaukasten](https://rdmueller.github.io/latein-deklination/) kannst du es üben.
+  - type: table
+    caption: "bonus, bona, bonum (gut) im Singular"
+    header: [Fall, "männlich · weiblich · sächlich"]
+    rows:
+      - [Nominativ, "bonus · bona · bonum"]
+      - [Genitiv, "bonī · bonae · bonī"]
+      - [Dativ, "bonō · bonae · bonō"]
+      - [Akkusativ, "bonum · bonam · bonum"]
+      - [Ablativ, "bonō · bonā · bonō"]
+  - type: table
+    caption: "bonus, bona, bonum (gut) im Plural"
+    header: [Fall, "männlich · weiblich · sächlich"]
+    rows:
+      - [Nominativ, "bonī · bonae · bona"]
+      - [Genitiv, "bonōrum · bonārum · bonōrum"]
+      - [Dativ, "bonīs · bonīs · bonīs"]
+      - [Akkusativ, "bonōs · bonās · bona"]
+      - [Ablativ, "bonīs · bonīs · bonīs"]
+  - type: text
+    text: >-
+      Das Adjektiv nimmt Fall, Zahl und Geschlecht seines Nomens an. Männlich und sächlich gehen wie die o-Deklination,
+      weiblich wie die a-Deklination.
+  - type: multiple-choice
+    id: wdh2-alle
+    text: Welche Formen von bonus, bona, bonum können zu dōnum (Akkusativ Singular, sächlich) passen? Kreuze alle an.
+    options:
+      - text: bonum
+        correct: true
+        info: "bonum ist Nominativ oder Akkusativ Singular sächlich (und Akkusativ Singular männlich)."
+      - text: bonam
+        correct: false
+        info: "bonam ist Akkusativ Singular weiblich."
+      - text: bona
+        correct: false
+        info: "bona ist Nominativ Singular weiblich oder Nominativ/Akkusativ Plural sächlich, nicht Singular sächlich."
+    explanation: Zu dōnum (Akk. Sg. n.) passt nur bonum.

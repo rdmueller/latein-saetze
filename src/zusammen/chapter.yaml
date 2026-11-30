@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was zusammengehört
+summary: >-
+  Attribute hängen an anderen Bausteinen: erkennen, zu welchem Wort ein Attribut gehört, auch wenn es weit entfernt
+  steht. Dabei hilft die KNG-Regel.
+pages: [wiederholung, attribut]
