@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Hauptsatz und Nebensatz
+description: "Hauptsätze und Nebensätze an Konjunktionen und Subjunktionen unterscheiden; der Nebensatz dockt als ein Baustein an."
+competencies: [hauptsatz-und-nebensatz]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Steuermann erzählt
+    blocks:
+      - type: text
+        text: >-
+          Am Abend sitzen alle am Strand. Der Steuermann erzählt von der Fahrt. Seine Sätze sind länger als die Rufe am
+          Hafen: Oft steckt ein Satz in einem anderen.
+
+
+          Nach dieser Seite kannst du **Hauptsätze** und **Nebensätze** unterscheiden: an kleinen Bindewörtern am Anfang.
+          Du brauchst dazu alle Bausteine aus Kapitel 1 und 2.
+      - type: single-choice
+        id: hn-einstieg
+        text: "„Nautae timent, quod ventus magnus est.“ (Die Seeleute fürchten sich, weil der Wind stark ist.) Welcher Teil könnte allein als Satz stehen?"
+        options:
+          - text: Nautae timent.
+            correct: true
+            info: "„Die Seeleute fürchten sich.“ ist ein vollständiger Satz."
+          - text: quod ventus magnus est
+            correct: false
+            info: "„weil der Wind stark ist“ allein lässt dich fragen: Was ist denn deswegen? Der Teil braucht einen anderen Satz."
+          - text: beide Teile gleich gut
+            correct: false
+            info: "Der Teil mit quod („weil“) hängt vom anderen Teil ab. Allein ist er unvollständig."
+        explanation: >-
+          „Nautae timent“ kann allein stehen. „quod ventus magnus est“ beginnt mit quod „weil“ und braucht den ersten
+          Teil.
+  - type: section
+    id: satzbild
+    title: Ein Satz als Baustein
+    blocks:
+      - type: text
+        text: >-
+          Ein **Hauptsatz** kann allein stehen. Ein **Nebensatz** kann es nicht: Er beginnt mit einer **Subjunktion**
+          (einem unterordnenden Bindewort) wie quod „weil“ oder postquam „nachdem“ und endet meist mit seinem
+          Prädikat. Der Nebensatz ist ein ganzer Satz mit eigenem Kern und eigenen Bausteinen. Im Hauptsatz dockt er
+          als **ein** Baustein an: Hier antwortet er auf „Warum?“.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Titus
+              rolle: subjekt
+            - text: gaudet
+              rolle: praedikat
+            - text: quod nāvis adest
+              rolle: adverbiale
+              frage: Warum?
+              nebensatz:
+                - text: quod
+                  rolle: subjunktion
+                - text: nāvis
+                  rolle: subjekt
+                - text: adest
+                  rolle: praedikat
+          deutsch: Titus freut sich, weil das Schiff da ist.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Titus gaudet, quod nāvis adest.“ (Titus freut sich, weil das Schiff da ist.): Kern des
+          Hauptsatzes ist gaudet, daran docken an: Titus (Subjekt) und der ganze Nebensatz „quod nāvis adest“ (Warum?).
+          Der Nebensatz hat einen eigenen Kern adest mit dem Subjekt nāvis; er beginnt mit der Subjunktion quod.
+      - type: text
+        text: >-
+          Bei der **Einrückmethode** schreibst du den Hauptsatz links und rückst den Nebensatz eine Stufe ein. So siehst
+          du sofort, was wovon abhängt. Steht der Nebensatz mitten im Hauptsatz, wird der Hauptsatz danach links
+          weitergeschrieben.
+      - type: table
+        caption: Einrückmethode
+        header: [Ebene, Satzteil]
+        rows:
+          - [Hauptsatz, "Titus gaudet,"]
+          - ["→ Nebensatz", "quod nāvis adest."]
+      - type: text
+        text: >-
+          Eine **Konjunktion** (ein beiordnendes Bindewort) wie et „und“, sed „aber“ oder nam „denn“ verbindet dagegen
+          gleichrangige Teile: Nach et, sed und nam kann ein Hauptsatz folgen. „Nauta clāmat et pater venit.“ – Der
+          Seemann ruft, und der Vater kommt: zwei Hauptsätze.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Achte auf das Bindewort am Anfang: Subjunktion → Nebensatz, eine Stufe eingerückt. Konjunktion →
+              gleichrangig, oft ein weiterer Hauptsatz. Ein Nebensatz hat immer ein eigenes Prädikat.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: qu wie „kw“ (quod wie „kwod“), au wie im Deutschen. Bei Verben steht hier auch die
+          Perfektform, weil die Erzählung in der Vergangenheit spielt.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: quod
+            source: weil
+          - target: postquam
+            source: nachdem
+          - target: sed
+            source: aber
+          - target: nam
+            source: denn
+          - target: gaudēre, gaudeō
+            source: sich freuen
+          - target: parāre, parō, parāvī
+            source: vorbereiten
+          - target: servāre, servō, servāvī
+            source: retten
+          - target: nāvigāre, nāvigō, nāvigāvī
+            source: segeln
+          - target: esse, sum, fuī
+            source: sein
+          - target: eōs
+            source: sie (Akkusativ Plural, männlich)
+          - target: portāre, portō, portāvī
+            source: tragen
+          - target: clāmāre, clāmō, clāmāvī
+            source: (laut) rufen, schreien
+          - target: laudāre, laudō, laudāvī
+            source: loben
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: hn-signal
+        text: Subjunktion oder Konjunktion? Ordne jedem Bindewort seine Art und Bedeutung zu.
+        pairs:
+          - left: quod
+            right: Subjunktion – weil
+          - left: et
+            right: Konjunktion – und
+          - left: postquam
+            right: Subjunktion – nachdem
+          - left: sed
+            right: Konjunktion – aber
+          - left: nam
+            right: Konjunktion – denn
+        explanation: >-
+          quod und postquam leiten einen Nebensatz ein (Subjunktionen). et, sed und nam verbinden gleichrangige Teile
+          (Konjunktionen).
+      - type: vue-component
+        component: Satzglieder
+        id: hn-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Puerī rīdent,
+                  loesung: hs
+                - text: quod nauta cantat
+                  loesung: ns
+              falsch:
+                - gruppe: 1
+                  wahl: hs
+                  message: "Dieser Teil beginnt mit einer Subjunktion (weil). Er kann nicht allein stehen: Nebensatz."
+                - gruppe: 0
+                  wahl: ns
+                  message: "Dieser Teil hat kein Bindewort am Anfang und kann allein stehen: Hauptsatz."
+              regel: "Subjunktion am Anfang → Nebensatz. Kann der Teil allein stehen → Hauptsatz."
+              deutsch: Die Jungen lachen, weil der Seemann singt.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Postquam pater nāvem parāvit,
+                  loesung: ns
+                - text: nautae nāvigāvērunt
+                  loesung: hs
+              falsch:
+                - gruppe: 0
+                  wahl: hs
+                  message: "Auch ein Teil am Satzanfang kann ein Nebensatz sein. Er beginnt mit einer Subjunktion (nachdem)."
+              regel: "Der Nebensatz kann vor dem Hauptsatz stehen. Entscheidend ist das Bindewort, nicht die Stelle."
+              deutsch: Nachdem der Vater das Schiff vorbereitet hatte, segelten die Seeleute.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Claudia cantat
+                  loesung: hs
+                - text: et Titus rīdet
+                  loesung: hs
+              falsch:
+                - gruppe: 1
+                  wahl: ns
+                  message: "et ist eine Konjunktion: Es verbindet Gleichrangiges. „Titus rīdet“ kann allein stehen."
+              regel: "Konjunktionen wie et, sed, nam verbinden gleichrangige Sätze: zwei Hauptsätze."
+              deutsch: Claudia singt, und Titus lacht.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Gubernātor timet,
+                  loesung: hs
+                - text: quod ventus magnus est,
+                  loesung: ns
+                - text: sed nautae labōrant
+                  loesung: hs
+              falsch:
+                - gruppe: 2
+                  wahl: ns
+                  message: "sed ist eine Konjunktion (aber), keine Subjunktion. Der Teil kann allein stehen."
+                - gruppe: 1
+                  wahl: hs
+                  message: "Dieser Teil beginnt mit einer Subjunktion (weil): Nebensatz."
+              regel: "Prüf jeden Teil: Subjunktion → Nebensatz; Konjunktion oder kein Bindewort → Hauptsatz."
+              deutsch: Der Steuermann fürchtet sich, weil der Wind stark ist, aber die Seeleute arbeiten.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Nautae,
+                  loesung: hs
+                - text: postquam nāvem servāvērunt,
+                  loesung: ns
+                - text: fessī erant
+                  loesung: hs
+              falsch:
+                - gruppe: 0
+                  wahl: ns
+                  message: "Ein Nebensatz kann mitten im Hauptsatz stehen. Dieser Teil gehört zum Hauptsatz: Er hat dessen Subjekt."
+                - gruppe: 2
+                  wahl: ns
+                  message: "Nach dem Nebensatz geht der Hauptsatz weiter: Hier steht sein Prädikat."
+              regel: "Ein Nebensatz kann den Hauptsatz unterbrechen. Danach geht der Hauptsatz weiter."
+              deutsch: Nachdem die Seeleute das Schiff gerettet hatten, waren sie müde.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Claudia gaudet,
+                  loesung: hs
+                - text: nam pater adest
+                  loesung: hs
+              falsch:
+                - gruppe: 1
+                  wahl: ns
+                  message: "nam (denn) ist eine Konjunktion. Wie im Deutschen nach „denn“ folgt ein Hauptsatz."
+              regel: "nam „denn“ verbindet zwei Hauptsätze, quod „weil“ leitet einen Nebensatz ein."
+              deutsch: Claudia freut sich, denn der Vater ist da.
+        examples:
+          accepted:
+            - { answer: { wahl: [hs, ns] }, seed: 1 }
+            - { answer: { wahl: [hs, ns, hs] }, seed: 5 }
+          rejected:
+            - { answer: { wahl: [hs, hs] }, seed: 1 }
+            - { answer: { wahl: [ns, ns, hs] }, seed: 5 }
+      - type: single-choice
+        id: hn-ende
+        text: "„Postquam nautae cistās portāvērunt, gubernātor clāmāvit.“ Wo endet der Nebensatz?"
+        options:
+          - text: nach nautae
+            correct: false
+            info: "nautae ist das Subjekt des Nebensatzes. Ein Nebensatz braucht noch sein Prädikat."
+          - text: nach portāvērunt
+            correct: true
+            info: "portāvērunt ist das Prädikat des Nebensatzes; danach beginnt der Hauptsatz."
+          - text: nach clāmāvit
+            correct: false
+            info: "clāmāvit ist das Prädikat des Hauptsatzes: Der Steuermann rief."
+        explanation: >-
+          Der Nebensatz „postquam nautae cistās portāvērunt“ endet mit seinem Prädikat. Dann folgt der Hauptsatz
+          „gubernātor clāmāvit“.
+      - type: true-false
+        id: hn-wahr
+        text: Ein Nebensatz kann allein stehen.
+        answer: false
+        hint: "Denk an einen Teil, der mit „weil“ beginnt."
+        explanation: >-
+          Ein Nebensatz hängt von einem Hauptsatz ab und dockt dort als Baustein an. Allein ist er unvollständig.
+      - type: language-task
+        id: hn-uebersetzen
+        task: "Was der Steuermann erzählt: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Claudia gaudet, quod pater adest.
+            source: Claudia freut sich, weil (der|ihr) Vater da ist.
+            mistakes:
+              - answer: Claudia freut sich, denn der Vater ist da.
+                message: "quod heißt „weil“ und leitet einen Nebensatz ein; „denn“ hieße nam."
+          - target: Postquam nautae cistās portāvērunt, pater eōs laudāvit.
+            source: Nachdem die Seeleute die Kisten getragen hatten, lobte (der Vater sie|sie der Vater).
+            mistakes:
+              - answer: Nachdem die Seeleute die Kisten trugen, lobte der Vater sie.
+                message: "Was im Nebensatz mit postquam steht, geschah vorher. Im Deutschen nimmst du dafür das Plusquamperfekt: getragen hatten."
+          - target: Ventus magnus erat, sed nautae nāvigāvērunt.
+            source: Der Wind war stark, aber die Seeleute segelten.
+            accepted: [Der Wind war groß, aber die Seeleute segelten.]
+            mistakes:
+              - answer: Der Wind war stark, weil die Seeleute segelten.
+                message: "sed heißt „aber“: eine Konjunktion, zwei Hauptsätze."
+        explanation: Übersetze den Hauptsatz und den Nebensatz jeweils mit ihrem eigenen Prädikat.
+      - type: text
+        text: >-
+          „Dann kam der Sturm“, sagt der Steuermann. Auf der nächsten Seite lernst du weitere Subjunktionen kennen und
+          bestimmst, was ein Nebensatz angibt: eine Zeit, einen Grund oder einen Gegengrund.
