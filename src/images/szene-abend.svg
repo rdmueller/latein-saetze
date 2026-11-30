@@ -52,7 +52,7 @@
   <rect y="150" width="640" height="90" fill="#2c5a80"/>
   <path d="M0 240 L640 240 L640 360 L0 360 Z" fill="#cdb98a"/>
   <path d="M300 280 L320 240 L340 280 Z" fill="#f08a24" stroke="#333" stroke-width="2"/>
-  <use href="#steuermann" transform="translate(370,100) scale(.95)"/>
+  <use href="#steuermann" transform="translate(340,95) scale(.92)"/>
   <use href="#vater" transform="translate(60,100) scale(.95)"/>
   <use href="#claudia" transform="translate(180,150) scale(.8)"/>
   <use href="#titus" transform="translate(500,150) scale(.8)"/>
