@@ -366,12 +366,13 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Bausteine Satzbild und Satzglieder (Vue, Logik, Tests) mit src/data/rollen.yaml bauen; Musterseite praedikat/subjekt-und-praedikat komplett mit Einstieg, Satzbild, Wörtern und mindestens 5 Übungen; zeigt das wachsende Satzbild und den Übungsbaustein im Modus rolle
+- [x] Bausteine Satzbild und Satzglieder (Vue, Logik, Tests) mit src/data/rollen.yaml bauen; Musterseite praedikat/subjekt-und-praedikat komplett mit Einstieg, Satzbild, Wörtern und mindestens 5 Übungen; zeigt das wachsende Satzbild und den Übungsbaustein im Modus rolle
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite praedikat/das-brauchst-du (Wiederholung personalendungen, kasus-numerus-genus, esse-und-posse, imperativ) mit einer Übung
+      Creator: Musterseite subjekt-und-praedikat: Ja, freigegeben – die übrigen Seiten nach diesem Muster. Präpositionalausdruck ist adverbiale Bestimmung, kein Objekt; Dativobjekt mit dare/dīcere/mōnstrāre; Prädikatsnomen auch mit Adjektiv, nur einfache Fälle; Kap. 3 cum nur Präposition, quod nur weil, dum mit Präsens kurz erklärt.
+- [x] Seite praedikat/das-brauchst-du (Wiederholung personalendungen, kasus-numerus-genus, esse-und-posse, imperativ) mit einer Übung
 - [ ] Seite praedikat/objekte: Satzbild mit Akk.- und Dat.-Objekt, Übungen
 - [ ] Seite praedikat/adverbiale-bestimmung: Satzbild mit Wo/Wann/Wie/Warum, drei Gestalten, Übungen
 - [ ] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
