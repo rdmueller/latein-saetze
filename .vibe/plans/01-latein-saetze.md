@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -124,14 +124,16 @@ Relativsatz (Satzmodell, das an einem Wort hängt) und Prädikativum (Baustein m
 - hauptsatz-und-nebensatz: Subjunktion öffnet einen Nebensatz, der mit seinem Prädikat endet; Konjunktion (et, sed,
   nam) verbindet gleichrangige Sätze. Einrückmethode. Fehler: et als Nebensatzsignal; Nebensatz ohne Prädikat.
 - adverbialsaetze-indikativ: Subjunktion → Sinnrichtung (temporal, kausal, konzessiv) → Frage Wann? Warum? Trotz
-  wessen? Fehler: dum = „solange“/„bis“ in allen Fällen; quamquam „weil“; cum immer „mit“ (Präposition!).
+  wessen? Fehler: quamquam „weil“; postquam als Präposition „nach“. dum „während“ meist mit Präsens, auch wenn der
+  Hauptsatz im Perfekt steht; dann übersetzt man mit Präteritum – kurz erklärt, nicht abgefragt (Creator). quod nur
+  „weil“, nie doppeldeutig (Relativpronomen erst Kap. 4).
 - konditionalsaetze: sī „wenn, falls“, nisi „wenn nicht“; beide Teile Indikativ = Realis. Fehler: sī mit „ob“
   übersetzen; nisi als „nicht“ allein.
 
 **Umfang:** Drin: Satzglieder (Subjekt, Prädikat, Akk.-/Dat.-Objekt, adverbiale Bestimmung, Prädikatsnomen),
 Satzarten (Aussage, Frage mit Fragewort, Aufforderung), Attribut (Adjektiv, Possessivpronomen), KNG über Abstand und
-über Deklinationen, Haupt- und Nebensatz, Adverbialsätze im Indikativ (postquam, dum, quod, quia, quamquam, cum + Ind.),
-Konditionalsatz Realis (sī, nisi). Draußen: Funktionen der Fälle (#533, auch Genitivattribut als eigene Kompetenz),
+über Deklinationen, Haupt- und Nebensatz, Adverbialsätze im Indikativ (postquam, dum, quod, quia, quamquam),
+Konditionalsatz Realis (sī, nisi). cum nur als Präposition (Creator). Draußen: Funktionen der Fälle (#533, auch Genitivattribut als eigene Kompetenz),
 AcI/Partizipien/nd-Formen (#534), Konjunktiv-Nebensätze und cum + Konj. (#536), Satzbild als Übersetzungsverfahren
 (#537), Fragepartikeln -ne/nōnne/num (Kap. 4). Wörter: nur die Wortlisten der Schwester-Apps (Verben: Präsens,
 Imperfekt, v/u-Perfekt, esse, posse; Nomen: a-, o-, 3. Deklination ohne i-Stämme im Gen. Pl.; Pronomen: ego, tū,
@@ -191,9 +193,10 @@ verlinken die Apps direkt.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Satzbild in HTML/CSS und Baustein Satzglieder mit drei Modi gut begründet; Linien mit Farbe und Art: ja. Geschichte Ostia (Claudia 11, Titus 12, Händler-Vater ohne Namen): ja, als erfunden gekennzeichnet. Vorgegebene Wortgruppen: ja, Gruppengrenzen dürfen nichts verraten. cum nur als Präposition; dum mit Präsens kurz erklären; quod nur weil; nur v/u-Perfekte. Nächster Halt: Musterseite subjekt-und-praedikat.
 
 ### Answers
 
@@ -219,6 +222,10 @@ Aus dem Bauauftrag des Creators (Nachricht an den Builder, lernapps/apps#532):
 - Finding the app: (guess) „Latein Satzglieder bestimmen“, „Satzlehre Latein“, „KNG-Kongruenz“, „Nebensätze
   Latein“, „Einrückmethode“, „Satzbild“.
 
+**Creator-Antworten zum Plan (Checkpoint a):** Geschichte Ostia ja (erfunden gekennzeichnet); vorgegebene
+Wortgruppen ja, aber Gruppengrenzen verraten nichts (bei `andocken` Attribut und Bezugswort nicht immer in einer
+Gruppe); cum nur als Präposition; dum + Präsens nur erklären; quod nur „weil“; nur v/u-Perfekte.
+
 ## Plan
 
 <!--
@@ -228,20 +235,21 @@ Aus dem Bauauftrag des Creators (Nachricht an den Builder, lernapps/apps#532):
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan freigegeben (Creator-Antworten #532, siehe oben).
 
 ### Content method
 
@@ -347,7 +355,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -358,11 +366,24 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Bausteine Satzbild und Satzglieder (Vue, Logik, Tests) mit src/data/rollen.yaml bauen; Musterseite praedikat/subjekt-und-praedikat komplett mit Einstieg, Satzbild, Wörtern und mindestens 5 Übungen; zeigt das wachsende Satzbild und den Übungsbaustein im Modus rolle
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite praedikat/das-brauchst-du (Wiederholung personalendungen, kasus-numerus-genus, esse-und-posse, imperativ) mit einer Übung
+- [ ] Seite praedikat/objekte: Satzbild mit Akk.- und Dat.-Objekt, Übungen
+- [ ] Seite praedikat/adverbiale-bestimmung: Satzbild mit Wo/Wann/Wie/Warum, drei Gestalten, Übungen
+- [ ] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
+- [ ] Seite praedikat/satzarten: Satzarten, Fragewort als Satzglied, Rückblick Satzbild Kapitel 1
+- [ ] Kapitel zusammen: Wiederholung adjektive-a-o-deklination und Seite attribut (Modus andocken)
+- [ ] Seite zusammen/kng-kongruenz: KNG über Abstand und Deklinationen, Rückblick Satzbild Kapitel 2
+- [ ] Seite satz-im-satz/hauptsatz-und-nebensatz: Einrückmethode, Modus ebene, Nebensatz als Baustein
+- [ ] Seite satz-im-satz/adverbialsaetze-indikativ: postquam, dum, quod, quia, quamquam mit Sinnrichtung
+- [ ] Seite satz-im-satz/konditionalsaetze: sī und nisi (Realis), Rückblick Satzbild Kapitel 3
+- [ ] Szenenbilder je Kapitel (Hafen, Ausladen, Seemann erzählt) zeichnen und einbinden
+- [ ] Fachprüfung (Latein-Lehrkraft) der ganzen App als eigener Sub-Agent, Befunde beheben
+<!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
