@@ -374,7 +374,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
       Creator: Musterseite subjekt-und-praedikat: Ja, freigegeben – die übrigen Seiten nach diesem Muster. Präpositionalausdruck ist adverbiale Bestimmung, kein Objekt; Dativobjekt mit dare/dīcere/mōnstrāre; Prädikatsnomen auch mit Adjektiv, nur einfache Fälle; Kap. 3 cum nur Präposition, quod nur weil, dum mit Präsens kurz erklärt.
 - [x] Seite praedikat/das-brauchst-du (Wiederholung personalendungen, kasus-numerus-genus, esse-und-posse, imperativ) mit einer Übung
 - [x] Seite praedikat/objekte: Satzbild mit Akk.- und Dat.-Objekt, Übungen
-- [ ] Seite praedikat/adverbiale-bestimmung: Satzbild mit Wo/Wann/Wie/Warum, drei Gestalten, Übungen
+- [x] Seite praedikat/adverbiale-bestimmung: Satzbild mit Wo/Wann/Wie/Warum, drei Gestalten, Übungen
 - [ ] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
 - [ ] Seite praedikat/satzarten: Satzarten, Fragewort als Satzglied, Rückblick Satzbild Kapitel 1
 - [ ] Kapitel zusammen: Wiederholung adjektive-a-o-deklination und Seite attribut (Modus andocken)

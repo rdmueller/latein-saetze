@@ -363,14 +363,22 @@ blocks:
         explanation: >-
           Dativ Singular: a-Deklination -ae, o-Deklination -ō, 3. Deklination -ī. Ob eine Form im Satz wirklich Dativ
           ist, zeigt die Frage „Wem?“.
-      - type: true-false
-        id: obj-wahr
-        text: "In „Puerī patrī respondent.“ ist puerī das Dativobjekt."
-        answer: false
-        hint: "Welches Wort passt als Nominativ Plural zu respondent (-nt)? Und wie endet der Dativ der 3. Deklination?"
+      - type: single-choice
+        id: obj-dativ
+        text: "„Puerī patrī respondent.“ Welches Wort ist das Dativobjekt?"
+        options:
+          - text: puerī
+            correct: false
+            info: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es Nominativ Plural und passt zu respondent (-nt): das Subjekt."
+          - text: patrī
+            correct: true
+            info: "patrī ist der Dativ der 3. Deklination (-ī): Wem antworten sie?"
+          - text: respondent
+            correct: false
+            info: "respondent ist ein Verb mit Personalendung: das Prädikat."
         explanation: >-
-          puerī ist Nominativ Plural und das Subjekt (passt zu -nt). patrī ist der Dativ der 3. Deklination: Die Jungen
-          antworten dem Vater.
+          Die Jungen antworten dem Vater. Gleiche Endung -ī, verschiedene Fälle: In der o-Deklination ist -ī Nom. Pl.
+          oder Gen. Sg., in der 3. Deklination Dativ Singular.
       - type: language-task
         id: obj-uebersetzen
         task: "Am Strand: Übersetze ins Deutsche."

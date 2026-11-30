@@ -1,0 +1,358 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adverbiale Bestimmung
+description: "Bausteine für Ort, Zeit, Art und Weise und Grund: adverbiale Bestimmungen erkennen und ihre Sinnrichtung angeben."
+competencies: [adverbiale-bestimmung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wann kommt das Schiff?
+    blocks:
+      - type: text
+        text: >-
+          Claudia fragt den Seemann, wann das Schiff ihres Vaters kommt. Er antwortet auf Latein.
+
+
+          Nach dieser Seite kannst du die Bausteine finden, die sagen, wo, wann, wie oder warum etwas geschieht: die
+          **adverbialen Bestimmungen**. Auf der Seite davor hast du die Objekte kennengelernt.
+      - type: single-choice
+        id: adv-einstieg
+        text: "Der Seemann sagt: „Crās nāvis ad lītus venit.“ (venit: es kommt) Welches Wort sagt, wann das Schiff kommt?"
+        options:
+          - text: nāvis
+            correct: false
+            info: "nāvis ist das Subjekt: Wer oder was kommt? Das Schiff."
+          - text: ad lītus
+            correct: false
+            info: "ad lītus antwortet auf „Wohin?“: an den Strand. Das ist ein Ort, keine Zeit."
+          - text: crās
+            correct: true
+            info: "crās heißt „morgen“ und antwortet auf „Wann?“."
+        explanation: >-
+          crās (morgen) sagt, wann das Schiff kommt; ad lītus sagt, wohin. Beide docken am Prädikat venit an.
+  - type: section
+    id: satzbild
+    title: Wo? Wann? Wie? Warum?
+    blocks:
+      - type: text
+        text: >-
+          Eine **adverbiale Bestimmung** (Umstandsbestimmung) sagt, unter welchen Umständen etwas geschieht: wo, wohin,
+          wann, wie oder warum. Sie dockt am Prädikat an wie ein Objekt. Anders als ein Objekt kannst du sie meist
+          weglassen, ohne dass der Satz unvollständig wird. Im Satzbild ist sie orange und strichpunktiert unterstrichen;
+          oben im Baustein steht ihre Frage.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Hodiē
+              rolle: adverbiale
+              frage: Wann?
+            - text: nauta
+              rolle: subjekt
+            - text: in forō
+              rolle: adverbiale
+              frage: Wo?
+            - text: clāmat
+              rolle: praedikat
+          deutsch: Heute ruft der Seemann auf dem Marktplatz.
+          texte:
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Hodiē nauta in forō clāmat.“ (Heute ruft der Seemann auf dem Marktplatz.): Kern ist das
+          Prädikat clāmat. Am Kern docken an: hodiē (adverbiale Bestimmung, Wann?), nauta (Subjekt, Wer oder was?) und
+          in forō (adverbiale Bestimmung, Wo?).
+      - type: text
+        text: >-
+          Eine adverbiale Bestimmung kann drei Gestalten haben. Am häufigsten ist ein **Präpositionalausdruck**:
+          eine Präposition mit einem Nomen, zusammen ein Baustein. Dazu kommen **Adverbien** wie hodiē und manchmal ein
+          Nomen **ohne Präposition**, zum Beispiel der Ablativ nocte „in der Nacht“. Was die Fälle dabei leisten,
+          lernst du später.
+      - type: table
+        caption: Drei Gestalten der adverbialen Bestimmung
+        header: [Gestalt, Beispiel]
+        rows:
+          - [Präpositionalausdruck, "in forō – auf dem Marktplatz"]
+          - [Adverb, "hodiē – heute"]
+          - [Nomen ohne Präposition, "nocte – in der Nacht"]
+      - type: table
+        caption: Die Frage zeigt die Sinnrichtung
+        header: [Frage, Sinnrichtung]
+        rows:
+          - ["Wo? Wohin? Woher?", Ort]
+          - ["Wann? Wie lange? Wie oft?", Zeit]
+          - ["Wie?", Art und Weise]
+          - ["Warum?", Grund]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Ein Präpositionalausdruck ist ein Baustein, kein Objekt, auch wenn darin ein Akkusativ steht: in vīllam
+              „in das Landhaus“ antwortet auf „Wohin?“, nicht auf „Wen oder was?“. Frag immer zuerst nach der
+              Präposition.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k (crās wie „kraas“), ae wie „ai“. Ein Präpositionalausdruck steht hier als Ganzes mit
+          seiner Bedeutung.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: crās
+            source: morgen
+          - target: diū
+            source: lange
+          - target: saepe
+            source: oft
+          - target: statim
+            source: sofort
+          - target: subitō
+            source: plötzlich
+          - target: libenter
+            source: gern
+          - target: in lītore
+            source: am Strand
+          - target: ad lītus
+            source: an den Strand
+          - target: propter ventum
+            source: wegen des Windes
+          - target: propter tempestātem
+            source: wegen des Sturms
+          - target: nōn
+            source: nicht
+          - target: lūdere, lūdō
+            source: spielen
+          - target: currere, currō
+            source: laufen
+          - target: nāvigāre, nāvigō
+            source: segeln
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: adv-fragen
+        text: Welche Frage beantwortet die adverbiale Bestimmung? Ordne zu.
+        pairs:
+          - left: crās
+            right: "Wann? – Zeit"
+          - left: in lītore
+            right: "Wo? – Ort"
+          - left: propter ventum
+            right: "Warum? – Grund"
+          - left: libenter
+            right: "Wie? – Art und Weise"
+          - left: ad lītus
+            right: "Wohin? – Ort"
+        explanation: >-
+          crās (morgen) gibt die Zeit an, in lītore (am Strand) und ad lītus (an den Strand) den Ort, propter ventum
+          (wegen des Windes) den Grund, libenter (gern) die Art und Weise.
+      - type: vue-component
+        component: Satzglieder
+        id: adv-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Crās
+                  loesung: adverbiale
+                - text: pater
+                  loesung: subjekt
+                - text: nāvem
+                  loesung: akkobjekt
+                - text: exspectat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Ein Adverb wie hodiē hat keine Kasusendung und kann nicht Subjekt sein. Frag: Wann?"
+              regel: "Frag das Prädikat: Wer oder was? Wen oder was? Wann?"
+              deutsch: Morgen erwartet der Vater das Schiff.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Ad lītus
+                  loesung: adverbiale
+                - text: Claudia
+                  loesung: subjekt
+                - text: amīcum
+                  loesung: akkobjekt
+                - text: vocat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: akkobjekt
+                  message: "Hier steht eine Präposition davor. Ein Präpositionalausdruck ist eine adverbiale Bestimmung, wie in vīllam „in das Landhaus“. Frag: Wohin?"
+                - gruppe: 2
+                  wahl: adverbiale
+                  message: "Hier steht keine Präposition: -um ist Akkusativ der o-Deklination. Frag: Wen oder was ruft sie?"
+              regel: "Erst nach Präpositionen schauen: Präposition + Nomen ist ein Baustein für Ort, Zeit oder Grund."
+              deutsch: Claudia ruft den Freund an den Strand.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: In lītore
+                  loesung: adverbiale
+                - text: puerī
+                  loesung: subjekt
+                - text: diū
+                  loesung: adverbiale
+                - text: lūdunt
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: datobjekt
+                  message: "-ī ist in der o-Deklination Nom. Pl. oder Gen. Sg., kein Dativ. lūdunt hat -nt und braucht ein Subjekt im Plural."
+                - gruppe: 2
+                  wahl: akkobjekt
+                  message: "Ein Adverb hat keine Kasusendung. Frag: Wie lange?"
+              regel: "Ein Satz kann mehrere adverbiale Bestimmungen haben. Frag: Wo? Wann? Wie lange?"
+              deutsch: Die Jungen spielen lange am Strand.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Servus
+                  loesung: subjekt
+                - text: mercātōrī
+                  loesung: datobjekt
+                - text: statim
+                  loesung: adverbiale
+                - text: respondet
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: adverbiale
+                  message: "Hier steht keine Präposition: -ī ist der Dativ der 3. Deklination, wie patrī. Frag: Wem antwortet er?"
+              regel: "Frag das Prädikat: Wem antwortet er? Wann antwortet er?"
+              deutsch: Der Sklave antwortet dem Händler sofort.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Propter tempestātem
+                  loesung: adverbiale
+                - text: nautās
+                  loesung: akkobjekt
+                - text: exspectāmus
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              subjektFrage: true
+              steckt: "steckt in -mus: wir"
+              falsch:
+                - gruppe: 0
+                  wahl: akkobjekt
+                  message: "Vor dem Akkusativ steht eine Präposition. Präposition + Nomen ist ein Baustein, kein Objekt. Frag: Warum?"
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-ās ist Akkusativ Plural der a-Deklination, wie puellās. Das Subjekt steht im Nominativ."
+              regel: "Präpositionalausdruck = adverbiale Bestimmung; Akkusativ ohne Präposition = Akkusativobjekt."
+              deutsch: Wegen des Sturms erwarten wir die Seeleute.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Libenter
+                  loesung: adverbiale
+                - text: cantant
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              subjektFrage: true
+              steckt: "steckt in -nt: sie"
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Ein Adverb hat keine Kasusendung und kann nicht Subjekt sein. Frag: Wie singen sie?"
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ. -nt heißt „sie“: Das Subjekt steckt im Prädikat."
+              regel: "Adverbien antworten auf Wie? Wann? Wo? Das Subjekt steckt hier in der Endung."
+              deutsch: Sie singen gern.
+        examples:
+          accepted:
+            - { answer: { wahl: [adverbiale, subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [adverbiale, praedikat], subjekt: steckt }, seed: 6 }
+          rejected:
+            - { answer: { wahl: [akkobjekt, subjekt, akkobjekt, praedikat] }, seed: 2 }
+            - { answer: { wahl: [subjekt, praedikat], subjekt: wort }, seed: 6 }
+      - type: multiple-choice
+        id: adv-alle
+        text: "„Subitō mercātor fīliae in lītore nāvem mōnstrat.“ Welche Wortgruppen sind adverbiale Bestimmungen? Kreuze alle an."
+        options:
+          - text: subitō
+            correct: true
+            info: "subitō (plötzlich) ist ein Adverb und antwortet auf „Wann?“ oder „Wie?“."
+          - text: fīliae
+            correct: false
+            info: "fīliae ist hier Dativ: Wem zeigt er das Schiff? Das ist ein Dativobjekt."
+          - text: in lītore
+            correct: true
+            info: "in lītore (am Strand) ist ein Präpositionalausdruck und antwortet auf „Wo?“."
+          - text: nāvem
+            correct: false
+            info: "nāvem ist Akkusativ ohne Präposition: Wen oder was zeigt er? Ein Akkusativobjekt."
+        explanation: >-
+          Plötzlich zeigt der Händler der Tochter am Strand das Schiff. subitō und in lītore sagen, wann und wo; fīliae
+          und nāvem sind Objekte.
+      - type: true-false
+        id: adv-wahr
+        text: "saepe (oft) ist eine adverbiale Bestimmung der Zeit."
+        answer: true
+        hint: "Frag: Wie oft? Zu welcher Sinnrichtung gehört diese Frage?"
+        explanation: >-
+          „Wie oft?“ fragt nach der Zeit, genauso wie „Wann?“ und „Wie lange?“. Darum gehört saepe zur Sinnrichtung Zeit.
+      - type: language-task
+        id: adv-uebersetzen
+        task: "Am Strand: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Puerī in lītore diū lūdunt.
+            source: Die Jungen spielen (lange am Strand|am Strand lange).
+            accepted: [Am Strand spielen die Jungen lange.]
+            mistakes:
+              - answer: Die Jungen spielen lange an den Strand.
+                message: "in lītore antwortet auf „Wo?“: am Strand. „An den Strand“ (Wohin?) hieße ad lītus."
+          - target: Subitō ventum timēmus.
+            source: (Plötzlich fürchten wir den Wind|Wir fürchten plötzlich den Wind).
+            mistakes:
+              - answer: Plötzlich fürchtet der Wind uns.
+                message: "ventum ist Akkusativ: Er wird gefürchtet. Das Subjekt steckt in -mus: wir."
+          - target: Propter tempestātem pater nōn nāvigat.
+            source: (Wegen des Sturms segelt der Vater nicht|Der Vater segelt wegen des Sturms nicht).
+            mistakes:
+              - answer: Wegen des Vaters segelt der Sturm nicht.
+                message: "pater ist der Nominativ und das Subjekt. propter tempestātem heißt „wegen des Sturms“."
+        explanation: >-
+          Eine adverbiale Bestimmung übersetzt du als eigenen Baustein: am Strand, plötzlich, wegen des Sturms.
+      - type: text
+        text: >-
+          Morgen kommt das Schiff also an den Strand. Claudia will wissen, wer der Mann am Steuer ist. Auf der nächsten
+          Seite lernst du, wie man sagt, was jemand ist: mit esse und dem Prädikatsnomen.
