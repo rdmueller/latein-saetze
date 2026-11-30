@@ -229,19 +229,19 @@ blocks:
         mode: choice
         items:
           - target: "[Sī] ventus bonus est, nāvigāmus."
-            source: "Bedingung: Der Wind ist gut."
+            source: "… der Wind gut ist, segeln wir."
             distractors: [[Nisi]]
             mistakes:
               - answer: Nisi
                 message: "nisi heißt „wenn nicht“. Bei gutem Wind segelt man: Gesucht ist „wenn“."
           - target: "[Nisi] gubernātor adest, nōn nāvigāmus."
-            source: "Bedingung: Der Steuermann fehlt."
+            source: "… der Steuermann da ist, segeln wir nicht."
             distractors: [[Sī]]
             mistakes:
               - answer: Sī
                 message: "Mit sī hieße es „Wenn der Steuermann da ist, segeln wir nicht“. Gesucht ist „wenn nicht“."
           - target: "Nautae timent, [sī] tempestās est."
-            source: "Bedingung: Es ist ein Sturm."
+            source: "Die Seeleute fürchten sich, … Sturm ist."
             distractors: [[nisi]]
             mistakes:
               - answer: nisi
@@ -254,12 +254,12 @@ blocks:
           - text: Wenn die Seeleute arbeiten, segelt das Schiff nicht.
             correct: false
             info: "Hier fehlt das „nicht“ von nisi. Mit sī stünde „wenn die Seeleute arbeiten“."
-          - text: Wenn die Seeleute nicht arbeiten, segelt das Schiff nicht.
-            correct: true
-            info: "nisi heißt „wenn nicht“: Die Arbeit der Seeleute ist die Bedingung."
           - text: Weil die Seeleute nicht arbeiten, segelt das Schiff nicht.
             correct: false
             info: "„weil“ hieße quod oder quia. nisi nennt eine Bedingung, keinen Grund."
+          - text: Wenn die Seeleute nicht arbeiten, segelt das Schiff nicht.
+            correct: true
+            info: "nisi heißt „wenn nicht“: Die Arbeit der Seeleute ist die Bedingung."
         explanation: nisi „wenn nicht“ nennt eine Bedingung. Ohne die Arbeit der Seeleute segelt das Schiff nicht.
       - type: true-false
         id: ks-wahr
@@ -288,6 +288,7 @@ blocks:
                 message: "nisi enthält das „nicht“: „wenn der Steuermann nicht da ist“."
           - target: Sī amīcī veniunt, Claudia gaudet.
             source: (Wenn|Falls) die Freunde kommen, freut sich Claudia.
+            accepted: [Wenn die Freunde kommen, freut Claudia sich., Falls die Freunde kommen, freut Claudia sich.]
             mistakes:
               - answer: Weil die Freunde kommen, freut sich Claudia.
                 message: "sī nennt eine Bedingung, keinen Grund: „wenn“."

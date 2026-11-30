@@ -68,8 +68,7 @@ blocks:
         text: >-
           Eine adverbiale Bestimmung kann drei Gestalten haben. Am häufigsten ist ein **Präpositionalausdruck**:
           eine Präposition mit einem Nomen, zusammen ein Baustein. Dazu kommen **Adverbien** wie hodiē und manchmal ein
-          Nomen **ohne Präposition**, zum Beispiel der Ablativ nocte „in der Nacht“. Was die Fälle dabei leisten,
-          lernst du später.
+          Nomen **ohne Präposition**, zum Beispiel der Ablativ nocte „in der Nacht“.
       - type: table
         caption: Drei Gestalten der adverbialen Bestimmung
         header: [Gestalt, Beispiel]
@@ -118,6 +117,8 @@ blocks:
             source: plötzlich
           - target: libenter
             source: gern
+          - target: in forō
+            source: auf dem Marktplatz
           - target: in lītore
             source: am Strand
           - target: ad lītus
@@ -218,20 +219,20 @@ blocks:
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
               gruppen:
-                - text: In lītore
-                  loesung: adverbiale
+                - text: Lūdunt
+                  loesung: praedikat
                 - text: puerī
                   loesung: subjekt
+                - text: in lītore
+                  loesung: adverbiale
                 - text: diū
                   loesung: adverbiale
-                - text: lūdunt
-                  loesung: praedikat
               wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
               falsch:
                 - gruppe: 1
                   wahl: datobjekt
                   message: "-ī ist in der o-Deklination Nom. Pl. oder Gen. Sg., kein Dativ. lūdunt hat -nt und braucht ein Subjekt im Plural."
-                - gruppe: 2
+                - gruppe: 3
                   wahl: akkobjekt
                   message: "Ein Adverb hat keine Kasusendung. Frag: Wie lange?"
               regel: "Ein Satz kann mehrere adverbiale Bestimmungen haben. Frag: Wo? Wann? Wie lange?"
@@ -241,15 +242,15 @@ blocks:
               gruppen:
                 - text: Servus
                   loesung: subjekt
-                - text: mercātōrī
-                  loesung: datobjekt
                 - text: statim
                   loesung: adverbiale
                 - text: respondet
                   loesung: praedikat
+                - text: mercātōrī
+                  loesung: datobjekt
               wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
               falsch:
-                - gruppe: 1
+                - gruppe: 3
                   wahl: adverbiale
                   message: "Hier steht keine Präposition: -ī ist der Dativ der 3. Deklination, wie patrī. Frag: Wem antwortet er?"
               regel: "Frag das Prädikat: Wem antwortet er? Wann antwortet er?"
@@ -305,18 +306,18 @@ blocks:
         id: adv-alle
         text: "„Subitō mercātor fīliae in lītore nāvem mōnstrat.“ Welche Wortgruppen sind adverbiale Bestimmungen? Kreuze alle an."
         options:
-          - text: subitō
-            correct: true
-            info: "subitō (plötzlich) ist ein Adverb und antwortet auf „Wann?“ oder „Wie?“."
           - text: fīliae
             correct: false
             info: "fīliae ist hier Dativ: Wem zeigt er das Schiff? Das ist ein Dativobjekt."
-          - text: in lītore
+          - text: subitō
             correct: true
-            info: "in lītore (am Strand) ist ein Präpositionalausdruck und antwortet auf „Wo?“."
+            info: "subitō (plötzlich) ist ein Adverb und antwortet auf „Wann?“ oder „Wie?“."
           - text: nāvem
             correct: false
             info: "nāvem ist Akkusativ ohne Präposition: Wen oder was zeigt er? Ein Akkusativobjekt."
+          - text: in lītore
+            correct: true
+            info: "in lītore (am Strand) ist ein Präpositionalausdruck und antwortet auf „Wo?“."
         explanation: >-
           Plötzlich zeigt der Händler der Tochter am Strand das Schiff. subitō und in lītore sagen, wann und wo; fīliae
           und nāvem sind Objekte.
@@ -335,8 +336,8 @@ blocks:
         form: { punctuation: ok, case: ok }
         items:
           - target: Puerī in lītore diū lūdunt.
-            source: Die Jungen spielen (lange am Strand|am Strand lange).
-            accepted: [Am Strand spielen die Jungen lange.]
+            source: Die Jungen spielen (lange am Strand|am Strand lange|lange am Ufer|am Ufer lange).
+            accepted: [Am Strand spielen die Jungen lange., Am Ufer spielen die Jungen lange.]
             mistakes:
               - answer: Die Jungen spielen lange an den Strand.
                 message: "in lītore antwortet auf „Wo?“: am Strand. „An den Strand“ (Wohin?) hieße ad lītus."
@@ -346,7 +347,8 @@ blocks:
               - answer: Plötzlich fürchtet der Wind uns.
                 message: "ventum ist Akkusativ: Er wird gefürchtet. Das Subjekt steckt in -mus: wir."
           - target: Propter tempestātem pater nōn nāvigat.
-            source: (Wegen des Sturms segelt der Vater nicht|Der Vater segelt wegen des Sturms nicht).
+            source: Wegen des (Sturms|Sturmes) segelt der Vater nicht.
+            accepted: [Der Vater segelt wegen des Sturms nicht., Der Vater segelt wegen des Sturmes nicht.]
             mistakes:
               - answer: Wegen des Vaters segelt der Sturm nicht.
                 message: "pater ist der Nominativ und das Subjekt. propter tempestātem heißt „wegen des Sturms“."
@@ -354,5 +356,5 @@ blocks:
           Eine adverbiale Bestimmung übersetzt du als eigenen Baustein: am Strand, plötzlich, wegen des Sturms.
       - type: text
         text: >-
-          Heute kommt das Schiff also an den Strand. Claudia will wissen, wer der Mann am Steuer ist. Auf der nächsten
+          Heute kommt das Schiff also an den Strand. Claudia will wissen, wer das Schiff ihres Vaters steuert. Auf der nächsten
           Seite lernst du, wie man sagt, was jemand ist: mit esse und dem Prädikatsnomen.

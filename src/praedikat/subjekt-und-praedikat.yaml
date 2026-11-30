@@ -9,26 +9,32 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Claudia ist 11 Jahre alt, ihr Freund Titus ist 12. Die beiden sitzen am Strand von Ostia und warten auf das
-          Schiff von Claudias Vater. Er ist Händler.
+          Claudia ist 11 Jahre alt, ihr Freund Titus ist 12. Die beiden sitzen mit Claudias Vater am Strand von Ostia. Er
+          ist Händler und wartet auf sein Schiff, das seine Waren bringt.
 
 
           Nach dieser Seite kannst du in einem lateinischen Satz das **Prädikat** und das **Subjekt** finden, auch
           wenn das Subjekt gar nicht als Wort dasteht. Du brauchst dazu die Personalendungen und die Fälle, die du
           schon kennst.
+      - type: figure
+        image: images/szene-strand.svg
+        alt: "Claudia mit langen dunklen Zöpfen und blauer Tunika und Titus mit kurzen roten Haaren und grüner Tunika sitzen am Strand; draußen auf dem Meer ein Segelschiff."
+        caption: "Claudia und Titus am Strand von Ostia."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: sp-einstieg
         text: "Ein alter Seemann zeigt auf Claudia und sagt: „Nāvem exspectat.“ Wer wartet auf das Schiff?"
         options:
-          - text: das Schiff (nāvem)
+          - text: das Schiff
             correct: false
             info: "nāvem ist ein Akkusativ (Endung -em). Das Subjekt steht im Nominativ."
-          - text: Claudia (auf sie zeigt er)
-            correct: true
-            info: "Die Endung -t von exspectat heißt „er, sie oder es“. Der Seemann meint Claudia."
-          - text: der Seemann (er spricht)
+          - text: der Seemann
             correct: false
             info: "Spräche er von sich, hieße es exspectō „ich warte“ (Endung -ō)."
+          - text: Claudia
+            correct: true
+            info: "Die Endung -t von exspectat heißt „er, sie oder es“. Der Seemann meint Claudia."
         explanation: >-
           Im Satz steht kein Wort für Claudia. Trotzdem weißt du, wer wartet: Die Endung -t des Verbs sagt „er, sie
           oder es“.
@@ -45,7 +51,7 @@ blocks:
 
 
           Das **Subjekt** (der Satzgegenstand) findest du mit der Frage „Wer oder was?“ an das Prädikat: Wer oder
-          was ruft? Der Seemann. Das Subjekt steht im Nominativ.
+          was ruft? Der Seemann. Das Subjekt steht im Nominativ. Nach dem Prädikat selbst fragst du: Was wird ausgesagt?
 
 
           Alles, was weder Prädikat noch Subjekt ist, heißt auf dieser Seite noch **anderes Satzglied** (grau, ohne
@@ -386,21 +392,21 @@ blocks:
         id: sp-alle
         text: In welchen Sätzen steckt das Subjekt im Prädikat? Kreuze alle an.
         options:
-          - text: Cantāmus.
-            correct: true
-            info: "Kein Wort im Nominativ: Das Subjekt steckt in -mus, „wir“ – wir singen."
           - text: Puer dormit.
             correct: false
             info: "puer ist ein Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
-          - text: Mercātōrem spectant.
+          - text: Cantāmus.
             correct: true
-            info: "mercātōrem ist Akkusativ. Das Subjekt steckt in -nt, „sie“ – sie schauen den Händler an."
+            info: "Kein Wort im Nominativ: Das Subjekt steckt in -mus, „wir“ – wir singen."
           - text: Amīca rīdet.
             correct: false
             info: "amīca ist Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
           - text: Timētis.
             correct: true
             info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr fürchtet (etwas)."
+          - text: Mercātōrem spectant.
+            correct: true
+            info: "mercātōrem ist Akkusativ. Das Subjekt steckt in -nt, „sie“ – sie schauen den Händler an."
         explanation: >-
           Steht kein Wort im Nominativ da, das zum Prädikat passt, steckt das Subjekt in der Personalendung.
       - type: language-task
@@ -416,7 +422,7 @@ blocks:
               - answer: Titus lachen.
                 message: "rīdet hat die Endung -t: er lacht. Im Deutschen braucht das Verb auch die Endung für „er“."
           - target: Exspectant.
-            source: Sie (warten|erwarten jemanden|erwarten etwas).
+            source: Sie (warten|erwarten|erwarten jemanden|erwarten etwas).
             mistakes:
               - answer: Er wartet.
                 message: "-nt ist Plural: „sie“ (mehrere). Für „er wartet“ stünde exspectat."

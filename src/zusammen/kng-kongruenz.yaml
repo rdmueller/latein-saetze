@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein Seemann ruft beim Ausladen, was er gerade trägt. Aber er stellt die Wörter um, wie es im Lateinischen oft
+          Ein Seemann ruft beim Ausladen, wer gerade was trägt. Aber er stellt die Wörter um, wie es im Lateinischen oft
           vorkommt. Titus muss überlegen, was zusammengehört.
 
 
@@ -19,12 +19,12 @@ blocks:
         id: kng-einstieg
         text: "Der Seemann ruft: „Magnam mercātor amphoram portat.“ Was ist groß?"
         options:
-          - text: der Händler
-            correct: false
-            info: "mercātor steht im Nominativ. magnam ist Akkusativ: Es passt nicht zu mercātor."
           - text: die Amphore
             correct: true
             info: "magnam und amphoram sind beide Akkusativ Singular weiblich."
+          - text: der Händler
+            correct: false
+            info: "mercātor steht im Nominativ. magnam ist Akkusativ: Es passt nicht zu mercātor."
           - text: das Tragen
             correct: false
             info: "portat ist das Prädikat. Ein Adjektiv gehört zu einem Nomen."
@@ -334,12 +334,12 @@ blocks:
         explanation: Bestimme KNG des Nomens und bilde dazu die Form des Adjektivs nach bonus, bona, bonum.
       - type: true-false
         id: kng-wahr
-        text: Ein Adjektiv gehört immer zu dem Nomen, das dieselbe Endung hat.
+        text: "In „Nautam bonum vocant.“ gehört bonum nicht zu nautam, weil die Endungen verschieden sind."
         answer: false
         hint: "Denk an ein Nomen der 3. Deklination oder an ein männliches Wort auf -a."
         explanation: >-
-          Entscheidend ist das KNG, nicht die Endung: agricola bonus, rēx bonus, mercātōrī novō. Und eine gleiche
-          Endung kann täuschen.
+          nauta ist männlich; nautam ist Akkusativ Singular männlich wie bonum. Entscheidend ist das KNG, nicht die
+          Endung: Der gute Seemann wird gerufen.
   - type: section
     id: rueckblick
     title: Dein Satzbild nach Kapitel 2
@@ -381,5 +381,5 @@ blocks:
           parvae), dōnum (Akkusativobjekt, mit dem Attribut magnum).
       - type: text
         text: >-
-          Am Abend sitzen alle am Strand. Der Steuermann beginnt zu erzählen: von einem Sturm auf der Fahrt. Im nächsten
-          Kapitel lernst du Sätze, die selbst als Baustein in einem anderen Satz stecken.
+          Die Arbeit ist getan, es wird Abend. Im nächsten Kapitel lernst du Sätze, die selbst als Baustein in einem
+          anderen Satz stecken.

@@ -259,25 +259,25 @@ blocks:
         mode: choice
         items:
           - target: "[Quamquam] ventus magnus erat, nautae nāvigāvērunt."
-            source: "Gegengrund: Sie segelten trotzdem."
+            source: "… der Wind stark war, segelten die Seeleute."
             distractors: [[Quia]]
             mistakes:
               - answer: Quia
                 message: "quia heißt „weil“ und nennt einen Grund. Ein starker Wind spricht aber gegen das Segeln: Gesucht ist ein Gegengrund."
           - target: "[Postquam] nāvem parāvērunt, nautae nāvigāvērunt."
-            source: "Zeit: zuerst vorbereiten, dann segeln."
+            source: "… sie das Schiff vorbereitet hatten, segelten die Seeleute."
             distractors: [[Quamquam]]
             mistakes:
               - answer: Quamquam
                 message: "quamquam nennt einen Gegengrund. Hier geschieht eins nach dem anderen: Gesucht ist „nachdem“."
           - target: "Gubernātor clāmat, [quod] ventus magnus est."
-            source: "Grund: Darum ruft er."
+            source: "Der Steuermann ruft, … der Wind stark ist."
             distractors: [[quamquam]]
             mistakes:
               - answer: quamquam
                 message: "quamquam heißt „obwohl“. Der Wind ist aber der Grund für das Rufen: Gesucht ist „weil“."
           - target: "[Dum] gubernātor labōrat, nautae dormiēbant."
-            source: "Zeit: beides zur selben Zeit."
+            source: "… der Steuermann arbeitet, schliefen die Seeleute."
             distractors: [[Postquam]]
             mistakes:
               - answer: Postquam
@@ -305,13 +305,13 @@ blocks:
         explanation: Beide leiten einen kausalen Nebensatz ein und werden mit „weil“ übersetzt.
       - type: language-task
         id: as-uebersetzen
-        task: "Was der Steuermann erzählt: Übersetze ins Deutsche."
+        task: "Übersetze ins Deutsche."
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - target: Quia ventus magnus erat, pater nōn nāvigāvit.
-            source: Weil der Wind (stark|groß) war, segelte der Vater nicht.
+          - target: Quia ventus magnus erat, nautae nōn dormiēbant.
+            source: Weil der Wind (stark|groß) war, schliefen die Seeleute nicht.
             mistakes:
               - answer: Obwohl der Wind stark war, segelte der Vater nicht.
                 message: "quia heißt „weil“: Der Wind ist der Grund."

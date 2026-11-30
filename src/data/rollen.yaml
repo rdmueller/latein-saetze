@@ -52,7 +52,7 @@
 - id: subjunktion
   name: Subjunktion
   kurz: Subjunktion
-  frage: Welcher Nebensatz beginnt?
+  frage: (leitet den Nebensatz ein)
   farbe: "#555555"
   farbeDunkel: "#bbbbbb"
   linie: rahmen

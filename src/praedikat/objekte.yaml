@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein Seemann kommt an den Strand und spricht mit Claudias Vater. Claudia und Titus hören zu.
+          Ein Seemann kommt an den Strand und spricht mit Claudias Vater, dem Händler. Claudia und Titus hören zu.
 
 
           Nach dieser Seite kannst du die Bausteine finden, die das Prädikat außer dem Subjekt oft braucht: das
@@ -116,6 +116,13 @@ blocks:
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: epistula, epistulae
+            source: der Brief
+            gender: f
+          - target: portāre, portō
+            source: tragen
+          - target: dare, dō
+            source: geben
           - target: fīlia, fīliae
             source: die Tochter
             gender: f
@@ -187,18 +194,18 @@ blocks:
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
               gruppen:
-                - text: Mercātor
+                - text: Vocat
+                  loesung: praedikat
+                - text: mercātor
                   loesung: subjekt
                 - text: servōs
                   loesung: akkobjekt
-                - text: vocat
-                  loesung: praedikat
               wahl: [praedikat, subjekt, akkobjekt, datobjekt]
               falsch:
-                - gruppe: 1
+                - gruppe: 2
                   wahl: datobjekt
                   message: "-ōs ist in der o-Deklination Akkusativ Plural, wie amīcōs. Ein Dativ Plural endet dort auf -īs."
-                - gruppe: 1
+                - gruppe: 2
                   wahl: subjekt
                   message: "-ōs ist Akkusativ Plural. Das Subjekt steht im Nominativ und passt zu -t (Singular)."
               regel: "Frag das Prädikat: Wer oder was? (Nominativ) Wen oder was? (Akkusativ) Wem? (Dativ)"
@@ -250,13 +257,13 @@ blocks:
               gruppen:
                 - text: Puer
                   loesung: subjekt
-                - text: mercātōrī
-                  loesung: datobjekt
                 - text: respondet
                   loesung: praedikat
+                - text: mercātōrī
+                  loesung: datobjekt
               wahl: [praedikat, subjekt, akkobjekt, datobjekt]
               falsch:
-                - gruppe: 1
+                - gruppe: 2
                   wahl: akkobjekt
                   message: "-ī ist in der 3. Deklination Dativ Singular, wie patrī. Frag: Wem antwortet er?"
               regel: "respondēre steht mit dem Dativ: Wem antwortet jemand? Nicht jedes Prädikat hat ein Akkusativobjekt."
@@ -303,10 +310,10 @@ blocks:
               deutsch: Wir zeigen den Freunden das Landhaus.
         examples:
           accepted:
-            - { answer: { wahl: [subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [praedikat, subjekt, akkobjekt] }, seed: 1 }
             - { answer: { wahl: [datobjekt, akkobjekt, praedikat], subjekt: steckt }, seed: 3 }
           rejected:
-            - { answer: { wahl: [subjekt, datobjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [praedikat, subjekt, datobjekt] }, seed: 1 }
             - { answer: { wahl: [subjekt, subjekt, akkobjekt, praedikat] }, seed: 2 }
       - type: language-task
         id: obj-waehlen
@@ -343,24 +350,24 @@ blocks:
         id: obj-alle
         text: Welche Formen können ein Dativobjekt sein? Kreuze alle an.
         options:
-          - text: puerō
-            correct: true
-            info: "-ō ist in der o-Deklination Dativ oder Ablativ Singular."
           - text: cistam
             correct: false
             info: "-am ist Akkusativ Singular der a-Deklination."
+          - text: puerō
+            correct: true
+            info: "-ō ist in der o-Deklination Dativ oder Ablativ Singular."
           - text: mercātōrī
             correct: true
             info: "-ī ist in der 3. Deklination Dativ Singular."
           - text: servōs
             correct: false
             info: "-ōs ist Akkusativ Plural der o-Deklination."
-          - text: fīliae
-            correct: true
-            info: "-ae kann Gen. Sg., Dat. Sg. oder Nom. Pl. sein. Als Dativ ist es möglich."
           - text: patrem
             correct: false
             info: "-em ist Akkusativ Singular der 3. Deklination."
+          - text: fīliae
+            correct: true
+            info: "-ae kann Gen. Sg., Dat. Sg. oder Nom. Pl. sein. Als Dativ ist es möglich."
         explanation: >-
           Dativ Singular: a-Deklination -ae, o-Deklination -ō, 3. Deklination -ī. Ob eine Form im Satz wirklich Dativ
           ist, zeigt die Frage „Wem?“.
@@ -368,12 +375,12 @@ blocks:
         id: obj-dativ
         text: "„Puerī patrī respondent.“ Welches Wort ist das Dativobjekt?"
         options:
-          - text: puerī
-            correct: false
-            info: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es Nominativ Plural und passt zu respondent (-nt): das Subjekt."
           - text: patrī
             correct: true
             info: "patrī ist der Dativ der 3. Deklination (-ī): Wem antworten sie?"
+          - text: puerī
+            correct: false
+            info: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es Nominativ Plural und passt zu respondent (-nt): das Subjekt."
           - text: respondent
             correct: false
             info: "respondent ist ein Verb mit Personalendung: das Prädikat."
@@ -389,7 +396,13 @@ blocks:
         items:
           - target: Servus mercātōrī nāvem mōnstrat.
             source: Der Sklave zeigt dem Händler (das|ein) Schiff.
-            accepted: [Dem Händler zeigt der Sklave das Schiff., Dem Händler zeigt der Sklave ein Schiff.]
+            accepted:
+              [
+                Dem Händler zeigt der Sklave das Schiff.,
+                Dem Händler zeigt der Sklave ein Schiff.,
+                Der Sklave zeigt das Schiff dem Händler.,
+                Der Sklave zeigt ein Schiff dem Händler.,
+              ]
             mistakes:
               - answer: Der Händler zeigt dem Sklaven das Schiff.
                 message: "servus ist der Nominativ: Der Sklave zeigt. mercātōrī ist Dativ: Wem zeigt er es? Dem Händler."

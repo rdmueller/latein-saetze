@@ -184,6 +184,9 @@ export function label(task: Aufgabe, wahl: string, props: Pick<Props, "rollen" |
   return task.gruppen[Number(wahl)]?.text ?? wahl;
 }
 
+/** A group's words without the punctuation at its end. */
+const rein = (text: string) => text.replace(/[.,!?;:]+$/, "");
+
 /** The sentence as text, each group in brackets. */
 export const satz = (task: Aufgabe) => task.gruppen.map((g) => `[${g.text}]`).join(" ");
 
@@ -209,8 +212,8 @@ export function describe(task: Aufgabe, props: Pick<Props, "rollen" | "texte">, 
       const wahl = loesung.wahl[i];
       if (wahl === undefined) return undefined;
       return task.modus === "andocken"
-        ? `${g.text} hängt an ${label(task, wahl, props)}`
-        : `${g.text}: ${label(task, wahl, props)}`;
+        ? `${rein(g.text)} hängt an ${rein(label(task, wahl, props))}`
+        : `${rein(g.text)}: ${label(task, wahl, props)}`;
     })
     .filter(Boolean)
     .join("; ");
@@ -245,7 +248,7 @@ export function show(answer: Answer, task: Aufgabe, props: Pick<Props, "rollen" 
     .map((g, i) => {
       const wahl = answer?.wahl?.[i];
       if (!waehlbar(task, i)) return undefined;
-      return `${g.text} → ${wahl === undefined ? "?" : label(task, wahl, props)}`;
+      return `${rein(g.text)} → ${wahl === undefined ? "?" : label(task, wahl, props)}`;
     })
     .filter(Boolean);
   if (answer?.subjekt !== undefined) teile.push(label(task, answer.subjekt, props));

@@ -10,11 +10,17 @@ blocks:
       - type: text
         text: >-
           Am Abend sitzen alle am Strand. Der Steuermann erzählt von der Fahrt. Seine Sätze sind länger als die Rufe am
-          Hafen: Oft steckt ein Satz in einem anderen.
+          Strand: Oft steckt ein Satz in einem anderen.
 
 
           Nach dieser Seite kannst du **Hauptsätze** und **Nebensätze** unterscheiden: an kleinen Bindewörtern am Anfang.
           Du brauchst dazu alle Bausteine aus Kapitel 1 und 2.
+      - type: figure
+        image: images/szene-abend.svg
+        alt: "Abend am Strand mit Mond und kleinem Feuer: Der Steuermann mit grauem Bart und roter Mütze erzählt, Claudias Vater, Claudia und Titus hören zu."
+        caption: "Der Steuermann erzählt am Abend."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: hn-einstieg
         text: "„Nautae timent, quod ventus magnus est.“ (Die Seeleute fürchten sich, weil der Wind stark ist.) Welcher Teil könnte allein als Satz stehen?"
@@ -91,7 +97,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Achte auf das Bindewort am Anfang: Subjunktion → Nebensatz, eine Stufe eingerückt (später kommen weitere unterordnende Wörter dazu). Konjunktion →
+              Achte auf das Bindewort am Anfang: Subjunktion → Nebensatz, eine Stufe eingerückt. Konjunktion →
               gleichrangig, oft ein weiterer Hauptsatz. Ein Nebensatz hat immer ein eigenes Prädikat.
   - type: section
     id: woerter
@@ -302,7 +308,7 @@ blocks:
           Ein Nebensatz hängt von einem Hauptsatz ab und dockt dort als Baustein an. Allein ist er unvollständig.
       - type: language-task
         id: hn-uebersetzen
-        task: "Was der Steuermann erzählt: Übersetze ins Deutsche."
+        task: "Am Abend: Übersetze ins Deutsche."
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
@@ -313,13 +319,12 @@ blocks:
               - answer: Claudia freut sich, denn der Steuermann ist da.
                 message: "quod heißt „weil“ und leitet einen Nebensatz ein; „denn“ hieße nam."
           - target: Postquam nautae cistās portāvērunt, pater eōs laudāvit.
-            source: Nachdem die Seeleute die Kisten getragen hatten, lobte (der Vater sie|sie der Vater).
+            source: Nachdem die Seeleute die Kisten (getragen hatten|trugen|getragen haben), lobte (der Vater sie|sie der Vater).
             mistakes:
-              - answer: Nachdem die Seeleute die Kisten trugen, lobte der Vater sie.
-                message: "Was im Nebensatz mit postquam steht, geschah vorher. Im Deutschen nimmst du dafür das Plusquamperfekt: getragen hatten."
+              - answer: Weil die Seeleute die Kisten getragen hatten, lobte der Vater sie.
+                message: "postquam heißt „nachdem“: temporal. „weil“ hieße quod."
           - target: Ventus magnus erat, sed nautae nāvigāvērunt.
-            source: Der Wind war stark, aber die Seeleute segelten.
-            accepted: [Der Wind war groß, aber die Seeleute segelten.]
+            source: Der Wind war (stark|groß), aber die Seeleute segelten.
             mistakes:
               - answer: Der Wind war stark, weil die Seeleute segelten.
                 message: "sed heißt „aber“: eine Konjunktion, zwei Hauptsätze."

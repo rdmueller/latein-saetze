@@ -9,12 +9,18 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Das Schiff von Claudias Vater liegt am Strand. Seeleute tragen Amphoren, Kisten und Säcke an Land. Claudia und
+          Das Schiff von Claudias Vater ist da und liegt am Strand. Seeleute tragen Amphoren, Kisten und Säcke an Land. Claudia und
           Titus schauen zu und hören, was die Männer rufen.
 
 
           Nach dieser Seite kannst du **Attribute** erkennen und dem Wort zuordnen, das sie näher bestimmen. In Kapitel 1
           hast du alle Bausteine kennengelernt, die am Kern andocken.
+      - type: figure
+        image: images/szene-ausladen.svg
+        alt: "Am Strand liegt ein Segelschiff. Claudias Vater mit dunklem Bart steht bei drei Amphoren, links Claudia, rechts Titus."
+        caption: "Das Schiff ist da: Claudias Vater bei den Amphoren."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: attr-einstieg
         text: "Titus hört: „Nauta parvus mercātōrem magnum salūtat.“ (parvus: klein) Wer ist groß?"
@@ -123,12 +129,12 @@ blocks:
         id: attr-frage
         text: "„Mercātor novus nautam fessum vocat.“ Was für einen Seemann ruft der Händler?"
         options:
-          - text: einen neuen
-            correct: false
-            info: "novus steht im Nominativ wie mercātor: Es gehört zum Händler."
           - text: einen müden
             correct: true
             info: "fessum steht im Akkusativ wie nautam: Es gehört zum Seemann."
+          - text: einen neuen
+            correct: false
+            info: "novus steht im Nominativ wie mercātor: Es gehört zum Händler."
           - text: einen kleinen
             correct: false
             info: "„klein“ hieße parvus. Im Satz steht kein solches Wort."
@@ -160,18 +166,18 @@ blocks:
               gruppen:
                 - text: Mercātor
                   rolle: subjekt
-                - text: vīnum
-                  rolle: akkobjekt
                 - text: bonum
                   rolle: attribut
-                  ziel: 1
+                  ziel: 2
+                - text: vīnum
+                  rolle: akkobjekt
                 - text: laudat
                   rolle: praedikat
               falsch:
-                - gruppe: 2
+                - gruppe: 1
                   wahl: "0"
                   message: "Das Bezugswort steht im Nominativ Singular männlich. Dazu passte die Form auf -us, wie novus."
-                - gruppe: 2
+                - gruppe: 1
                   wahl: "3"
                   message: "Ein Attribut hängt an einem Nomen, nicht am Prädikat. Frag: Was für ein …?"
               regel: "Ein Attribut hängt an einem Nomen. Frag: Was für ein …? Das Attribut steht im selben Fall."
@@ -215,11 +221,11 @@ blocks:
             - modus: andocken
               auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
               gruppen:
-                - text: Pater
-                  rolle: subjekt
-                - text: bonus
+                - text: Bonus
                   rolle: attribut
-                  ziel: 0
+                  ziel: 1
+                - text: pater
+                  rolle: subjekt
                 - text: fīliae
                   rolle: datobjekt
                 - text: parvae
@@ -233,7 +239,7 @@ blocks:
                 - gruppe: 3
                   wahl: "4"
                   message: "Das Bezugswort ist sächlich Singular; dazu passte parvum. Diese Form ist weiblich (Gen./Dat. Sg. oder Nom. Pl.)."
-                - gruppe: 1
+                - gruppe: 0
                   wahl: "4"
                   message: "Die Form auf -us ist Nominativ männlich. Das Bezugswort im Akkusativ sächlich hätte bonum."
               regel: "Jedes Attribut hängt am Nomen mit gleichem Fall, gleicher Zahl und gleichem Geschlecht."
@@ -264,14 +270,14 @@ blocks:
               deutsch: Die neuen Sklaven tragen viel Wein.
         examples:
           accepted:
-            - { answer: { wahl: [null, null, "1", null] }, seed: 1 }
-            - { answer: { wahl: [null, "0", null, "2", null, null] }, seed: 4 }
+            - { answer: { wahl: [null, "2", null, null] }, seed: 1 }
+            - { answer: { wahl: ["1", null, null, "2", null, null] }, seed: 4 }
           rejected:
-            - { answer: { wahl: [null, null, "0", null] }, seed: 1 }
-            - { answer: { wahl: [null, "0", null, "4", null, null] }, seed: 4 }
+            - { answer: { wahl: [null, "0", null, null] }, seed: 1 }
+            - { answer: { wahl: ["1", null, null, "4", null, null] }, seed: 4 }
       - type: true-false
         id: attr-wahr
-        text: Ein Attribut ist ein eigenes Satzglied.
+        text: "In „Amīcus meus rīdet.“ ist meus ein eigenes Satzglied."
         answer: false
         hint: "Denk an die Umstellprobe: Was bleibt beim Umstellen zusammen?"
         explanation: >-
@@ -281,21 +287,21 @@ blocks:
         id: attr-alle
         text: Welche Wortgruppen enthalten ein Attribut? Kreuze alle an.
         options:
-          - text: amīcus meus
-            correct: true
-            info: "meus (mein) bestimmt amīcus näher: Wessen Freund? Meiner."
           - text: in lītore
             correct: false
             info: "in lītore ist ein Präpositionalausdruck: eine adverbiale Bestimmung (Wo?)."
-          - text: vīnum bonum
+          - text: amīcus meus
             correct: true
-            info: "bonum bestimmt vīnum näher: Was für ein Wein? Ein guter."
+            info: "meus (mein) bestimmt amīcus näher: Wessen Freund? Meiner."
           - text: Titus et Claudia
             correct: false
             info: "Zwei Namen mit et sind zusammen ein Satzglied, aber keiner bestimmt den anderen näher."
           - text: puellae parvae
             correct: true
             info: "parvae bestimmt puellae näher (je nach Satz Gen./Dat. Sg. oder Nom. Pl.): Was für ein Mädchen? Ein kleines. Oder: Was für Mädchen? Kleine."
+          - text: vīnum bonum
+            correct: true
+            info: "bonum bestimmt vīnum näher: Was für ein Wein? Ein guter."
         explanation: Ein Attribut beantwortet „Was für ein …?“ und gehört zu einem Nomen.
       - type: language-task
         id: attr-uebersetzen

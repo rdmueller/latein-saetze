@@ -9,24 +9,24 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im Hafen liegt ein anderes Schiff. Claudia zeigt auf einen Mann am Steuer und fragt, wer das ist. Der Seemann antwortet.
+          Claudia fragt den Seemann nach dem Mann, der das Schiff ihres Vaters steuert. Der Seemann erzählt von ihm.
 
 
           Nach dieser Seite kannst du ein **Prädikatsnomen** bei esse (sein) erkennen und übersetzen und es von einem
           Objekt unterscheiden. Auf den Seiten davor hast du Subjekt, Objekte und adverbiale Bestimmungen kennengelernt.
       - type: single-choice
         id: pn-einstieg
-        text: "Der Seemann sagt: „Gubernātor est.“ (gubernātor: der Steuermann) Was bedeutet das?"
+        text: "Der Seemann sagt über den Mann: „Gubernātor est.“ (gubernātor: der Steuermann) Was bedeutet das?"
         options:
-          - text: Er ruft den Steuermann.
-            correct: false
-            info: "Für „ruft“ stünde vocat, und „den Steuermann“ hieße gubernātōrem (Akkusativ)."
-          - text: Er sieht den Steuermann.
-            correct: false
-            info: "Für „sieht“ stünde videt. est ist eine Form von esse: „er, sie, es ist“."
           - text: Er ist der Steuermann.
             correct: true
             info: "est heißt „er ist“, gubernātor steht im Nominativ: Er ist der Steuermann."
+          - text: Er ist beim Steuermann.
+            correct: false
+            info: "„beim Steuermann“ wäre ein Ausdruck mit Präposition. gubernātor steht einfach im Nominativ."
+          - text: Er ruft den Steuermann.
+            correct: false
+            info: "Für „ruft“ stünde vocat, und „den Steuermann“ hieße gubernātōrem (Akkusativ)."
         explanation: >-
           est allein sagt nur „er ist“. Erst gubernātor sagt, was er ist. gubernātor steht im Nominativ, nicht im
           Akkusativ.
@@ -101,7 +101,7 @@ blocks:
         languages: { source: de, target: la }
         entries:
           - target: Mārcus
-            source: Marcus (ein Name)
+            source: Marcus (ein Name, nur im Beispielsatz)
           - target: gubernātor, gubernātōris
             source: der Steuermann
             gender: m
@@ -114,6 +114,8 @@ blocks:
           - target: vīnum, vīnī
             source: der Wein
             gender: n
+          - target: laetus, laeta, laetum
+            source: froh
           - target: fessus, fessa, fessum
             source: müde
           - target: magnus, magna, magnum
@@ -304,18 +306,18 @@ blocks:
         id: pn-alle
         text: In welchen Sätzen steht ein Prädikatsnomen? Kreuze alle an.
         options:
-          - text: Cista parva est.
-            correct: true
-            info: "parva sagt bei est, wie die Kiste ist: Prädikatsnomen."
           - text: Puer vīnum portat.
             correct: false
             info: "portāre ist nicht esse. vīnum ist hier das Akkusativobjekt: Was trägt er?"
-          - text: Gubernātor nauta est.
-            correct: true
-            info: "nauta sagt bei est, was der Steuermann ist: Prädikatsnomen im Nominativ."
           - text: Amīcī in vīllā sunt.
             correct: false
             info: "in vīllā (im Landhaus) sagt, wo sie sind: eine adverbiale Bestimmung."
+          - text: Cista parva est.
+            correct: true
+            info: "parva sagt bei est, wie die Kiste ist: Prädikatsnomen."
+          - text: Gubernātor nauta est.
+            correct: true
+            info: "nauta sagt bei est, was der Steuermann ist: Prädikatsnomen im Nominativ."
         explanation: Ein Prädikatsnomen gibt es in diesem Kapitel nur bei esse. Es sagt, was oder wie das Subjekt ist.
       - type: language-task
         id: pn-bilden
@@ -338,5 +340,5 @@ blocks:
         explanation: Subjekt und Prädikatsnomen stehen beide im Nominativ; das Prädikat ist eine Form von esse.
       - type: text
         text: >-
-          Jetzt weiß Claudia, wer der Steuermann ist. Da ruft Titus: Am Horizont taucht etwas auf! Auf der nächsten
+          Jetzt weiß Claudia, wer das Schiff ihres Vaters steuert. Da ruft Titus: Am Horizont taucht etwas auf! Auf der nächsten
           Seite lernst du, wie man auf Latein ruft, fragt und erzählt: die Satzarten.

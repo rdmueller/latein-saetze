@@ -17,17 +17,17 @@ blocks:
           brauchst dazu den Imperativ, den du schon kennst, und alle Satzglieder dieses Kapitels.
       - type: single-choice
         id: sa-einstieg
-        text: "Welcher der drei Sätze fordert jemanden auf, etwas zu tun?"
+        text: "Hier fehlen die Satzzeichen. Welcher der drei Sätze fordert jemanden auf, etwas zu tun?"
         options:
-          - text: "Ubi est nāvis? (ubi: wo)"
-            correct: false
-            info: "Der Satz endet mit einem Fragezeichen und beginnt mit ubi „wo“: eine Frage."
-          - text: "Nāvis appāret. (appāret: es taucht auf)"
-            correct: false
-            info: "Der Satz erzählt nur, was geschieht, und endet mit einem Punkt."
-          - text: "Spectā, Claudia! (spectā: schau!)"
+          - text: "Spectā, Claudia (spectāre: schauen)"
             correct: true
-            info: "spectā ist ein Imperativ: Claudia soll schauen. Der Satz endet mit einem Ausrufezeichen."
+            info: "spectā ist ein Imperativ: Claudia soll schauen."
+          - text: "Ubi est nāvis (ubi: wo)"
+            correct: false
+            info: "Der Satz beginnt mit dem Fragewort ubi „wo“: eine Frage."
+          - text: "Nāvis appāret (appāret: es taucht auf)"
+            correct: false
+            info: "Der Satz erzählt nur, was geschieht: Das Verb hat die Personalendung -t."
         explanation: >-
           spectā ist die Befehlsform (Imperativ): Titus fordert Claudia auf zu schauen. Die anderen Sätze fragen oder
           erzählen.
@@ -325,7 +325,7 @@ blocks:
         form: { punctuation: ok, case: ok }
         items:
           - target: Cūr clāmātis?
-            source: Warum ruft ihr?
+            source: Warum (ruft|schreit) ihr?
             mistakes:
               - answer: Warum rufen sie?
                 message: "-tis heißt „ihr“. Für „sie rufen“ stünde clāmant."
@@ -335,7 +335,7 @@ blocks:
               - answer: Wer ist der Steuermann?
                 message: "ubi heißt „wo?“. Für „wer?“ stünde quis."
           - target: Quid exspectās?
-            source: (Was erwartest du|Worauf wartest du)?
+            source: (Was erwartest du|Worauf wartest du|Wen erwartest du)?
             mistakes:
               - answer: Was erwartet ihr?
                 message: "-s heißt „du“. Für „ihr“ stünde exspectātis."
