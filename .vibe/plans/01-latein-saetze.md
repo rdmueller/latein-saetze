@@ -415,7 +415,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
@@ -434,6 +434,20 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Sätze bauen und zerlegen
+subject: latein
+strand: latein/satzlehre
+grades: [6, 7, 8]
+summary: >-
+  Ein lateinischer Satz ist um sein Prädikat gebaut: Satzglieder docken als Bausteine daran an, Attribute hängen an
+  Bausteinen, Nebensätze docken als ganze Sätze an. Du findest sie mit Fragen und baust das Satzbild Kapitel für
+  Kapitel weiter. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+url: https://rdmueller.github.io/latein-saetze/
+keywords: [Satzglieder, Satzlehre, Subjekt, Prädikat, Objekt, adverbiale Bestimmung, Prädikatsnomen, Attribut, KNG-Kongruenz, Nebensatz, Einrückmethode, Satzbild]
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-saetze
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
 ## Retrospective
