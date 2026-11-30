@@ -5,59 +5,217 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Sätze bauen und zerlegen“ (Auftrag lernapps/apps#532). Strang-App `latein/satzlehre`
+(`strand: latein/satzlehre` in `src/app.yaml`). Deutsche Erklärungen, lateinische Beispiele mit Makrons. Erste Version:
+Kapitel 1–3 (Stufe 5-6). Kapitel 4 (7-8) kommt als `increment/7-8`, erst nach Go des Creators.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Latein als 2. Fremdsprache am Gymnasium. Stufe 5-6 der Lernlandkarte = 1. und 2. Lernjahr (meist Klasse 6 und 7),
+  7-8 = 3./4. Lernjahr. Katalog: `grades: [6, 7, 8]`.
+- Orientierung: die Lernlandkarte `map/latein.yaml` in lernapps/apps (Quellen dort: Lehrpläne HE, BY, NW). Kein
+  eigener Lehrplan, kein Schulbuch; die Reihenfolge kommt aus `requires` der Karte.
+- Latein ist Reflexionssprache: keine Kommunikationssituationen, kein Hören/Sprechen (keine Stimme für Latein).
+- Schwester-Apps, deren Wörter, Bedeutungen und Begriffe diese App übernimmt: Deklinationsbaukasten #529
+  (https://rdmueller.github.io/latein-deklination/), Zeigerkarten #530 (https://rdmueller.github.io/latein-pronomen/),
+  Konjugationsbaukasten #531 (https://rdmueller.github.io/latein-konjugation/).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `praedikat` „Das Prädikat und seine Bausteine“ (5-6), Seiten in `src/praedikat/`:
+
+| Datei | `competencies` / `recap` | „Ich kann …“ (Karte) |
+|---|---|---|
+| `das-brauchst-du.yaml` | `recap: [latein/personalendungen, latein/kasus-numerus-genus, latein/esse-und-posse, latein/imperativ]` | (die vier Sätze der Karte) |
+| `subjekt-und-praedikat.yaml` | `subjekt-und-praedikat` | in einem lateinischen Satz Subjekt und Prädikat bestimmen und erkennen, wenn das Subjekt im Prädikat steckt. |
+| `objekte.yaml` | `objekte` | Akkusativ- und Dativobjekte erkennen und übersetzen. |
+| `adverbiale-bestimmung.yaml` | `adverbiale-bestimmung` | adverbiale Bestimmungen erkennen und sagen, ob sie Ort, Zeit, Art und Weise oder Grund angeben. |
+| `praedikatsnomen.yaml` | `praedikatsnomen` | ein Prädikatsnomen bei esse erkennen und übersetzen, zum Beispiel Marcus servus est. |
+| `satzarten.yaml` | `satzarten` | Aussagesatz, Fragesatz und Aufforderungssatz unterscheiden. |
+
+Kapitel 2 `zusammen` „Was zusammengehört“ (5-6), Seiten in `src/zusammen/`:
+
+| Datei | `competencies` / `recap` | „Ich kann …“ (Karte) |
+|---|---|---|
+| `wiederholung.yaml` | `recap: [latein/adjektive-a-o-deklination]` | Adjektive der a- und o-Deklination wie bonus, bona, bonum bilden und dem passenden Substantiv zuordnen. |
+| `attribut.yaml` | `attribut` | Attribute erkennen und dem Wort zuordnen, das sie näher bestimmen. |
+| `kng-kongruenz.yaml` | `kng-kongruenz` | mit der KNG-Regel (Kasus, Numerus, Genus) erkennen, welches Adjektiv zu welchem Substantiv gehört, auch wenn sie weit auseinander stehen. |
+
+Kapitel 3 `satz-im-satz` „Sätze im Satz“ (5-6), Seiten in `src/satz-im-satz/`:
+
+| Datei | `competencies` | „Ich kann …“ (Karte) |
+|---|---|---|
+| `hauptsatz-und-nebensatz.yaml` | `hauptsatz-und-nebensatz` | Hauptsätze und Nebensätze an Konjunktionen und Subjunktionen unterscheiden. |
+| `adverbialsaetze-indikativ.yaml` | `adverbialsaetze-indikativ` | Nebensätze mit Subjunktionen wie postquam, dum, quod, quia und quamquam als temporal, kausal oder konzessiv bestimmen und übersetzen. |
+| `konditionalsaetze.yaml` | `konditionalsaetze` | ein Bedingungsgefüge mit si oder nisi im Indikativ (Realis) erkennen und übersetzen. |
+
+Übungs-ids `<präfix>-<kurzname>`. Präfixe: `wdh-`, `sp-`, `obj-`, `adv-`, `pn-`, `sa-`, `wdh2-`, `attr-`, `kng-`,
+`hn-`, `as-`, `ks-`. Jede Inhaltsseite hat `<präfix>-einstieg`, einen `Satzglieder`-Block (`<präfix>-bausteine`)
+und mindestens vier weitere Übungen.
+
+Kapitel 4 (7-8, nicht gebaut): `praedikativum`, `relativsatz` (braucht `relativpronomen` aus #530 Kap. 3),
+`relativischer-satzanschluss`, `fragesaetze` (-ne, nōnne, num; braucht `interrogativpronomen`).
+
+Nicht in dieser App: Funktionen der Fälle, auch Genitivattribut und Präpositionen als Thema (#533); AcI,
+Partizipien, nd-Formen (#534); Nebensätze im Konjunktiv, cum als Subjunktion (#536); das Satzbild als
+Übersetzungsverfahren (#537).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Inhaltsseite, Abschnitte mit festen ids in dieser Reihenfolge: `einstieg` (Szene in Ostia, erster Absatz „Nach
+  dieser Seite kannst du …“ und Anschluss an die Vorseite, dann eine leichte Aufgabe vor jeder Regel), `satzbild`
+  (Erklärung mit dem `Satzbild`-Baustein; Tabellen höchstens 2 Spalten; `note` „Merke“ nur für die typische
+  Verwechslung), `woerter` (Aussprachehinweis als `text`, dann `vocabulary` „Wörter für die Übungen“), `uebung`
+  (mind. 5 Übungen, leicht → schwer, die letzte in der Geschichte; letzter `text`: was als Nächstes kommt).
+  Kapitelende-Seiten (`satzarten`, `kng-kongruenz`, `konditionalsaetze`) haben danach `rueckblick`: das Satzbild, wie
+  es jetzt steht, und ein Satz zur Geschichte.
+- Wiederholungsseite: Text mit den „Ich kann …“-Sätzen, kleine Tabellen, Links auf die Schwester-Apps, genau eine
+  Übung. Keine Figuren, kein Ort (der steht in `intro`, `recap-no-setting`).
+- Länge: höchstens 350 Wörter Erklärtext und 350 Wörter in Aufgaben/Feedback je Seite; höchstens 4 Textblöcke in
+  Folge.
+- Geschichte (erfunden; in `intro` und auf der ersten Inhaltsseite so gesagt): Im Hafen von Ostia, dem Hafen Roms.
+  Claudia (11, lange dunkle Zöpfe, blaue Tunika) und ihr Freund Titus (12, kurze rote Haare, grüne Tunika) helfen
+  Claudias Vater, einem Händler (lateinisch `mercātor`, ohne Namen). Kapitel 1: Sie warten am Strand auf sein Schiff.
+  Kapitel 2: Das Schiff ist da, Waren werden ausgeladen (Amphoren, Wein, Getreide). Kapitel 3: Ein Seemann erzählt vom
+  Sturm; der Vater plant die nächste Fahrt. Im deutschen Text deutsche Namen (Claudia, Titus, Ostia), im Latein
+  Claudia, Titus. Niemand außer dem Vater hat Kinder; Claudia ist seine Tochter (`fīlia`).
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: du. Kurze Sätze, Klasse 6.
+- Fachwörter beim ersten Vorkommen einer Seite erklärt: Satzglied (Teil des Satzes, der beim Umstellen zusammenbleibt
+  und eine Frage beantwortet), Prädikat (Satzaussage), Subjekt (Satzgegenstand), Objekt (Ergänzung), adverbiale
+  Bestimmung (Umstandsbestimmung), Prädikatsnomen, Attribut (Beifügung), Konjunktion (beiordnendes Bindewort),
+  Subjunktion (unterordnendes Bindewort), Hauptsatz, Nebensatz, Sinnrichtung (temporal = Zeit, kausal = Grund,
+  konzessiv = Gegengrund), Bedingung (Konditionalsatz). Fall (Kasus), Zahl (Numerus), Geschlecht (Genus) wie in #529.
+  Abkürzungen nach Einführung: Nom., Gen., Dat., Akk., Abl., Sg., Pl., m., f., n.; Akk.-Objekt, Dat.-Objekt.
+- Bildwörter (immer gleich): **Satzbild**, **Kern** (das Prädikat in der Mitte), **Baustein** (ein Satzglied),
+  **andocken** (ein Baustein hängt sich mit einer Frage an den Kern), **hängen an** (ein Attribut hängt an einem
+  Baustein), **Nebensatz-Baustein** (ein ganzer Satz mit eigenem Kern, der als ein Baustein andockt),
+  **Einrückmethode** (Hauptsatz links, Nebensatz eine Stufe eingerückt).
+- Fragen (immer genau so): Subjekt „Wer oder was?“, Akk.-Objekt „Wen oder was?“, Dat.-Objekt „Wem?“, adverbiale
+  Bestimmung „Wo?“, „Wohin?“, „Wann?“, „Wie?“, „Warum?“, Prädikatsnomen „Was ist …?“ / „Wie ist …?“, Attribut
+  „Was für ein …?“.
+- Markierung, jede Rolle mit Farbe **und** Linie (aus `src/data/rollen.yaml`): Prädikat rot, doppelt unterstrichen;
+  Subjekt blau, einfach; Akk.-Objekt grün, gestrichelt; Dat.-Objekt türkis, gepunktet; adverbiale Bestimmung orange,
+  strichpunktiert; Prädikatsnomen rot, gestrichelt doppelt (gehört zum Kern); Attribut violett, gewellt; Nebensatz grau
+  hinterlegt mit Rahmen.
+- „Bestimmen“ eines Wortes heißt: alle Möglichkeiten nennen (Fall, Zahl, Geschlecht). „Bestimmen“ eines Satzglieds
+  heißt: die Rolle nennen.
+- Makrons auf allen lateinischen Wörtern (nach Wiktionary). Ausnahmen wie in #530: ego, mihi, tibi, sibi, ubi ohne
+  Länge am Ende. Schreibaufgaben mit `form: { accents: ok }`, der Aufgabentext sagt: „Längenstriche musst du nicht
+  schreiben.“
+- Aussprache restituiert: c = k, ae = ai, v = w, qu = kw; als Text vor dem Wortblock, nie im `note`.
+- Jedes lateinische Wort hat in der ganzen App genau eine Bedeutung (Wortliste unten), gleich wie in #529–#531.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+| Muster | Art | Form | Beispiel |
+|---|---|---|---|
+| Satzglieder bestimmen | erkennen | `vue-component` `Satzglieder`, `modus: rolle` | `subjekt-und-praedikat.yaml`, `sp-bausteine` |
+| Andocken | zuordnen | `Satzglieder`, `modus: andocken` (Attribut → Bezugswort) | `attribut.yaml`, `attr-bausteine` |
+| Einrücken | unterscheiden | `Satzglieder`, `modus: ebene` (Hauptsatz/Nebensatz) | `hauptsatz-und-nebensatz.yaml`, `hn-bausteine` |
+| Frage zuordnen | zuordnen | `matching` Wortgruppe → Frage oder Sinnrichtung (rechts ≤ 35 Zeichen) | `adv-fragen` |
+| Form wählen | im Satz erkennen | `language-task` `mode: choice`, eine Lücke, `distractors`; `mistakes.answer` ist das Lückenwort | „Nautae [clāmant].“ |
+| Alle Möglichkeiten | bestimmen | `multiple-choice` „Kreuze alle … an“; jede Option mit `info` | `obj-alle` |
+| Übersetzen | verstehen | `language-task` `direction: to-source`, `languages: { source: de, target: la }`, `form: { punctuation: ok, case: ok }`, Varianten `(a|b)` | `sp-uebersetzen` |
+| Stimmt das? | beurteilen | `true-false` mit `hint` | `attr-wahr` |
+| Übersetzung wählen | verstehen | `single-choice`, drei deutsche Sätze | `pn-einstieg` |
+| Form bilden | bilden | `language-task` `write` mit `cue`, `form: { accents: ok }`, 1–3 `mistakes` | `kng-bilden` |
+
+Regeln für jede Übung:
+
+- Keine Markdown-Sternchen in Übungsfeldern. Übungssätze ≠ Erklärsätze derselben Seite (auch nicht im Satzbild).
+- Die Laufzeit mischt Optionen nicht: die richtige Option steht an wechselnden Stellen.
+- Kein Einheitstrick: in `Satzglieder` steht das Subjekt nicht immer vorn, das Prädikat nicht immer hinten; Sätze ohne
+  Subjektwort mischen sich mit Sätzen mit Subjektwort. Gruppengrenzen verraten nichts (bei `andocken` stehen Attribut
+  und Bezugswort in getrennten Gruppen).
+- Jede falsche Antwort nennt die Regel, mit einem fremden Beispiel, nie mit dem abgefragten Wort. `true-false` immer
+  mit `hint`. Auswahl im Text mit „●“ markieren.
+- Jeder lateinische Satz: Subjekt und Prädikat stimmen in der Zahl überein (Neutrum Plural → Prädikat im Plural).
+- Mehrdeutige Formen: alle Möglichkeiten nennen oder vermeiden (puellae, nautae, agricolae: Gen./Dat. Sg., Nom. Pl.).
+- Verben nur Präsens, Imperfekt, v/u-Perfekt, esse/posse (aus #531 Kap. 1–2); kein vēnit, dīxit, surrēxit.
+- cum nur als Präposition (cum amīcō). quod nur als „weil“. dum „während“ mit Präsens, auch wenn der Hauptsatz im
+  Perfekt steht: dann übersetzt man mit Präteritum – erklärt, nicht abgefragt.
+
+Baustein `Satzglieder` (`src/components/Satzglieder.vue`, Logik `Satzglieder.ts`, Test `Satzglieder.test.ts`):
+
+- Props: `rollen` (`{ data: rollen }`), `texte` (Beschriftungen), `tasks` (je Aufgabe: `modus` `rolle` | `andocken` |
+  `ebene`, `auftrag`, `gruppen` (je `text`, `loesung` = Rollen-id, Gruppen-Index oder `hs`/`ns`; Gruppen ohne `loesung`
+  sind fest und nicht wählbar), `wahl` (die Rollen-ids, die zur Wahl stehen, nur `rolle`), `imPraedikat` (bei `rolle`:
+  das Subjekt steckt im Prädikat → ein Extra-Knopf je Aufgabe), `falsch` (je Rolle/Ziel die Meldung), `regel`,
+  `deutsch`), `seed`, `checked`.
+- Je wählbare Gruppe eine Radiogruppe (Pfeiltasten), Auswahl mit „●“ und Rollenfarbe + Linie, Stand per
+  `aria-live="polite"` ohne Urteil. Nach „Prüfen“ (checked) erscheint darunter das Satzbild der gewählten Lösung.
+- `check`: jede wählbare Gruppe richtig. `reason`: die Meldung der ersten falschen Gruppe (`falsch` nach gewählter
+  Rolle), sonst `regel`. Nie die Lösung vor „Prüfen“.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Daten `src/data/rollen.yaml`: je Rolle `{ id, name, kurz, frage, farbe, linie }` (ids: `praedikat`, `subjekt`,
+  `akkobjekt`, `datobjekt`, `adverbiale`, `praedikatsnomen`, `attribut`, `nebensatz`). Kein Feld `de`. Kapitel 4
+  ergänzt `praedikativum` als neuen Datensatz.
+- Baustein `Satzbild` (`src/components/Satzbild.vue`, Logik `Satzbild.ts`, Test `Satzbild.test.ts`), nur Anzeige.
+  Props: `rollen` (`{ data: rollen }`), `satz` (Gruppen: `text`, `rolle`, optional `an` (Liste der Gruppen-Indizes, an
+  denen sie hängt; leer = am Kern), `frage` (überschreibt die Frage der Rolle), `nebensatz` (ein eigener Satz, gleiche
+  Form)), `deutsch`, `texte`. HTML/CSS, kein SVG: Oben der lateinische Satz mit Linien je Rolle, darunter der Kern und
+  die Bausteine mit ihrer Frage, Attribute eingerückt unter ihrem Baustein, Nebensatz-Baustein als eingerückter Kasten
+  mit eigenem Kern, unten die Übersetzung und die Legende der verwendeten Rollen. Bei 360 px alles untereinander.
+  `nojs`: der Satz als Liste „Rolle – Wortgruppe – Frage“. Er zeigt nur Erklärsätze, nie einen Übungssatz derselben
+  Seite.
+- Szenenbilder `src/images/szene-*.svg` (eigene Zeichnung, CC-BY-4.0): Schrift ≥ 30 bei 640 px, unten ≥ 50 px frei;
+  zeigen nie eine Lösung.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte Latein (lernapps/apps `map/latein.yaml`, https://lernapps.net/apps/map/latein.json), gelesen
+  2026-11-30: ids, „Ich kann …“, `requires`.
+- Content-Guides der Schwester-Apps #529–#531: Wörter mit Längen und Bedeutungen, Begriffe.
+- en.wiktionary.org (`action=raw`, Kopfzeile la-noun/la-verb/la-adj/la-adv/head) für jedes neue Lemma, 2026-11-30.
+- Wikipedia (de) „Ostia Antica“: Ostia war der Hafen Roms an der Tibermündung.
+
+### Wortliste (Bedeutung, Lernangabe)
+
+Aus den Schwester-Apps (gleiche Bedeutung): Nomen nauta, nautae m. Seemann; mercātor, mercātōris m. Händler;
+servus, servī m. Sklave; amīcus, amīcī m. Freund; amīca, amīcae f. Freundin; puer, puerī m. Junge; puella, puellae
+f. Mädchen; pater, patris m. Vater; vīlla, vīllae f. Landhaus; forum, forī n. Marktplatz; dōnum, dōnī n. Geschenk;
+epistula, epistulae f. Brief; tempestās, tempestātis f. Sturm; agricola, agricolae m. Bauer; rēx, rēgis m. König.
+Verben (3. Person, Infinitiv in Klammern): exspectāre warten auf, erwarten; vocāre rufen; clāmāre (laut) rufen,
+schreien; salūtāre grüßen; portāre tragen; spectāre anschauen; labōrāre arbeiten; nāvigāre segeln; timēre fürchten;
+vidēre sehen; habēre haben; narrāre erzählen; dare geben (nur Präsens); esse sein; posse können; adesse da sein.
+Adverbien: hodiē heute; saepe oft; subitō plötzlich; statim sofort; tandem endlich; iam schon; nōn nicht.
+Adjektive: magnus groß; parvus klein; laetus froh; longus lang; pulcher schön; miser arm, elend; bonus gut.
+
+Neu, in Wiktionary geprüft: Claudia; Titus; amphora, amphorae f. Amphore (Krug); ventus, ventī m. Wind; lītus,
+lītoris n. Strand, Ufer; nāvis, nāvis f. Schiff (nur nāvem); vīnum, vīnī n. Wein; frūmentum, frūmentī n. Getreide;
+cista, cistae f. Kiste; unda, undae f. Welle; gubernātor, gubernātōris m. Steuermann; fīlia, fīliae f. Tochter;
+novus, -a, -um neu; multus, -a, -um viel; fessus, -a, -um müde; mōnstrāre zeigen; respondēre antworten (nur Präsens);
+placēre gefallen; gaudēre sich freuen (nur Präsens); crās morgen; diū lange; bene gut; libenter gern; māne früh am
+Morgen; nox, noctis f. Nacht (nocte „in der Nacht“); propter (+ Akk.) wegen; postquam nachdem; dum während; quod weil; quia
+weil; quamquam obwohl; sī wenn, falls; nisi wenn nicht; nam denn; quis? wer?; quid? was?; ubi? wo?; cūr? warum?
+Neue Wörter hier eintragen, wenn eine Seite sie zuerst braucht.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenzen aus `map/latein.yaml` (Strang satzlehre) mit ihren ids; jedes `requires` steht auf einer früheren
+   Seite, in einer Wiederholungsseite oder in einer Schwester-App.
+2. Ordner `src/<kapitel-id>/` mit `chapter.yaml` (title, summary, pages); in `src/app.yaml` an `chapters` anhängen.
+3. Neue Rollen als Datensatz in `src/data/rollen.yaml` (Farbe **und** Linie, beide in der Legende). Prädikativum:
+   Gruppe mit `an: [subjekt-index]` und Rolle `praedikativum` (dockt an Kern und Subjekt). Relativsatz: Gruppe mit
+   `nebensatz` und `an: [bezugswort-index]`.
+4. Jede Seite nach „Content structure“; neue Wörter erst in Wiktionary prüfen und in die Wortliste oben eintragen.
+5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. 1 bis 3 ihrer Übungen in
+   `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`, 360-px-Durchsicht, Lernenden- und Fachprüfung;
+   Commit auf `increment/<stufe>` mit Conventional Commits.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+Aus den Schwester-Apps übernommen:
+
+- Ein Fehler einer `choice`-Aufgabe ist das Lückenwort; ein ganzer Satz passt nie (#531).
+- Ein Datenfeld namens `de` macht den Datensatz zur Sprachkarte: `bedeutung` verwenden (#531).
+- Ein Text mit „: “ in einem YAML-Skalar ohne Anführungszeichen bricht die Datei (#531).
+- Auswahl mit „●“, nicht „✓“: ein Haken neben einer falschen Antwort las sich als „richtig“ (#531).
+- Merke-Kästen nennen Regeln, nicht das Wort einer Übung derselben Seite (#529).
+- Story-Fakten (Alter, wer wem gehört) vor jedem Übungssatz prüfen (#530).
