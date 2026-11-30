@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Prädikat und seine Bausteine
+summary: >-
+  Prädikat, Subjekt, Objekte, adverbiale Bestimmungen und Prädikatsnomen: Satzglieder mit Fragen finden und im
+  Satzbild an das Prädikat andocken. Dazu die drei Satzarten.
+pages: [subjekt-und-praedikat]

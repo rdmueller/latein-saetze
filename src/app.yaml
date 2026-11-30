@@ -1,10 +1,12 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: latein/satzlehre
+title: Sätze bauen und zerlegen
+intro: >-
+  Ein lateinischer Satz ist um sein Prädikat gebaut: Die anderen Satzglieder docken daran an wie Bausteine, und du
+  findest sie mit Fragen wie „Wer oder was?“ oder „Wen oder was?“. Im Satzbild siehst du, was woran hängt. Die
+  Beispiele spielen im Hafen von Ostia, dem Hafen des alten Rom: Claudia und ihr Freund Titus warten dort auf das
+  Schiff von Claudias Vater, einem Händler. Die beiden und ihre Geschichte sind erfunden. Für Latein als zweite
+  Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [thema]
+chapters: [praedikat]
