@@ -381,7 +381,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] Seite zusammen/kng-kongruenz: KNG über Abstand und Deklinationen, Rückblick Satzbild Kapitel 2
 - [x] Seite satz-im-satz/hauptsatz-und-nebensatz: Einrückmethode, Modus ebene, Nebensatz als Baustein
 - [x] Seite satz-im-satz/adverbialsaetze-indikativ: postquam, dum, quod, quia, quamquam mit Sinnrichtung
-- [ ] Seite satz-im-satz/konditionalsaetze: sī und nisi (Realis), Rückblick Satzbild Kapitel 3
+- [x] Seite satz-im-satz/konditionalsaetze: sī und nisi (Realis), Rückblick Satzbild Kapitel 3
 - [ ] Szenenbilder je Kapitel (Hafen, Ausladen, Seemann erzählt) zeichnen und einbinden
 - [ ] Fachprüfung (Latein-Lehrkraft) der ganzen App als eigener Sub-Agent, Befunde beheben
 <!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
