@@ -421,7 +421,8 @@ blocks:
               - answer: Die Mädchen schlafen.
                 message: "puella ist Singular, das zeigt auch dormit mit -t. Also: ein Mädchen."
           - target: Mercātōrem salūtat.
-            source: ((Er|Sie|Es) grüßt den Händler.|Den Händler grüßt (er|sie|es).)
+            source: (Er|Sie|Es) grüßt den Händler.
+            accepted: [Den Händler grüßt er., Den Händler grüßt sie., Den Händler grüßt es.]
             mistakes:
               - answer: Der Händler grüßt.
                 message: "mercātōrem ist Akkusativ (-em): Er wird gegrüßt. Das Subjekt steckt in -t: er oder sie."
