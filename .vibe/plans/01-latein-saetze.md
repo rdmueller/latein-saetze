@@ -378,7 +378,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
 - [x] Seite praedikat/satzarten: Satzarten, Fragewort als Satzglied, Rückblick Satzbild Kapitel 1
 - [x] Kapitel zusammen: Wiederholung adjektive-a-o-deklination und Seite attribut (Modus andocken)
-- [ ] Seite zusammen/kng-kongruenz: KNG über Abstand und Deklinationen, Rückblick Satzbild Kapitel 2
+- [x] Seite zusammen/kng-kongruenz: KNG über Abstand und Deklinationen, Rückblick Satzbild Kapitel 2
 - [ ] Seite satz-im-satz/hauptsatz-und-nebensatz: Einrückmethode, Modus ebene, Nebensatz als Baustein
 - [ ] Seite satz-im-satz/adverbialsaetze-indikativ: postquam, dum, quod, quia, quamquam mit Sinnrichtung
 - [ ] Seite satz-im-satz/konditionalsaetze: sī und nisi (Realis), Rückblick Satzbild Kapitel 3
