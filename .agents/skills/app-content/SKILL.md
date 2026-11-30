@@ -229,3 +229,10 @@ Aus dieser App:
   Beispiele in Rückmeldungen nur mit solchen Wörtern (Fachprüfung der Musterseite).
 - Mehrdeutige Formen (puerī, nautae, lītus) nie mit nur einer Lesart erklären (Fachprüfung der Musterseite).
 - Rückmeldungen nennen nicht das abgefragte Wort mit seiner Lösung (Fachprüfung der Musterseite).
+- `Satzglieder` meldet die Antwort erst, wenn jede Gruppe gewählt ist; sonst las „Leider nicht richtig“ sich als Urteil
+  über eine richtige Teilwahl. Die Meldung beginnt mit „Schau noch einmal auf „…“.“ (Lernenden-Check).
+- In `language-task` `choice` darf die Vorgabe (`source`) die Lösung nicht verraten: das Verb mit Bedeutung statt des
+  deutschen Satzes, wenn Zahl oder Person gefragt ist (Lernenden-Check).
+- Kein Merke-Kasten direkt vor einer wahr/falsch-Aussage, die er beantwortet (Lernenden-Check).
+- Wortgruppen in `Satzglieder` ohne Satzzeichen (sonst „cantat.:“ in Meldungen; Lernenden-Check).
+- Übersetzungen: Synonyme der Wortliste als Varianten zulassen (erwarten, begrüßen; Lernenden-Check).

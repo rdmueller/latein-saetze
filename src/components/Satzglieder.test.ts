@@ -118,9 +118,9 @@ test("roles: the solution is right, the first noun as subject is wrong with its 
   expect(check(rolleAufgabe, right)).toBe(true);
   const falsch = { wahl: ["subjekt", "subjekt", "praedikat"], subjekt: "wort" };
   expect(check(rolleAufgabe, falsch)).toBe(false);
-  expect(reason(rolleAufgabe, falsch)).toBe("-em ist Akkusativ, wie rēgem.");
+  expect(reason(rolleAufgabe, falsch)).toBe("Schau noch einmal auf „Mercātōrem“. -em ist Akkusativ, wie rēgem.");
   expect(reason(rolleAufgabe, { wahl: ["akkobjekt", "praedikat", "subjekt"], subjekt: "wort" })).toBe(
-    "Frag das Prädikat: Wer oder was?",
+    "Schau noch einmal auf „nauta“. Frag das Prädikat: Wer oder was?",
   );
   expect(reason(rolleAufgabe, right)).toBeUndefined();
 });
@@ -139,10 +139,10 @@ test("andocken: the attribute hangs at the word of the same KNG (UC kng-kongruen
   expect(optionen(andockAufgabe, 0)).toEqual(["1", "2", "3"]);
   expect(check(andockAufgabe, { wahl: ["2", undefined, undefined, undefined] })).toBe(true);
   expect(reason(andockAufgabe, { wahl: ["1", undefined, undefined, undefined] })).toBe(
-    "mercātor ist Nominativ, magnam Akkusativ.",
+    "Schau noch einmal auf „Magnam“. mercātor ist Nominativ, magnam Akkusativ.",
   );
   expect(reason(andockAufgabe, { wahl: ["3", undefined, undefined, undefined] })).toBe(
-    "Gleicher Kasus, Numerus, Genus.",
+    "Schau noch einmal auf „Magnam“. Gleicher Kasus, Numerus, Genus.",
   );
   expect(label(andockAufgabe, "2", props)).toBe("amphoram");
   expect(satzbild(andockAufgabe, solution(andockAufgabe))[0]).toEqual({ text: "Magnam", rolle: "attribut", an: [2] });
@@ -152,7 +152,9 @@ test("ebene: main and subordinate clause (UC hauptsatz-und-nebensatz)", () => {
   expect(check(ebeneAufgabe, { wahl: ["hs", "ns"] })).toBe(true);
   expect(check(ebeneAufgabe, { wahl: ["ns", "hs"] })).toBe(false);
   expect(check(ebeneAufgabe, wrong(ebeneAufgabe))).toBe(false);
-  expect(reason(ebeneAufgabe, { wahl: ["hs", "hs"] })).toBe("Eine Subjunktion öffnet einen Nebensatz.");
+  expect(reason(ebeneAufgabe, { wahl: ["hs", "hs"] })).toBe(
+    "Schau noch einmal auf „quod nāvis adest“. Eine Subjunktion öffnet einen Nebensatz.",
+  );
 });
 
 test("an incomplete or malformed answer is not right", () => {
@@ -175,7 +177,7 @@ test("describe, params and show state the task and its solution", () => {
   expect(d.task).toBe("Bestimme jedes Satzglied. [Mercātōrem] [nauta] [salūtat]");
   expect(d.solution).toContain("Mercātōrem: Akk.-Objekt");
   expect(d.solution).toContain("eigenes Wort");
-  expect(describe(stecktAufgabe, props, "de").solution).toContain("im Prädikat (-t: er/sie)");
+  expect(describe(stecktAufgabe, props, "de").solution).toContain("Subjekt: -t: er/sie");
   expect(describe(andockAufgabe, props, "de").solution).toContain("Magnam hängt an amphoram");
   expect(params(rolleAufgabe, props, "de")["Satz"]).toBe("[Mercātōrem] [nauta] [salūtat]");
   expect(show(solution(rolleAufgabe), rolleAufgabe, props)).toBe(

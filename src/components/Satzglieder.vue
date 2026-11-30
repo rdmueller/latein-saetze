@@ -6,7 +6,7 @@
 import { computed, ref, useId, watch } from "vue";
 import Satzbild from "./Satzbild.vue";
 import { rolleVon } from "./Satzbild.ts";
-import { check, generate, label, optionen, satzbild, subjektLoesung, waehlbar } from "./Satzglieder.ts";
+import { check, generate, label, optionen, satzbild, subjektLoesung, vollstaendig, waehlbar } from "./Satzglieder.ts";
 import type { Answer } from "./Satzglieder.ts";
 
 const props = defineProps<{
@@ -76,9 +76,9 @@ const antwort = computed<Answer>(() => {
   return answer;
 });
 
+// Only a complete answer goes to the explainer: "Prüfen" with a group open then asks to choose for every group.
 function melde(): void {
-  const leer = wahl.value.every((w) => w === undefined) && subjekt.value === undefined;
-  emit("answer", leer ? undefined : antwort.value);
+  emit("answer", vollstaendig(task.value, antwort.value) ? antwort.value : undefined);
 }
 
 function waehle(index: number, wert: string): void {
@@ -216,6 +216,10 @@ const zeilen = computed(() => {
 </template>
 
 <style scoped>
+.satzglieder {
+  position: relative;
+}
+
 .satzglieder-gruppe {
   --rolle: var(--rolle-hell);
 }
@@ -352,8 +356,18 @@ const zeilen = computed(() => {
 }
 
 .satzglieder-stand {
-  margin: 0.5rem 0 0;
-  color: var(--page-muted);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (pointer: coarse) {
+  .satzglieder-tastatur {
+    display: none;
+  }
 }
 
 .satzglieder-tastatur {

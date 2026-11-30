@@ -333,6 +333,7 @@ const teileVon = <T extends Teil>(teile: readonly T[]): T[] => sichtbar(teile);
 
 .satzbild-verborgen {
   font-style: italic;
+  text-decoration: none;
 }
 
 .satzbild-attribut,

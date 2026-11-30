@@ -155,7 +155,8 @@ export function reason(task: Aufgabe, answer: Answer, _props?: unknown, _lang?: 
   for (let i = 0; i < task.gruppen.length; i++) {
     if (!waehlbar(task, i) || wahl[i] === richtig(task, i)) continue;
     const eigene = task.falsch?.find((f) => f.gruppe === i && f.wahl === wahl[i]);
-    return eigene?.message ?? task.regel;
+    const wort = (task.gruppen[i]?.text ?? "").replace(/[.,!?;:]+$/, "");
+    return `Schau noch einmal auf „${wort}“. ${eigene?.message ?? task.regel}`;
   }
   const eigene = task.falsch?.find((f) => f.gruppe === -1 && f.wahl === answer?.subjekt);
   return eigene?.message ?? task.regel;
@@ -217,7 +218,7 @@ export function describe(task: Aufgabe, props: Pick<Props, "rollen" | "texte">, 
     loesung.subjekt === undefined
       ? ""
       : loesung.subjekt === "steckt"
-        ? ` Das Subjekt steckt im Prädikat (${task.steckt ?? ""}).`
+        ? ` Subjekt: ${task.steckt ?? ""}.`
         : " Das Subjekt steht als eigenes Wort im Satz.";
   return {
     task: `${task.auftrag} ${satz(task)}`,
