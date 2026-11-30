@@ -375,7 +375,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] Seite praedikat/das-brauchst-du (Wiederholung personalendungen, kasus-numerus-genus, esse-und-posse, imperativ) mit einer Übung
 - [x] Seite praedikat/objekte: Satzbild mit Akk.- und Dat.-Objekt, Übungen
 - [x] Seite praedikat/adverbiale-bestimmung: Satzbild mit Wo/Wann/Wie/Warum, drei Gestalten, Übungen
-- [ ] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
+- [x] Seite praedikat/praedikatsnomen: Kern aus esse + Prädikatsnomen, Abgrenzung zum Objekt, Übungen
 - [ ] Seite praedikat/satzarten: Satzarten, Fragewort als Satzglied, Rückblick Satzbild Kapitel 1
 - [ ] Kapitel zusammen: Wiederholung adjektive-a-o-deklination und Seite attribut (Modus andocken)
 - [ ] Seite zusammen/kng-kongruenz: KNG über Abstand und Deklinationen, Rückblick Satzbild Kapitel 2

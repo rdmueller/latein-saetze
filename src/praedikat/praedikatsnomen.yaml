@@ -1,0 +1,340 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Prädikatsnomen
+description: "esse braucht eine Ergänzung im Nominativ: das Prädikatsnomen erkennen, vom Objekt unterscheiden und übersetzen."
+competencies: [praedikatsnomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer ist der Mann am Steuer?
+    blocks:
+      - type: text
+        text: >-
+          Im Hafen liegt ein anderes Schiff. Claudia zeigt auf einen Mann am Steuer und fragt, wer das ist. Der Seemann antwortet.
+
+
+          Nach dieser Seite kannst du ein **Prädikatsnomen** bei esse (sein) erkennen und übersetzen und es von einem
+          Objekt unterscheiden. Auf den Seiten davor hast du Subjekt, Objekte und adverbiale Bestimmungen kennengelernt.
+      - type: single-choice
+        id: pn-einstieg
+        text: "Der Seemann sagt: „Gubernātor est.“ (gubernātor: der Steuermann) Was bedeutet das?"
+        options:
+          - text: Er ruft den Steuermann.
+            correct: false
+            info: "Für „ruft“ stünde vocat, und „den Steuermann“ hieße gubernātōrem (Akkusativ)."
+          - text: Er sieht den Steuermann.
+            correct: false
+            info: "Für „sieht“ stünde videt. est ist eine Form von esse: „er, sie, es ist“."
+          - text: Er ist der Steuermann.
+            correct: true
+            info: "est heißt „er ist“, gubernātor steht im Nominativ: Er ist der Steuermann."
+        explanation: >-
+          est allein sagt nur „er ist“. Erst gubernātor sagt, was er ist. gubernātor steht im Nominativ, nicht im
+          Akkusativ.
+  - type: section
+    id: satzbild
+    title: esse braucht eine Ergänzung
+    blocks:
+      - type: text
+        text: >-
+          „Mārcus est“ heißt nur „Marcus ist (da)“. Meist braucht esse eine Ergänzung, die sagt, was oder wie jemand
+          ist. Diese Ergänzung heißt **Prädikatsnomen**. Sie bildet mit esse zusammen das Prädikat. Darum steht sie im
+          Satzbild im Kern, rot und doppelt gestrichelt unterstrichen. Du findest sie mit der Frage „Was ist …?“ oder
+          „Wie ist …?“.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Mārcus
+              rolle: subjekt
+            - text: servus
+              rolle: praedikatsnomen
+            - text: est
+              rolle: praedikat
+          deutsch: Marcus ist ein Sklave.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Mārcus servus est.“ (Marcus ist ein Sklave.): Der Kern besteht aus servus (Prädikatsnomen) und
+          est (Prädikat). Am Kern dockt das Subjekt Mārcus an (Wer oder was?).
+      - type: text
+        text: >-
+          Das Prädikatsnomen steht im **Nominativ**, genau wie das Subjekt. Es kann ein Nomen sein oder ein Adjektiv,
+          das sagt, wie jemand ist.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Nauta
+              rolle: subjekt
+            - text: laetus
+              rolle: praedikatsnomen
+            - text: est
+              rolle: praedikat
+          deutsch: Der Seemann ist froh.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Nauta laetus est.“ (Der Seemann ist froh.): Der Kern besteht aus laetus (Prädikatsnomen) und est
+          (Prädikat). Am Kern dockt das Subjekt nauta an.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Prädikatsnomen oder Objekt? Schau auf das Prädikat und den Fall. Bei esse steht kein Akkusativobjekt: Die
+              Ergänzung steht im Nominativ. Bei einem anderen Verb steht das Objekt im Akkusativ: „Mārcus servum vocat.“
+              heißt „Marcus ruft den Sklaven.“ Und nicht jedes esse hat ein Prädikatsnomen: Eine Ortsangabe ist eine
+              adverbiale Bestimmung („ist am Strand“).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: v wie w, ae wie „ai“. Bei Adjektiven stehen die Formen für männlich, weiblich und sächlich.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: gubernātor, gubernātōris
+            source: der Steuermann
+            gender: m
+          - target: amīcus, amīcī
+            source: der Freund
+            gender: m
+          - target: cista, cistae
+            source: die Kiste
+            gender: f
+          - target: vīnum, vīnī
+            source: der Wein
+            gender: n
+          - target: fessus, fessa, fessum
+            source: müde
+          - target: magnus, magna, magnum
+            source: groß
+          - target: bonus, bona, bonum
+            source: gut
+          - target: esse, sum
+            source: sein
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        component: Satzglieder
+        id: pn-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Titus
+                  loesung: subjekt
+                - text: amīcus
+                  loesung: praedikatsnomen
+                - text: est
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: akkobjekt
+                  message: "-us ist in der o-Deklination Nominativ, kein Akkusativ. Bei esse steht die Ergänzung im Nominativ: Prädikatsnomen."
+              regel: "esse + Nominativ: Die Ergänzung sagt, was jemand ist. Sie gehört zum Kern."
+              deutsch: Titus ist ein Freund.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Titus
+                  loesung: subjekt
+                - text: amīcum
+                  loesung: akkobjekt
+                - text: salūtat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: praedikatsnomen
+                  message: "Ein Prädikatsnomen gibt es nur bei esse, und es steht im Nominativ. Hier steht ein anderes Verb und ein Akkusativ (-um): Wen grüßt er?"
+              regel: "Erst das Prädikat ansehen: esse oder ein anderes Verb? Dann den Fall."
+              deutsch: Titus grüßt den Freund.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Gubernātor
+                  loesung: subjekt
+                - text: hodiē
+                  loesung: adverbiale
+                - text: fessus
+                  loesung: praedikatsnomen
+                - text: est
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              falsch:
+                - gruppe: 2
+                  wahl: adverbiale
+                  message: "Ein Adjektiv mit Endung im Nominativ bei esse sagt, wie jemand ist: Prädikatsnomen. Frag: Wie ist er?"
+                - gruppe: 1
+                  wahl: praedikatsnomen
+                  message: "Ein Adverb wie crās hat keine Endung und sagt, wann: adverbiale Bestimmung."
+              regel: "Frag: Wann? (adverbiale Bestimmung) Wie ist er? (Prädikatsnomen)"
+              deutsch: Der Steuermann ist heute müde.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Nautae
+                  loesung: subjekt
+                - text: in lītore
+                  loesung: adverbiale
+                - text: sunt
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: praedikatsnomen
+                  message: "Ein Präpositionalausdruck sagt, wo jemand ist: adverbiale Bestimmung. Ein Prädikatsnomen steht im Nominativ ohne Präposition."
+                - gruppe: 0
+                  wahl: praedikatsnomen
+                  message: "-ae kann Gen./Dat. Sg. oder Nom. Pl. sein. sunt hat -nt: Hier ist es Nom. Pl. Frag: Wer oder was ist am Strand?"
+              regel: "Nicht jedes esse hat ein Prädikatsnomen: Wo? fragt nach einer adverbialen Bestimmung."
+              deutsch: Die Seeleute sind am Strand.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Fessī
+                  loesung: praedikatsnomen
+                - text: sumus
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              subjektFrage: true
+              steckt: "steckt in sumus: wir"
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "sumus heißt „wir sind“: Das Subjekt steckt im Prädikat. Ein Adjektiv bei esse sagt, wie jemand ist."
+                - gruppe: -1
+                  wahl: wort
+                  message: "Das Adjektiv sagt, wie jemand ist, nicht wer. Wer? steckt in sumus: wir."
+              regel: "sumus = wir sind. Das Adjektiv sagt, wie wir sind: Prädikatsnomen."
+              deutsch: Wir sind müde.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Cista
+                  loesung: subjekt
+                - text: magna
+                  loesung: praedikatsnomen
+                - text: est
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, praedikatsnomen, adverbiale]
+              falsch:
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "Bei esse stehen zwei Nominative: das Subjekt (worüber etwas gesagt wird: ein Ding) und das Prädikatsnomen (wie es ist)."
+              regel: "Worüber wird etwas gesagt? Das ist das Subjekt. Was wird über es gesagt? Das Prädikatsnomen."
+              deutsch: Die Kiste ist groß.
+        examples:
+          accepted:
+            - { answer: { wahl: [subjekt, praedikatsnomen, praedikat] }, seed: 1 }
+            - { answer: { wahl: [praedikatsnomen, praedikat], subjekt: steckt }, seed: 5 }
+          rejected:
+            - { answer: { wahl: [subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [subjekt, praedikatsnomen, praedikat] }, seed: 4 }
+      - type: language-task
+        id: pn-waehlen
+        task: Welche Form passt? Wähle.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "Titus [amīcus] est."
+            source: Titus ist ein Freund.
+            distractors: [[amīcum]]
+            mistakes:
+              - answer: amīcum
+                message: "Bei esse steht die Ergänzung im Nominativ (-us), nicht im Akkusativ."
+          - target: "Claudia [amīcum] vocat."
+            source: Claudia ruft den Freund.
+            distractors: [[amīcus]]
+            mistakes:
+              - answer: amīcus
+                message: "vocāre ist nicht esse: Wen ruft sie? Das Objekt steht im Akkusativ (-um)."
+          - target: "Gubernātor [fessus] est."
+            source: Der Steuermann ist müde.
+            distractors: [[fessum]]
+            mistakes:
+              - answer: fessum
+                message: "Bei esse steht das Prädikatsnomen im Nominativ wie das Subjekt, nicht im Akkusativ."
+          - target: "Gubernātor [nautam] vocat."
+            source: Der Steuermann ruft den Seemann.
+            distractors: [[nauta]]
+            mistakes:
+              - answer: nauta
+                message: "vocāre ist nicht esse: Wen ruft er? Das Objekt steht im Akkusativ (a-Deklination: -am)."
+        explanation: Bei esse steht das Prädikatsnomen im Nominativ, bei anderen Verben das Objekt im Akkusativ.
+      - type: true-false
+        id: pn-wahr
+        text: Ein Prädikatsnomen kann auch ein Adjektiv sein.
+        answer: true
+        hint: "Denk an einen Satz, der sagt, wie jemand ist."
+        explanation: >-
+          Ein Adjektiv bei esse sagt, wie jemand ist: „Gubernātor fessus est.“ – Der Steuermann ist müde.
+      - type: multiple-choice
+        id: pn-alle
+        text: In welchen Sätzen steht ein Prädikatsnomen? Kreuze alle an.
+        options:
+          - text: Vīnum bonum est.
+            correct: true
+            info: "bonum sagt bei est, wie der Wein ist: Prädikatsnomen."
+          - text: Puer vīnum portat.
+            correct: false
+            info: "portāre ist nicht esse. vīnum ist hier das Akkusativobjekt: Was trägt er?"
+          - text: Gubernātor nauta est.
+            correct: true
+            info: "nauta sagt bei est, was der Steuermann ist: Prädikatsnomen im Nominativ."
+          - text: Amīcī in vīllā sunt.
+            correct: false
+            info: "in vīllā (im Landhaus) sagt, wo sie sind: eine adverbiale Bestimmung."
+        explanation: Ein Prädikatsnomen gibt es nur bei esse. Es sagt, was oder wie das Subjekt ist.
+      - type: language-task
+        id: pn-bilden
+        task: "Übersetze ins Lateinische. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok, case: ok }
+        items:
+          - source: Titus ist müde.
+            target: (Titus fessus est|Fessus est Titus|Titus est fessus).
+            mistakes:
+              - answer: Titus fessum est.
+                message: "Bei esse steht das Prädikatsnomen im Nominativ: fessus, nicht fessum."
+          - source: Die Kiste ist groß.
+            target: (Cista magna est|Magna est cista|Cista est magna).
+            mistakes:
+              - answer: Cista magnam est.
+                message: "Bei esse steht das Prädikatsnomen im Nominativ: magna, nicht magnam."
+              - answer: Cista magnus est.
+                message: "cista ist weiblich: Das Adjektiv hat die weibliche Form magna."
+        explanation: Subjekt und Prädikatsnomen stehen beide im Nominativ; das Prädikat ist eine Form von esse.
+      - type: text
+        text: >-
+          Jetzt weiß Claudia, wer der Steuermann ist. Da ruft Titus: Am Horizont taucht etwas auf! Auf der nächsten
+          Seite lernst du, wie man auf Latein ruft, fragt und erzählt: die Satzarten.
