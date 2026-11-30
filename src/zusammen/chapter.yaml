@@ -4,3 +4,10 @@ summary: >-
   Attribute hängen an anderen Bausteinen: erkennen, zu welchem Wort ein Attribut gehört, auch wenn es weit entfernt
   steht. Dabei hilft die KNG-Regel.
 pages: [wiederholung, attribut, kng-kongruenz]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammen/attribut/#attr-bausteine
+        - /zusammen/attribut/#attr-bausteine
+        - /zusammen/kng-kongruenz/#kng-bausteine
+        - /zusammen/kng-kongruenz/#kng-alle

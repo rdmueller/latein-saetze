@@ -4,3 +4,13 @@ summary: >-
   Ein Nebensatz ist ein ganzer Satz, der als ein Baustein im Hauptsatz andockt: Haupt- und Nebensätze unterscheiden,
   Subjunktionen und ihre Sinnrichtung bestimmen, Bedingungen verstehen.
 pages: [hauptsatz-und-nebensatz, adverbialsaetze-indikativ, konditionalsaetze]
+selfAssessment:
+  pages:
+    - exercises:
+        - /satz-im-satz/hauptsatz-und-nebensatz/#hn-bausteine
+        - /satz-im-satz/hauptsatz-und-nebensatz/#hn-ende
+        - /satz-im-satz/adverbialsaetze-indikativ/#as-bausteine
+    - exercises:
+        - /satz-im-satz/adverbialsaetze-indikativ/#as-waehlen
+        - /satz-im-satz/konditionalsaetze/#ks-bausteine
+        - /satz-im-satz/konditionalsaetze/#ks-sinn
