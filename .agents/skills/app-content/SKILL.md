@@ -186,6 +186,8 @@ vidēre sehen; habēre haben; narrāre erzählen; dare geben (nur Präsens); ess
 Adverbien: hodiē heute; saepe oft; subitō plötzlich; statim sofort; tandem endlich; iam schon; nōn nicht.
 Adjektive: magnus groß; parvus klein; laetus froh; longus lang; pulcher schön; miser arm, elend; bonus gut.
 
+Aus #531 (dort geprüft): cantāre singen; rīdēre lachen; dormīre schlafen; et und.
+
 Neu, in Wiktionary geprüft: Claudia; Titus; amphora, amphorae f. Amphore (Krug); ventus, ventī m. Wind; lītus,
 lītoris n. Strand, Ufer; nāvis, nāvis f. Schiff (nur nāvem); vīnum, vīnī n. Wein; frūmentum, frūmentī n. Getreide;
 cista, cistae f. Kiste; unda, undae f. Welle; gubernātor, gubernātōris m. Steuermann; fīlia, fīliae f. Tochter;
@@ -219,3 +221,11 @@ Aus den Schwester-Apps übernommen:
 - Auswahl mit „●“, nicht „✓“: ein Haken neben einer falschen Antwort las sich als „richtig“ (#531).
 - Merke-Kästen nennen Regeln, nicht das Wort einer Übung derselben Seite (#529).
 - Story-Fakten (Alter, wer wem gehört) vor jedem Übungssatz prüfen (#530).
+
+Aus dieser App:
+
+- „-us ist Nominativ“ ist falsch (lītus, tempus): Endungen immer mit Deklination nennen (Fachprüfung der Musterseite).
+- Jedes lateinische Wort, auch in Merke und Rückmeldungen, steht im Wortblock der Seite oder einer früheren Seite;
+  Beispiele in Rückmeldungen nur mit solchen Wörtern (Fachprüfung der Musterseite).
+- Mehrdeutige Formen (puerī, nautae, lītus) nie mit nur einer Lesart erklären (Fachprüfung der Musterseite).
+- Rückmeldungen nennen nicht das abgefragte Wort mit seiner Lösung (Fachprüfung der Musterseite).

@@ -22,7 +22,7 @@ blocks:
         options:
           - text: das Schiff
             correct: false
-            info: "nāvem ist ein Akkusativ (Endung -em). Wer etwas tut, steht im Nominativ."
+            info: "nāvem ist ein Akkusativ (Endung -em). Das Subjekt steht im Nominativ."
           - text: er oder sie, hier Claudia
             correct: true
             info: "Die Endung -t von exspectat heißt „er, sie oder es“. Der Seemann meint Claudia."
@@ -38,9 +38,9 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein Satz besteht aus **Satzgliedern**. Ein Satzglied ist ein Wort oder eine Wortgruppe, die zusammen eine
-          Frage beantwortet. Das wichtigste Satzglied ist das **Prädikat** (die Satzaussage): Es sagt, was geschieht.
-          Im Lateinischen ist es ein Verb. Im Satzbild ist das Prädikat der **Kern**, an dem die anderen Satzglieder
+          Ein Satz besteht aus **Satzgliedern**. Ein Satzglied ist ein Wort oder eine Wortgruppe, die beim
+          Umstellen zusammenbleibt und eine Frage beantwortet. Das wichtigste Satzglied ist das **Prädikat** (die Satzaussage): Es sagt, was geschieht.
+          Es enthält immer eine Verbform mit Personalendung. Im Satzbild ist das Prädikat der **Kern**, an dem die anderen Satzglieder
           wie Bausteine **andocken**.
 
 
@@ -104,9 +104,9 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Im Lateinischen ist die Wortstellung frei. Das erste Wort ist nicht immer das Subjekt. In „Clāmant
-              nautae.“ steht das Prädikat vorn und das Subjekt hinten. Entscheidend ist: Das Subjekt steht im
-              Nominativ und passt in der Zahl zum Prädikat (Singular → -t, Plural → -nt).
+              Im Lateinischen ist die Wortstellung frei. Das erste Wort ist nicht immer das Subjekt. In „Clāmat
+              nauta.“ steht das Prädikat vorn und das Subjekt hinten. Entscheidend ist: Das Subjekt steht im
+              Nominativ und passt in der Zahl zum Prädikat (bei einem Nomen als Subjekt: Singular → -t, Plural → -nt).
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -140,11 +140,21 @@ blocks:
           - target: ventus, ventī
             source: der Wind
             gender: m
+          - target: nauta, nautae
+            source: der Seemann
+            gender: m
+          - target: nāvis, nāvis
+            source: das Schiff
+            gender: f
           - target: lītus, lītoris
             source: der Strand, das Ufer
             gender: n
           - target: et
             source: und
+          - target: clāmāre, clāmō
+            source: (laut) rufen, schreien
+          - target: labōrāre, labōrō
+            source: arbeiten
           - target: cantāre, cantō
             source: singen
           - target: rīdēre, rīdeō
@@ -158,7 +168,7 @@ blocks:
           - target: vocāre, vocō
             source: rufen
           - target: timēre, timeō
-            source: fürchten, Angst haben vor
+            source: fürchten
           - target: exspectāre, exspectō
             source: warten auf, erwarten
   - type: section
@@ -220,7 +230,7 @@ blocks:
                   message: "Das Prädikat ist ein Verb und sagt, was geschieht, wie clāmat „er ruft“. Such das Verb mit Personalendung."
                 - gruppe: -1
                   wahl: steckt
-                  message: "Hier steht ein Nomen im Nominativ, das zur Endung -t passt. Dann steht das Subjekt als eigenes Wort da."
+                  message: "Such ein Wort im Nominativ, das in der Zahl zum Prädikat passt. Gibt es eins, steht das Subjekt als eigenes Wort da."
               regel: "Erst das Verb suchen: Das ist das Prädikat. Dann fragen: Wer oder was tut das? Das Subjekt steht im Nominativ."
               deutsch: Das Mädchen singt.
             - modus: rolle
@@ -235,7 +245,7 @@ blocks:
               falsch:
                 - gruppe: 1
                   wahl: anderes
-                  message: "puerī kann Nominativ Plural sein, und rīdent hat die Endung -nt (Plural). Frag: Wer lacht?"
+                  message: "Eine Form auf -ī kann Nom. Pl. sein (wie servī). Das Verb hat -nt (Plural). Welches Wort passt als Nominativ Plural dazu?"
                 - gruppe: 0
                   wahl: subjekt
                   message: "Das erste Wort ist nicht immer das Subjekt. Die Endung -nt zeigt ein Verb, wie in clāmant „sie rufen“."
@@ -250,7 +260,7 @@ blocks:
                   loesung: praedikat
               wahl: [praedikat, subjekt, anderes]
               subjektFrage: true
-              steckt: "(steckt in -t: er/sie)"
+              steckt: "(steckt in -t: er/sie/es)"
               falsch:
                 - gruppe: 0
                   wahl: subjekt
@@ -274,10 +284,10 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Das erste Wort ist nicht immer das Subjekt. -em ist eine Akkusativ-Endung, wie in rēgem. Such den Nominativ."
+                  message: "Das erste Wort ist nicht immer das Subjekt. -em ist eine Akkusativ-Endung, wie in patrem. Such den Nominativ."
                 - gruppe: 1
                   wahl: anderes
-                  message: "servus hat die Nominativ-Endung -us, wie dominus. Frag: Wer ruft?"
+                  message: "servus gehört zur o-Deklination (servus, servī). Dort ist -us Nominativ Singular, wie amīcus. Frag das Prädikat: Wer oder was?"
               regel: "Das Subjekt steht im Nominativ. Frag das Prädikat: Wer oder was ruft?"
               deutsch: Der Sklave ruft den Händler.
             - modus: rolle
@@ -293,7 +303,7 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Die Endung -um ist hier Akkusativ Singular, wie dominum. Außerdem verlangt -nt ein Subjekt im Plural."
+                  message: "Die Endung -um ist hier Akkusativ Singular, wie amīcum. Außerdem verlangt -nt ein Subjekt im Plural."
                 - gruppe: -1
                   wahl: wort
                   message: "Kein Wort steht im Nominativ Plural. Dann steckt das Subjekt in der Endung -nt: sie (Plural)."
@@ -313,7 +323,7 @@ blocks:
               falsch:
                 - gruppe: 1
                   wahl: subjekt
-                  message: "lītus sieht aus wie ein Nominativ, ist aber hier Akkusativ: spectant hat -nt und braucht ein Subjekt im Plural. Zwei Personen mit et sind ein Plural."
+                  message: "Ein Neutrum wie tempus hat im Nom. und Akk. Singular dieselbe Form. Dann entscheidet die Zahl: -nt verlangt ein Subjekt im Plural."
                 - gruppe: 0
                   wahl: anderes
                   message: "Zwei Namen mit et (und) sind zusammen ein Subjekt im Plural, wie „Mārcus et Iūlia“. Sie passen zu -nt."
@@ -337,7 +347,7 @@ blocks:
             distractors: [[rīdet]]
             mistakes:
               - answer: rīdet
-                message: "puerī ist Plural (Nominativ Plural auf -ī, wie servī). Ein Subjekt im Plural verlangt die Endung -nt."
+                message: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es das einzige Nomen, also Nominativ Plural (wie servī in „Servī clāmant.“). Ein Subjekt im Plural verlangt -nt."
           - target: "Pater [labōrat]."
             source: Der Vater arbeitet.
             distractors: [[labōrant]]
@@ -383,7 +393,7 @@ blocks:
             info: "amīca ist Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
           - text: Timētis.
             correct: true
-            info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr habt Angst."
+            info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr fürchtet euch."
         explanation: >-
           Steht kein Wort im Nominativ da, das zum Prädikat passt, steckt das Subjekt in der Personalendung.
       - type: language-task
@@ -403,13 +413,15 @@ blocks:
             mistakes:
               - answer: Er wartet.
                 message: "-nt ist Plural: „sie“ (mehrere). Für „er wartet“ stünde exspectat."
+              - answer: Sie wartet.
+                message: "-nt ist Plural: Mehrere warten. Für eine Person stünde exspectat."
           - target: Puella dormit.
             source: Das Mädchen schläft.
             mistakes:
               - answer: Die Mädchen schlafen.
                 message: "puella ist Singular, das zeigt auch dormit mit -t. Also: ein Mädchen."
           - target: Mercātōrem salūtat.
-            source: (Er|Sie) grüßt den Händler.
+            source: ((Er|Sie|Es) grüßt den Händler.|Den Händler grüßt (er|sie|es).)
             mistakes:
               - answer: Der Händler grüßt.
                 message: "mercātōrem ist Akkusativ (-em): Er wird gegrüßt. Das Subjekt steckt in -t: er oder sie."
@@ -418,4 +430,4 @@ blocks:
       - type: text
         text: >-
           Da ruft ein Seemann vom Wasser her. Er ruft nicht einfach so: Er ruft jemanden. Auf der nächsten Seite
-          lernst du die Bausteine kennen, die das Prädikat außer dem Subjekt noch braucht: die Objekte.
+          lernst du die Bausteine kennen, die das Prädikat außer dem Subjekt oft noch braucht: die Objekte.
