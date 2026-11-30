@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" font-family="sans-serif" font-size="24">
+  <rect width="1200" height="980" fill="#fff"/>
+  <text x="20" y="40" font-size="30" font-weight="bold">Skizze Satzbild (Breit, Kap. 1 → 2 → 3)</text>
+  <!-- Kap 1 -->
+  <text x="20" y="90" font-size="26" font-weight="bold">Kap. 1: Kern + Satzglieder</text>
+  <text x="20" y="130">Mercātōrem nauta in lītore salūtat.</text>
+  <line x1="20" y1="138" x2="160" y2="138" stroke="#2a6" stroke-dasharray="8 5" stroke-width="3"/>
+  <line x1="168" y1="138" x2="238" y2="138" stroke="#06c" stroke-width="3"/>
+  <line x1="248" y1="138" x2="370" y2="138" stroke="#a60" stroke-dasharray="12 4 2 4" stroke-width="3"/>
+  <line x1="380" y1="136" x2="470" y2="136" stroke="#c03" stroke-width="3"/><line x1="380" y1="142" x2="470" y2="142" stroke="#c03" stroke-width="3"/>
+  <rect x="480" y="170" width="200" height="56" rx="8" fill="#fde" stroke="#c03" stroke-width="4"/>
+  <text x="580" y="206" text-anchor="middle" font-weight="bold">salūtat</text>
+  <text x="690" y="206" font-size="20">Prädikat (Kern)</text>
+  <g stroke="#555" stroke-width="2"><line x1="580" y1="226" x2="200" y2="290"/><line x1="580" y1="226" x2="580" y2="290"/><line x1="580" y1="226" x2="960" y2="290"/></g>
+  <text x="240" y="265" font-size="20">Wer?</text><text x="590" y="265" font-size="20">Wen oder was?</text><text x="860" y="265" font-size="20">Wo?</text>
+  <rect x="100" y="290" width="200" height="50" rx="8" fill="#def" stroke="#06c" stroke-width="3"/><text x="200" y="323" text-anchor="middle">nauta</text>
+  <rect x="470" y="290" width="220" height="50" rx="8" fill="#dfe" stroke="#2a6" stroke-width="3" stroke-dasharray="8 5"/><text x="580" y="323" text-anchor="middle">mercātōrem</text>
+  <rect x="850" y="290" width="220" height="50" rx="8" fill="#fed" stroke="#a60" stroke-width="3" stroke-dasharray="12 4 2 4"/><text x="960" y="323" text-anchor="middle">in lītore</text>
+  <text x="20" y="380" font-size="20">Der Seemann grüßt den Händler am Strand.  Legende: Farbe + Linie je Rolle.</text>
+  <!-- Kap 2 -->
+  <text x="20" y="440" font-size="26" font-weight="bold">Kap. 2: + Attribute hängen an Bausteinen</text>
+  <rect x="480" y="470" width="200" height="56" rx="8" fill="#fde" stroke="#c03" stroke-width="4"/><text x="580" y="506" text-anchor="middle" font-weight="bold">portat</text>
+  <g stroke="#555" stroke-width="2"><line x1="580" y1="526" x2="300" y2="580"/><line x1="580" y1="526" x2="860" y2="580"/></g>
+  <rect x="200" y="580" width="200" height="50" rx="8" fill="#def" stroke="#06c" stroke-width="3"/><text x="300" y="613" text-anchor="middle">mercātor</text>
+  <rect x="750" y="580" width="220" height="50" rx="8" fill="#dfe" stroke="#2a6" stroke-width="3" stroke-dasharray="8 5"/><text x="860" y="613" text-anchor="middle">amphoram</text>
+  <line x1="860" y1="630" x2="860" y2="660" stroke="#555" stroke-width="2"/><text x="870" y="652" font-size="20">Was für eine?</text>
+  <rect x="780" y="660" width="160" height="44" rx="22" fill="#fff" stroke="#80c" stroke-width="3"/><text x="860" y="690" text-anchor="middle">magnam</text>
+  <!-- Kap 3 -->
+  <text x="20" y="760" font-size="26" font-weight="bold">Kap. 3: Nebensatz = ganzer Satz, dockt als EIN Baustein an</text>
+  <rect x="480" y="780" width="200" height="56" rx="8" fill="#fde" stroke="#c03" stroke-width="4"/><text x="580" y="816" text-anchor="middle" font-weight="bold">gaudet</text>
+  <g stroke="#555" stroke-width="2"><line x1="580" y1="836" x2="250" y2="880"/><line x1="580" y1="836" x2="850" y2="870"/></g>
+  <rect x="150" y="880" width="200" height="50" rx="8" fill="#def" stroke="#06c" stroke-width="3"/><text x="250" y="913" text-anchor="middle">Titus</text>
+  <text x="700" y="862" font-size="20">Warum?</text>
+  <rect x="640" y="870" width="520" height="90" rx="8" fill="#f6f6f6" stroke="#a60" stroke-width="3" stroke-dasharray="12 4 2 4"/>
+  <text x="660" y="900" font-size="20">quod … (Nebensatz, eigenes Satzbild):</text>
+  <text x="660" y="940">nāvis  ←Wer?—  [adest]</text>
+</svg>

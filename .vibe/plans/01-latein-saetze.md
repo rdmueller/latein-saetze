@@ -25,15 +25,132 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende bauen und zerlegen lateinische Sätze: Sie bestimmen Satzglieder über Fragen (Wer? Wen? Wem? Wo? Wann? Wie?
+Warum?), hängen Attribute an ihr Bezugswort, erkennen Nebensätze als ganze Bausteine und stellen alles in einem
+Satzbild dar, das von Kapitel zu Kapitel wächst. Leitidee (Creator): „Ich weiß, dass ein lateinischer Satz aus
+Satzgliedern um das Prädikat gebaut ist, und kann Satzglieder, Attribute und Nebensätze bestimmen und in einem
+Satzbild darstellen.“
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer` (vom Creator vor dem Start gesetzt): Satzlehre braucht Erklärung mit wachsendem Bild vor dem
+  Üben; `quiz` hat keine Erklärseiten, `interactive` wäre ein einzelnes Modell ohne Kapitel.
+- Strang-App `latein/satzlehre` (Creator), 4 Kapitel; erste Version Kapitel 1–3 (Stufe 5-6), Kapitel 4 (7-8)
+  später als `increment/7-8` nach Go des Creators.
+- Ein Bild für die ganze App: das **Satzbild**. Das Prädikat ist der Kern, Satzglieder docken mit ihrer Frage an,
+  Attribute hängen an Bausteinen, ein Nebensatz dockt als ein Baustein mit eigenem kleinen Satzbild an
+  (Einrückmethode). Gezeichnet von einem Vue-Baustein in HTML/CSS (kein SVG), damit es bei 360 px umbricht und groß
+  lesbar bleibt (guess).
+- Übungsbaustein `Satzglieder`: ein Satz in fertigen Wortgruppen; je Gruppe wählt man eine Rolle (oder das Wort, an
+  dem sie hängt, oder Haupt-/Nebensatz). Kein eingebauter Block kann Rollen, die sich wiederholen, im Satz zuordnen
+  (`matching` ist 1:1). Nach „Prüfen“ zeigt er das fertige Satzbild als Belohnung (guess).
+- Wortgruppen sind vorgegeben, Lernende schneiden nicht selbst: Schneiden wäre ein zweiter Lernschritt und bei
+  360 px fummelig (guess).
+- Markierung wie in deutschen Schulbüchern verbreitet, immer Farbe **und** Linienart: Prädikat doppelt
+  unterstrichen, Subjekt einfach, Objekt gestrichelt, adverbiale Bestimmung strichpunktiert, Prädikatsnomen
+  doppelt-gestrichelt am Prädikat, Attribut gewellt (guess).
+- Geschichte: erfunden, ein Ort mit wiederkehrenden Kindern (Klasse 6): Claudia (11) und ihr Freund Titus (12) im
+  Hafen von Ostia; Claudias Vater ist Händler (mercātor) und wartet auf ein Schiff (guess, Begründung unter Notes).
+- Sprache nur Deutsch (Creator: Reflexionssprache), Latein mit Makrons, Aussprache restituiert, keine Audiodateien
+  (keine Stimme für Latein).
+- Wortschatz nur aus den Schwester-Apps mit gleicher Bedeutung: Nomen der a-/o-/3. Deklination (#529 Kap. 1),
+  Verben Präsens/Imperfekt/v-u-Perfekt/esse/posse (#531 Kap. 1+2), Pronomen #530 Kap. 1 (Creator).
+- Kein `generated`, kein `scope`, keine `open-task` (guess; wie die Schwester-Apps).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Strang:** `latein/satzlehre` (Karte `map/latein.yaml` in lernapps/apps, gelesen 2026-11-30). Die Karte sagt
+`explainerFocus: competency`; der Creator will trotzdem eine Strang-App.
+
+**Kompetenzen nach Kapitel** (ids und „Ich kann …“ aus der Karte, nicht umformuliert):
+
+Kapitel 1 `praedikat` „Das Prädikat und seine Bausteine“ (5-6)
+- `das-brauchst-du` (Wiederholung): `recap: [latein/personalendungen, latein/kasus-numerus-genus,
+  latein/esse-und-posse, latein/imperativ]` – Links auf #531 und #529.
+- `subjekt-und-praedikat` – „… Subjekt und Prädikat bestimmen und erkennen, wenn das Subjekt im Prädikat steckt.“
+- `objekte` – „… Akkusativ- und Dativobjekte erkennen und übersetzen.“
+- `adverbiale-bestimmung` – „… adverbiale Bestimmungen erkennen und sagen, ob sie Ort, Zeit, Art und Weise oder Grund
+  angeben.“
+- `praedikatsnomen` – „… ein Prädikatsnomen bei esse erkennen und übersetzen, zum Beispiel Marcus servus est.“
+- `satzarten` – „… Aussagesatz, Fragesatz und Aufforderungssatz unterscheiden.“
+
+Kapitel 2 `zusammen` „Was zusammengehört“ (5-6)
+- `wiederholung` (Wiederholung): `recap: [latein/adjektive-a-o-deklination]` – Link auf #529.
+- `attribut` – „… Attribute erkennen und dem Wort zuordnen, das sie näher bestimmen.“
+- `kng-kongruenz` – „… mit der KNG-Regel … erkennen, welches Adjektiv zu welchem Substantiv gehört, auch wenn sie weit
+  auseinander stehen.“
+
+Kapitel 3 `satz-im-satz` „Sätze im Satz“ (5-6)
+- `hauptsatz-und-nebensatz` – „… Hauptsätze und Nebensätze an Konjunktionen und Subjunktionen unterscheiden.“
+- `adverbialsaetze-indikativ` – „… Nebensätze mit Subjunktionen wie postquam, dum, quod, quia und quamquam als
+  temporal, kausal oder konzessiv bestimmen und übersetzen.“
+- `konditionalsaetze` – „… ein Bedingungsgefüge mit si oder nisi im Indikativ (Realis) erkennen und übersetzen.“
+
+Kapitel 4 (7-8, später): `praedikativum`, `relativsatz`, `relativischer-satzanschluss`, `fragesaetze`.
+
+**Reihenfolge geprüft** an `requires`: subjekt-und-praedikat ← personalendungen, kasus-numerus-genus (Recap);
+objekte, adverbiale-bestimmung, attribut, hauptsatz-und-nebensatz ← subjekt-und-praedikat; praedikatsnomen ←
+esse-und-posse (Recap); satzarten ← imperativ (Recap); kng-kongruenz ← adjektive-a-o-deklination (Recap Kap. 2),
+attribut; adverbialsaetze-indikativ ← hauptsatz-und-nebensatz; konditionalsaetze ← adverbialsaetze-indikativ.
+Später: relativsatz ← relativpronomen (#530 Kap. 3, noch nicht gebaut), fragesaetze ← interrogativpronomen (dto.).
+
+**Seiten und Voraussetzungen, die die App nicht übt:** jede Seite in Kap. 1 braucht Formen aus #529/#531 →
+Sammel-Wiederholung „Das brauchst du hier“ am Kapitelanfang (je ein Satz + kleine Tabelle + Link, eine Übung).
+Kap. 2 braucht bonus, bona, bonum → kurze Wiederholung. Kap. 3 braucht nur Kap. 1/2. Präpositionen
+(`praepositionen`, #533) erklärt die App nicht: ein Präpositionalausdruck steht mit Bedeutung als Ganzes in der
+Wortliste („in forō – auf dem Marktplatz“).
+
+**Didaktik (Creator):** Satzglieder sind Bausteine, die am Prädikat andocken; man findet sie mit Fragen. Attribute
+hängen an anderen Bausteinen. Nebensätze sind ganze Satzmodelle, die als ein Baustein andocken (Einrückmethode).
+Das Satzbild wächst: Kap. 1 Kern + Satzglieder, Kap. 2 + Attribute, Kap. 3 + Nebensatz-Baustein; Kap. 4 kann
+Relativsatz (Satzmodell, das an einem Wort hängt) und Prädikativum (Baustein mit zwei Andockstellen) anbauen.
+
+**Wie Lernende hinkommen (herleiten, nicht ablesen) und welche Fehlvorstellung die Rückmeldung fängt:**
+- subjekt-und-praedikat: Sie suchen erst das Verb, lesen an der Endung die Person ab und fragen „Wer?“; in vocat
+  steckt „er/sie/es“. Fehler: Das erste Nomen ist das Subjekt (Mārcum vocat Claudia) / ohne Nomen gibt es kein
+  Subjekt.
+- objekte: Fragen „Wen oder was?“ (Akk.) und „Wem?“ (Dat.), Kasus an der Endung prüfen. Fehler: Stellung entscheidet
+  wie im Deutschen; Dativ -ae/-ī mit Nom. Pl. verwechselt (alle Möglichkeiten nennen).
+- adverbiale-bestimmung: Fragen Wo? Wann? Wie? Warum? an das Prädikat; drei Gestalten: Präpositionalausdruck, Adverb,
+  Kasus ohne Präposition (nur als Beispiel: nocte). Fehler: Präpositionalausdruck als Objekt; Adverb als Attribut.
+- praedikatsnomen: Bei esse fragt „Was ist er?“, das Nomen steht im Nominativ wie das Subjekt. Fehler: Prädikatsnomen
+  für ein Akkusativobjekt halten; „est“ allein als „ist“ übersetzen ohne Ergänzung.
+- satzarten: Satzzeichen, Fragewort (quis, quid, ubi, cūr) und Imperativ als Signale. Fehler: Imperativ-Plural für
+  3. Person halten; jeder Satz mit Fragewort am Anfang… (Fragewort steht nicht immer vorn).
+- attribut: Frage „Was für ein …?“ an einen Baustein, nicht ans Prädikat; Attribut zählt nicht als eigenes
+  Satzglied. Fehler: Adjektiv als eigenes Satzglied bestimmen.
+- kng-kongruenz: KNG des Nomens bestimmen, das Adjektiv mit gleichem KNG suchen, auch über Abstand; gleiche Endung ist
+  kein Beweis (agricola bonus, rēx bonus, mercātōrem magnum). Fehler: Endungsgleichheit = Zugehörigkeit.
+- hauptsatz-und-nebensatz: Subjunktion öffnet einen Nebensatz, der mit seinem Prädikat endet; Konjunktion (et, sed,
+  nam) verbindet gleichrangige Sätze. Einrückmethode. Fehler: et als Nebensatzsignal; Nebensatz ohne Prädikat.
+- adverbialsaetze-indikativ: Subjunktion → Sinnrichtung (temporal, kausal, konzessiv) → Frage Wann? Warum? Trotz
+  wessen? Fehler: dum = „solange“/„bis“ in allen Fällen; quamquam „weil“; cum immer „mit“ (Präposition!).
+- konditionalsaetze: sī „wenn, falls“, nisi „wenn nicht“; beide Teile Indikativ = Realis. Fehler: sī mit „ob“
+  übersetzen; nisi als „nicht“ allein.
+
+**Umfang:** Drin: Satzglieder (Subjekt, Prädikat, Akk.-/Dat.-Objekt, adverbiale Bestimmung, Prädikatsnomen),
+Satzarten (Aussage, Frage mit Fragewort, Aufforderung), Attribut (Adjektiv, Possessivpronomen), KNG über Abstand und
+über Deklinationen, Haupt- und Nebensatz, Adverbialsätze im Indikativ (postquam, dum, quod, quia, quamquam, cum + Ind.),
+Konditionalsatz Realis (sī, nisi). Draußen: Funktionen der Fälle (#533, auch Genitivattribut als eigene Kompetenz),
+AcI/Partizipien/nd-Formen (#534), Konjunktiv-Nebensätze und cum + Konj. (#536), Satzbild als Übersetzungsverfahren
+(#537), Fragepartikeln -ne/nōnne/num (Kap. 4). Wörter: nur die Wortlisten der Schwester-Apps (Verben: Präsens,
+Imperfekt, v/u-Perfekt, esse, posse; Nomen: a-, o-, 3. Deklination ohne i-Stämme im Gen. Pl.; Pronomen: ego, tū,
+nōs, vōs, is/ea/id, meus, tuus, noster, vester, suus), plus Adverbien, Subjunktionen und Präpositionalausdrücke,
+jedes Lemma in Wiktionary geprüft. Sprache: Deutsch.
+
+**Geschichte (guess):** Klasse 6 → erfundene Kinder an einem Ort. Ostia war der Hafen Roms (Wikipedia „Ostia
+Antica“, geprüft). Claudia (11, lange dunkle Zöpfe, blaue Tunika) und Titus (12, kurze rote Haare, grüne Tunika)
+helfen Claudias Vater, einem Händler (mercātor; ohne Namen, weil die Schwester-Apps die üblichen Namen schon
+belegen). Kap. 1: Warten auf das Schiff am Hafen. Kap. 2: Das Schiff ist da, die Waren werden ausgeladen (große
+Amphoren, schöne Stoffe: Adjektive). Kap. 3: Der Seemann erzählt vom Sturm (postquam, dum, quod; sī …). Kap. 4
+(später): Wer hat die Amphore genommen? (Relativsatz, Fragesatz).
+
+**Quellen:** Lernlandkarte Latein (lernapps/apps `map/latein.yaml`); Content-Guides der Schwester-Apps
+rdmueller/latein-deklination, latein-konjugation, latein-pronomen (Wortlisten mit Wiktionary-Längen, Bedeutungen,
+Bildsprache); en.wiktionary.org (`action=raw`, Kopfzeilen la-noun/la-verb/la-adv/head) für jedes neue Lemma;
+Wikipedia (de) „Ostia Antica“ für den Ort. Kein Lehrplan nötig (Strang-App, Reihenfolge aus der Karte). Ungeprüft:
+noch keine Einträge der Schwester-Apps im Katalog (lernapps/apps `entries/` hat keine Latein-App) → Wiederholungen
+verlinken die Apps direkt.
 
 ## Explore
 
@@ -44,35 +161,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -82,17 +199,25 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+Aus dem Bauauftrag des Creators (Nachricht an den Builder, lernapps/apps#532):
+
+- Goal: „Ich weiß, dass ein lateinischer Satz aus Satzgliedern um das Prädikat gebaut ist, und kann Satzglieder,
+  Attribute und Nebensätze bestimmen und in einem Satzbild darstellen.“
+- Learners: „Latein ist die 2. Fremdsprache am Gymnasium; 5-6 = 1. und 2. Lernjahr. Reflexionssprache, keine
+  Kommunikationssituationen.“ Stufen 5-6, 7-8.
+- Model and focus: „Satzglieder als Bausteine, die am Prädikat andocken – über Fragen (Wer? Wen? Wem? Wie? Wo? Wann?
+  Warum?). … Das Satzbild wächst von Kapitel zu Kapitel.“ Vorbild: die Schwester-Apps #529, #530, #531 (guess).
+- Hurdles: „Subjekt im Prädikat enthalten (vocat = er/sie/es ruft). Prädikatsnomen nur bei esse (Marcus servus
+  est), nicht mit Objekt verwechseln (Nominativ!). … KNG-Kongruenz auch über Abstand (Sperrung) und bei verschiedenen
+  Deklinationen (agricola bonus, rēx bonus).“
+- Content: der Builder schreibt ihn aus Karte, Auftrag und geprüften Quellen; kein eigenes Material des Creators.
+- Amount: „Erste Version = Kapitel 1–3 (alle 5-6). … Kapitel 4 später als increment/7-8, erst nach meinem Go.“
+- Languages: Deutsch (Reflexionssprache); Latein mit Makrons.
+- Look and feel: fixed by the archetype.
+- Terms: Satzglied, Baustein, andocken, Prädikat, Satzbild, Attribut, Nebensatz als „ganzes Satzmodell“,
+  Einrückmethode (aus dem Auftrag); Fachwörter beim ersten Vorkommen deutsch erklärt.
+- Finding the app: (guess) „Latein Satzglieder bestimmen“, „Satzlehre Latein“, „KNG-Kongruenz“, „Nebensätze
+  Latein“, „Einrückmethode“, „Satzbild“.
 
 ## Plan
 
@@ -120,11 +245,95 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Seiten und Abschnitte.** Jede Inhaltsseite: `einstieg` (Szene in Ostia, Seitenziel „Nach dieser Seite kannst du
+…“, Anschluss an die Vorseite, eine leichte Aufgabe vor jeder Regel) → `satzbild` (Erklärung mit dem wachsenden
+Satzbild; Tabellen höchstens 2 Spalten; `note` „Merke“ nur für die typische Verwechslung) → `woerter`
+(Aussprachehinweis als Text, dann `vocabulary` „Wörter für die Übungen“) → `uebung` (mind. 5 Übungen, leicht →
+schwer, Arten von Seite zu Seite anders gemischt, die letzte in der Geschichte) → letzter Satz: was als Nächstes
+kommt. Kapitelende-Seiten (`satzarten`, `kng-kongruenz`, `konditionalsaetze`) haben `rueckblick`: das Satzbild, wie
+es jetzt steht. Wiederholungsseiten: Text mit den „Ich kann …“-Sätzen, kleine Tabellen, Links auf #529/#531, eine
+Übung. Ort und Figuren stehen in `intro` (nicht auf der Wiederholungsseite, `recap-no-setting`).
+Übungs-ids `<präfix>-<kurzname>`: `wdh-`, `sp-`, `obj-`, `adv-`, `pn-`, `sa-`, `wdh2-`, `attr-`, `kng-`, `hn-`,
+`as-`, `ks-`.
+
+**Darstellungen.**
+- Vue-Baustein `Satzbild` (nur Anzeige). Modell: ein Satz als Liste von Wortgruppen; eine Gruppe ist der Kern
+  (Prädikat), die anderen docken mit Rolle und Frage an („Wer?“, „Wen oder was?“, „Wem?“, „Wo?“ …); ein Attribut
+  dockt an einer Gruppe an („Was für ein?“); ein Nebensatz ist eine Gruppe mit eigenem Satzmodell darin. Breit: Kern
+  oben in der Mitte, Bausteine darunter mit Andocklinie und Frage. Bei 360 px: Kern oben, Bausteine untereinander,
+  jede Frage links am Baustein; Attribute eingerückt unter ihrem Baustein; Nebensatz als eingerückter Kasten mit
+  eigenem Kern (Einrückmethode). Darüber steht der lateinische Satz mit den Linien (doppelt, einfach, gestrichelt,
+  strichpunktiert, gewellt) und darunter die deutsche Übersetzung. Lernhandlung: Lernende lesen am Satzbild ab, wer
+  am Kern andockt und mit welcher Frage; der Text davor sagt, was Kern, Andocklinie, Frage, Farbe und Linie bedeuten.
+  Er zeigt nur Erklärsätze, nie einen Übungssatz derselben Seite. `nojs`: der Satz als Liste „Rolle – Wortgruppe –
+  Frage“. Kap. 4 ergänzt nur Daten: Relativsatz = Nebensatz, der an einer Gruppe hängt (gibt es schon: Attribut-
+  Andocken + Satzmodell); Prädikativum = Gruppe mit zwei Andockstellen (Feld `an` als Liste vorbereiten).
+- Übungsbaustein `Satzglieder` (gibt `answer` aus). Eine Aufgabe = ein Satz in vorgegebenen Wortgruppen und ein
+  Satz von Wahlmöglichkeiten. Drei Modi, alle „je Gruppe eine Wahl“: `rolle` (Prädikat, Subjekt, Akk.-Objekt,
+  Dat.-Objekt, adv. Bestimmung, Prädikatsnomen, „Subjekt steckt im Prädikat“ als eigener Knopf), `andocken` (das Wort,
+  an dem ein Attribut hängt), `ebene` (Hauptsatz oder Nebensatz, Einrückmethode). Je Gruppe eine Radiogruppe
+  (Pfeiltasten), Auswahl mit „●“, Stand per `aria-live` ohne Urteil. `check`: alle Gruppen richtig. `reason`: die
+  Meldung der ersten falschen Gruppe aus `falsch` (je Rolle eine Meldung mit Regel und fremdem Beispiel), sonst die
+  allgemeine Regel. Nach „Prüfen“ (checked) zeigt er unter dem Satz das Satzbild der Lösung. Er kann nicht prüfen,
+  ob Lernende selbst richtig schneiden würden (Gruppen sind vorgegeben), und keine freie Übersetzung.
+- Szenenbilder (SVG, eigene Zeichnung, CC BY 4.0): wenige, je Kapitel eins (Hafen, Ausladen, Seemann erzählt),
+  Schrift ≥ 30 bei 640 px, unten ≥ 50 px frei; sie zeigen nie eine Lösung.
+- Daten: `src/data/rollen.yaml` (je Rolle: id, Name, Frage, Farbe, Linie) – beide Bausteine lesen sie; keine Felder
+  `de`. Kap. 4 ergänzt Rollen (Prädikativum) als Datensatz.
+
+**Muster je Kompetenz** (Form im Explainer, Beispiel):
+| Muster | Art | Form | Beispiel |
+|---|---|---|---|
+| Satzglieder bestimmen | erkennen, zuordnen | `vue-component` `Satzglieder` `rolle` | „Mercātōrem nauta salūtat.“ |
+| Andocken | zuordnen | `Satzglieder` `andocken` | „Magnam mercātor amphoram portat.“ → magnam an amphoram |
+| Einrücken | unterscheiden | `Satzglieder` `ebene` | „Titus gaudet, quod nāvis adest.“ |
+| Frage zuordnen | zuordnen | `matching` Wortgruppe/Satzglied → Frage (≤ 35 Zeichen) | in portū → Wo? |
+| Form wählen | im Satz erkennen | `language-task` `choice`, Lückenwort mit `distractors`; `mistakes.answer` = Lückenwort | „Nautae [clāmant].“ |
+| Alle Möglichkeiten | bestimmen | `multiple-choice` „Kreuze alle Möglichkeiten an“ | puellae: Gen./Dat. Sg., Nom. Pl. |
+| Übersetzen | verstehen | `language-task` `direction: to-source`, `form: { punctuation: ok, case: ok }`, Varianten | „Ubi est nāvis?“ |
+| Stimmt das? | beurteilen | `true-false` mit `hint` | „Ein Attribut ist ein eigenes Satzglied.“ |
+| Übersetzung wählen | verstehen | `single-choice`, drei deutsche Sätze | Prädikatsnomen vs. Objekt |
+| Form bilden | bilden | `language-task` `write` mit `cue`, `form: { accents: ok }`, `mistakes` | „bonus → zu rēx“ → bonus |
+
+**Engagement je Seite** (Einstieg · Wechsel · Belohnung · Geschichte):
+- das-brauchst-du: Selbsttest im Kopf + 1 Zuordnung · Text/Tabelle/Übung · „Du hast alles dabei“ · keine (Ort in
+  `intro`).
+- subjekt-und-praedikat: „Nāvem exspectat.“ – Wer wartet? (wählen) · Satzbild ansehen, bestimmen, Form wählen,
+  übersetzen · erster Kern mit Subjekt · Claudia und Titus warten am Hafen; Ende: Jemand ruft ihnen etwas zu.
+- objekte: „Mercātōrem nauta salūtat.“ – Wer grüßt wen? · Satzbild wächst um Wen?/Wem? · Satz mit drei Bausteinen
+  gebaut · Ein Seemann bringt dem Vater einen Brief; Ende: Wo und wann kommt das Schiff?
+- adverbiale-bestimmung: drei Antworten auf „Wo?“ in drei Gestalten (wählen) · Fragen zuordnen, bestimmen, übersetzen
+  · Satzbild mit Umständen · Die Nachricht: Das Schiff kommt morgen in den Hafen; Ende: Wer ist der Kapitän?
+- praedikatsnomen: „Titus amīcus est.“ / „Titus amīcum videt.“ – welche Übersetzung? · unterscheiden, wählen,
+  übersetzen · Kern aus esse + Prädikatsnomen · Wer ist wer am Hafen; Ende: Fragen und Rufe.
+- satzarten: drei Sätze, einer ist ein Befehl (wählen) · zuordnen, Fragewort als Satzglied bestimmen, Imperativ wählen
+  · Rückblick: das ganze Satzbild von Kap. 1 · Das Schiff taucht auf („Spectāte!“); Ende: Es legt an.
+- wiederholung (Kap. 2): Selbsttest + 1 Übung · keine.
+- attribut: „Nauta parvus mercātōrem magnum salūtat.“ – Wer ist groß? · Andocken, Stimmt das?, übersetzen · Satzbild
+  mit hängenden Attributen · Waren werden ausgeladen (große Amphoren, schöne Stoffe); Ende: Welche Amphore gehört
+  wem?
+- kng-kongruenz: „Magnam mercātor amphoram portat.“ – Was ist groß? · KNG bestimmen, alle Möglichkeiten, Form bilden,
+  Andocken über Abstand · Rückblick Satzbild Kap. 2 · Die Amphoren werden verteilt; Ende: Abends erzählt der
+  Seemann.
+- hauptsatz-und-nebensatz: Welcher Teil kann allein stehen? · einrücken, Signalwörter zuordnen, übersetzen ·
+  Nebensatz dockt als Baustein an · Der Seemann beginnt zu erzählen; Ende: Was geschah im Sturm?
+- adverbialsaetze-indikativ: Bedeutung von quamquam aus dem Zusammenhang erschließen · Subjunktionen zuordnen,
+  Sinnrichtung bestimmen, übersetzen · Satzbild mit Nebensatz-Baustein „Wann?/Warum?/Trotz wessen?“ · Der Sturm;
+  Ende: Was wäre, wenn …?
+- konditionalsaetze: „Sī ventus est, nāvigāmus.“ – Wann segeln sie? · sī/nisi wählen, Stimmt das?, übersetzen,
+  bestimmen · Rückblick: das ganze Satzbild nach Kap. 3 · Der Vater plant die nächste Fahrt; Ende der ersten Version.
+
+**Wörter:** nur aus den Wortlisten der Schwester-Apps (gleiche Bedeutung), neue Lemmata (Adverbien, Subjunktionen,
+Präpositionalausdrücke, wenige Nomen wie amphora, ventus, lītus „Ufer, Strand“; nāvis nur in Formen ohne
+i-Stamm-Frage wie nāvem; kein portus, weil u-Deklination)
+zuerst in Wiktionary prüfen und in den Content-Guide eintragen. Kein Grundwortschatz Latein neben der Karte.
+
+**Was die App nicht kann:** nichts prüft freie Übersetzungen über die gelisteten Varianten hinaus; Lernende
+schneiden Sätze nicht selbst in Wortgruppen; kein Hören/Sprechen.
+
+**Ein späteres Kapitel anbauen:** Kompetenzen aus der Karte; neue Rollen als Datensatz in `src/data/rollen.yaml`;
+Satzbild-Daten der Seite mit `an` (Liste) für Prädikativum oder Nebensatz an einer Gruppe für den Relativsatz; neue
+Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 
 ## Code
 
