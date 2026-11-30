@@ -50,8 +50,14 @@ Kapitel 3 `satz-im-satz` „Sätze im Satz“ (5-6), Seiten in `src/satz-im-satz
 | `konditionalsaetze.yaml` | `konditionalsaetze` | ein Bedingungsgefüge mit si oder nisi im Indikativ (Realis) erkennen und übersetzen. |
 
 Übungs-ids `<präfix>-<kurzname>`. Präfixe: `wdh-`, `sp-`, `obj-`, `adv-`, `pn-`, `sa-`, `wdh2-`, `attr-`, `kng-`,
-`hn-`, `as-`, `ks-`. Jede Inhaltsseite hat `<präfix>-einstieg`, einen `Satzglieder`-Block (`<präfix>-bausteine`)
-und mindestens vier weitere Übungen.
+`hn-`, `as-`, `ks-`. Jede Inhaltsseite hat `<präfix>-einstieg` (single-choice), einen `Satzglieder`-Block
+(`<präfix>-bausteine`) und mindestens vier weitere Übungen, z. B. `objekte.yaml`: `obj-fragen` (matching),
+`obj-bausteine`, `obj-waehlen` (choice), `obj-alle` (multiple-choice), `obj-dativ` (single-choice),
+`obj-uebersetzen` (to-source). Wiederholungsseiten: genau eine Übung (`wdh-zuordnen`, `wdh2-alle`).
+Modus des `Satzglieder`-Blocks je Seite: `rolle` (Kap. 1, adverbialsaetze-indikativ), `andocken` (attribut,
+kng-kongruenz), `ebene` (hauptsatz-und-nebensatz), gemischt `ebene` + `rolle` (konditionalsaetze). Auf
+subjekt-und-praedikat steht für noch nicht gelernte Satzglieder die Rolle `anderes` („anderes Satzglied“, grau, ohne
+Linie).
 
 Kapitel 4 (7-8, nicht gebaut): `praedikativum`, `relativsatz` (braucht `relativpronomen` aus #530 Kap. 3),
 `relativischer-satzanschluss`, `fragesaetze` (-ne, nōnne, num; braucht `interrogativpronomen`).
@@ -98,8 +104,8 @@ Partizipien, nd-Formen (#534); Nebensätze im Konjunktiv, cum als Subjunktion (#
   „Was für ein …?“.
 - Markierung, jede Rolle mit Farbe **und** Linie (aus `src/data/rollen.yaml`): Prädikat rot, doppelt unterstrichen;
   Subjekt blau, einfach; Akk.-Objekt grün, gestrichelt; Dat.-Objekt türkis, gepunktet; adverbiale Bestimmung orange,
-  strichpunktiert; Prädikatsnomen rot, gestrichelt doppelt (gehört zum Kern); Attribut violett, gewellt; Nebensatz grau
-  hinterlegt mit Rahmen.
+  strichpunktiert; Prädikatsnomen rot, gestrichelt doppelt (gehört zum Kern); Attribut violett, gewellt; Subjunktion grau mit
+  Rahmen; Nebensatz in der Satzzeile mit grauem Rahmen; „anderes Satzglied“ grau ohne Linie.
 - „Bestimmen“ eines Wortes heißt: alle Möglichkeiten nennen (Fall, Zahl, Geschlecht). „Bestimmen“ eines Satzglieds
   heißt: die Rolle nennen.
 - Makrons auf allen lateinischen Wörtern (nach Wiktionary). Ausnahmen wie in #530: ego, mihi, tibi, sibi, ubi ohne
@@ -146,14 +152,14 @@ Baustein `Satzglieder` (`src/components/Satzglieder.vue`, Logik `Satzglieder.ts`
   das Subjekt steckt im Prädikat → ein Extra-Knopf je Aufgabe), `falsch` (je Rolle/Ziel die Meldung), `regel`,
   `deutsch`), `seed`, `checked`.
 - Je wählbare Gruppe eine Radiogruppe (Pfeiltasten), Auswahl mit „●“ und Rollenfarbe + Linie, Stand per
-  `aria-live="polite"` ohne Urteil. Nach „Prüfen“ (checked) erscheint darunter das Satzbild der gewählten Lösung.
+  `aria-live="polite"` ohne Urteil (nur für Screenreader sichtbar). Nach „Prüfen“ (checked) erscheint darunter das Satzbild der gewählten Lösung.
 - `check`: jede wählbare Gruppe richtig. `reason`: die Meldung der ersten falschen Gruppe (`falsch` nach gewählter
   Rolle), sonst `regel`. Nie die Lösung vor „Prüfen“.
 
 ## Figures
 
 - Daten `src/data/rollen.yaml`: je Rolle `{ id, name, kurz, frage, farbe, linie }` (ids: `praedikat`, `subjekt`,
-  `akkobjekt`, `datobjekt`, `adverbiale`, `praedikatsnomen`, `attribut`, `nebensatz`). Kein Feld `de`. Kapitel 4
+  `akkobjekt`, `datobjekt`, `adverbiale`, `praedikatsnomen`, `attribut`, `subjunktion`, `anderes`). Kein Feld `de`. Kapitel 4
   ergänzt `praedikativum` als neuen Datensatz.
 - Baustein `Satzbild` (`src/components/Satzbild.vue`, Logik `Satzbild.ts`, Test `Satzbild.test.ts`), nur Anzeige.
   Props: `rollen` (`{ data: rollen }`), `satz` (Gruppen: `text`, `rolle`, optional `an` (Liste der Gruppen-Indizes, an
@@ -163,8 +169,15 @@ Baustein `Satzglieder` (`src/components/Satzglieder.vue`, Logik `Satzglieder.ts`
   mit eigenem Kern, unten die Übersetzung und die Legende der verwendeten Rollen. Bei 360 px alles untereinander.
   `nojs`: der Satz als Liste „Rolle – Wortgruppe – Frage“. Er zeigt nur Erklärsätze, nie einen Übungssatz derselben
   Seite.
-- Szenenbilder `src/images/szene-*.svg` (eigene Zeichnung, CC-BY-4.0): Schrift ≥ 30 bei 640 px, unten ≥ 50 px frei;
-  zeigen nie eine Lösung.
+- Szenenbilder (eigene Zeichnung, CC-BY-4.0, ohne Schrift; Stil der Vorlage `story-characters.svg`): Claudia (lange
+  dunkle Zöpfe, blaue Tunika), Titus (kurze rote Haare, grüne Tunika), der Vater (dunkler Bart, braune Tunika), der
+  Steuermann (graues Haar und Bart, weiße Tunika, rote Mütze). `szene-strand.svg` (subjekt-und-praedikat, Einstieg),
+  `szene-ausladen.svg` (attribut, Einstieg), `szene-abend.svg` (hauptsatz-und-nebensatz, Einstieg). Unten ≥ 50 px
+  frei; sie zeigen nie eine Lösung. Die Personen werden in `defs` einmal gezeichnet und mit `use` gesetzt.
+- Ein Nebensatz im `Satzbild` hat eine Ebene: seine Teile docken an seinem eigenen Kern an; Attribute im Nebensatz
+  zeigt der Baustein noch nicht (für Kapitel 4 ergänzen, wenn nötig).
+- `Satzglieder` zeigt nach richtiger Antwort im Modus `rolle`/`andocken` das Satzbild, im Modus `ebene` die
+  eingerückte Schreibweise. Ein Nebensatz im Modus `rolle` ist eine Gruppe mit der Rolle `adverbiale`.
 
 ## Sources
 
