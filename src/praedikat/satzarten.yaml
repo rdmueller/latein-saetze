@@ -1,0 +1,384 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satzarten
+description: "Aussagesatz, Fragesatz und Aufforderungssatz an Satzzeichen, Fragewort und Imperativ unterscheiden."
+competencies: [satzarten]
+blocks:
+  - type: section
+    id: einstieg
+    title: Da ist das Schiff!
+    blocks:
+      - type: text
+        text: >-
+          Am Horizont taucht ein Segel auf. Titus springt auf, Claudia fragt, Titus antwortet: Drei Sätze, und jeder tut
+          etwas anderes.
+
+
+          Nach dieser Seite kannst du **Aussagesatz**, **Fragesatz** und **Aufforderungssatz** unterscheiden. Du
+          brauchst dazu den Imperativ, den du schon kennst, und alle Satzglieder dieses Kapitels.
+      - type: single-choice
+        id: sa-einstieg
+        text: "Welcher der drei Sätze fordert jemanden auf, etwas zu tun?"
+        options:
+          - text: "Ubi est nāvis? (ubi: wo)"
+            correct: false
+            info: "Der Satz endet mit einem Fragezeichen und beginnt mit ubi „wo“: eine Frage."
+          - text: "Nāvis appāret. (appāret: es taucht auf)"
+            correct: false
+            info: "Der Satz erzählt nur, was geschieht, und endet mit einem Punkt."
+          - text: "Spectā, Claudia! (spectā: schau!)"
+            correct: true
+            info: "spectā ist ein Imperativ: Claudia soll schauen. Der Satz endet mit einem Ausrufezeichen."
+        explanation: >-
+          spectā ist die Befehlsform (Imperativ): Titus fordert Claudia auf zu schauen. Die anderen Sätze fragen oder
+          erzählen.
+  - type: section
+    id: satzbild
+    title: Erzählen, fragen, auffordern
+    blocks:
+      - type: text
+        text: >-
+          Ein **Aussagesatz** erzählt, was ist oder geschieht; er endet mit einem Punkt. Ein **Fragesatz** fragt; er
+          endet mit einem Fragezeichen und beginnt oft mit einem **Fragewort** wie quis „wer?“. Ein
+          **Aufforderungssatz** sagt jemandem, was er tun soll; sein Prädikat steht im **Imperativ**, und oft steht ein
+          Ausrufezeichen am Ende.
+      - type: table
+        caption: Woran du die Satzart erkennst
+        header: [Satzart, Signale]
+        rows:
+          - [Aussagesatz, "Punkt; Prädikat mit Personalendung"]
+          - [Fragesatz, "Fragezeichen; oft ein Fragewort am Anfang"]
+          - [Aufforderungssatz, "Prädikat im Imperativ (-ā, -āte …); oft ein Ausrufezeichen"]
+      - type: text
+        text: >-
+          Ein Fragewort ist selbst ein Satzglied: Es steht für den Baustein, nach dem gefragt wird. In „Quis clāmat?“
+          fragt quis nach dem Subjekt. Die Antwort „Nauta clāmat.“ setzt den Seemann an dieselbe Stelle im Satzbild.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Quis
+              rolle: subjekt
+            - text: clāmat
+              rolle: praedikat
+          deutsch: Wer ruft?
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Quis clāmat?“ (Wer ruft?): Kern ist das Prädikat clāmat. Am Kern dockt das Fragewort quis als
+          Subjekt an (Wer oder was?).
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Im Aufforderungssatz steckt das Subjekt im Imperativ: clāmā! heißt „ruf (du)!“, clāmāte! heißt „ruft
+              (ihr)!“. Wer gemeint ist, steht oft als Anrede dabei, zum Beispiel „Clāmā, nauta!“ – „Ruf, Seemann!“ Die
+              Anrede ist kein Satzglied des Satzes.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k (cūr wie „kuur“), qu wie „kw“ (quid wie „kwid“), v wie w (venī wie „weni“).
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: quid?
+            source: was?
+          - target: ubi?
+            source: wo?
+          - target: cūr?
+            source: warum?
+          - target: terrēre, terreō
+            source: erschrecken
+          - target: venīre, veniō
+            source: kommen
+            note: "Imperativ: venī! venīte!"
+          - target: appārēre, appāreō
+            source: erscheinen, auftauchen
+          - target: portāre, portō
+            source: tragen
+          - target: gubernātor, gubernātōris
+            source: der Steuermann
+            gender: m
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: sa-fragewort
+        text: Welche Bedeutung hat das Fragewort? Ordne zu.
+        pairs:
+          - left: quis?
+            right: wer?
+          - left: quid?
+            right: was?
+          - left: ubi?
+            right: wo?
+          - left: cūr?
+            right: warum?
+        distractors: [wann?]
+        explanation: >-
+          quis fragt nach einer Person, quid nach einer Sache, ubi nach dem Ort, cūr nach dem Grund.
+      - type: vue-component
+        component: Satzglieder
+        id: sa-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: "Bestimme jedes Satzglied, auch das Fragewort."
+              gruppen:
+                - text: Quid
+                  loesung: subjekt
+                - text: puerōs
+                  loesung: akkobjekt
+                - text: terret
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: akkobjekt
+                  message: "quid kann Nominativ oder Akkusativ sein. Hier steht schon ein Akkusativ (-ōs) da, und kein anderes Wort im Nominativ. Frag: Wer oder was erschreckt?"
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-ōs ist in der o-Deklination Akkusativ Plural, wie amīcōs. Außerdem verlangt -t ein Subjekt im Singular."
+              regel: "Ein Fragewort steht für den Baustein, nach dem es fragt. Setz eine Antwort ein: „Ventus puerōs terret.“"
+              deutsch: Was erschreckt die Jungen?
+            - modus: rolle
+              auftrag: "Bestimme jedes Satzglied, auch das Fragewort."
+              gruppen:
+                - text: Quid
+                  loesung: akkobjekt
+                - text: servus
+                  loesung: subjekt
+                - text: portat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "quid kann Nominativ oder Akkusativ sein. Hier gibt es schon ein Subjekt im Nominativ (-us). Frag: Wen oder was trägt er?"
+                - gruppe: 1
+                  wahl: akkobjekt
+                  message: "-us ist in der o-Deklination Nominativ Singular, wie amīcus. Frag das Prädikat: Wer oder was trägt?"
+              regel: "Setz eine Antwort ein: „Servus cistam portat.“ Welchen Baustein ersetzt das Fragewort?"
+              deutsch: Was trägt der Sklave?
+            - modus: rolle
+              auftrag: "Bestimme jedes Satzglied, auch das Fragewort."
+              gruppen:
+                - text: Cūr
+                  loesung: adverbiale
+                - text: puerī
+                  loesung: subjekt
+                - text: rīdent
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Das Fragewort fragt nach dem Grund (warum?). Eine Antwort wäre ein Baustein wie propter ventum: eine adverbiale Bestimmung."
+              regel: "Fragt das Fragewort nach Ort, Zeit oder Grund, steht es für eine adverbiale Bestimmung."
+              deutsch: Warum lachen die Jungen?
+            - modus: rolle
+              auftrag: "Bestimme jedes Satzglied, auch das Fragewort."
+              gruppen:
+                - text: Ubi
+                  loesung: adverbiale
+                - text: est
+                  loesung: praedikat
+                - text: gubernātor
+                  loesung: subjekt
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              falsch:
+                - gruppe: 2
+                  wahl: akkobjekt
+                  message: "-or ist in der 3. Deklination Nominativ Singular, wie mercātor; der Akkusativ endet auf -em."
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Das Fragewort fragt nach dem Ort (wo?). Eine Antwort wäre in lītore: eine adverbiale Bestimmung."
+              regel: "Setz eine Antwort ein: „Gubernātor in lītore est.“ Welchen Baustein ersetzt das Fragewort?"
+              deutsch: Wo ist der Steuermann?
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Spectāte
+                  loesung: praedikat
+                - text: nāvem
+                  loesung: akkobjekt
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              subjektFrage: true
+              steckt: "steckt im Imperativ: ihr"
+              falsch:
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ. Im Imperativ Plural (-te) steckt „ihr“."
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-em ist in der 3. Deklination Akkusativ, wie patrem. Frag: Wen oder was sollt ihr anschauen?"
+              regel: "Im Aufforderungssatz steckt das Subjekt im Imperativ: -ā/-ē/-e/-ī (du), -te (ihr)."
+              deutsch: Schaut das Schiff an!
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Mōnstrā
+                  loesung: praedikat
+                - text: amīcō
+                  loesung: datobjekt
+                - text: vīllam
+                  loesung: akkobjekt
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt, adverbiale]
+              subjektFrage: true
+              steckt: "steckt im Imperativ: du"
+              falsch:
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-ō ist in der o-Deklination Dativ oder Ablativ Singular, kein Nominativ. Frag: Wem sollst du etwas zeigen?"
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ. Im Imperativ Singular steckt „du“."
+              regel: "Im Imperativ steckt das Subjekt. Dann frag: Wem? Wen oder was?"
+              deutsch: Zeig dem Freund das Landhaus!
+        examples:
+          accepted:
+            - { answer: { wahl: [subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [praedikat, akkobjekt], subjekt: steckt }, seed: 5 }
+          rejected:
+            - { answer: { wahl: [subjekt, akkobjekt, praedikat] }, seed: 2 }
+            - { answer: { wahl: [praedikat, akkobjekt], subjekt: wort }, seed: 5 }
+      - type: language-task
+        id: sa-imperativ
+        task: "Aufforderung oder Aussage? Wähle die Form, die passt."
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "Titus, [venī]!"
+            source: "venīre (kommen): Titus soll kommen."
+            distractors: [[venit]]
+            mistakes:
+              - answer: venit
+                message: "-t ist die 3. Person: „er kommt“. Eine Aufforderung an eine Person braucht den Imperativ Singular, wie clāmā!"
+          - target: "Puerī, [spectāte] nāvem!"
+            source: "spectāre (anschauen): Die Jungen sollen schauen."
+            distractors: [[spectant]]
+            mistakes:
+              - answer: spectant
+                message: "-nt heißt „sie schauen“: eine Aussage. Eine Aufforderung an mehrere braucht den Imperativ Plural auf -te."
+          - target: "Pater [nāvem] exspectat."
+            source: "exspectāre (warten auf): eine Aussage über den Vater."
+            distractors: [[nāvis]]
+            mistakes:
+              - answer: nāvis
+                message: "Wen oder was erwartet er? Das Objekt steht im Akkusativ; der Akkusativ der 3. Deklination endet auf -em."
+        explanation: Imperativ Singular für eine Person, Imperativ Plural auf -te für mehrere; eine Aussage hat eine Personalendung.
+      - type: single-choice
+        id: sa-wer
+        text: "Claudia ruft: „Spectāte!“ Wer soll schauen?"
+        options:
+          - text: du
+            correct: false
+            info: "Für eine Person hieße es spectā!"
+          - text: er oder sie
+            correct: false
+            info: "spectat (Endung -t) wäre eine Aussage: „er oder sie schaut“."
+          - text: ihr
+            correct: true
+            info: "Die Endung -te zeigt den Imperativ Plural: ihr sollt schauen."
+        explanation: spectāte ist der Imperativ Plural. Claudia meint mehrere, zum Beispiel Titus und die Seeleute.
+      - type: true-false
+        id: sa-wahr
+        text: Ein Fragesatz beginnt immer mit einem Fragewort.
+        answer: false
+        hint: "Denk an eine Frage, die man mit Ja oder Nein beantwortet."
+        explanation: >-
+          Viele Fragen beginnen mit einem Fragewort, aber nicht alle. Es gibt auch Fragen, auf die man mit Ja oder Nein
+          antwortet. Sie lernst du später kennen. Sicher erkennst du einen Fragesatz am Fragezeichen.
+      - type: language-task
+        id: sa-uebersetzen
+        task: "Am Strand: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Cūr clāmātis?
+            source: Warum ruft ihr?
+            mistakes:
+              - answer: Warum rufen sie?
+                message: "-tis heißt „ihr“. Für „sie rufen“ stünde clāmant."
+          - target: Ubi est pater?
+            source: Wo ist (der|mein) Vater?
+            mistakes:
+              - answer: Wer ist der Vater?
+                message: "ubi heißt „wo?“. Für „wer?“ stünde quis."
+          - target: Quid exspectās?
+            source: (Was erwartest du|Worauf wartest du)?
+            mistakes:
+              - answer: Was erwartet ihr?
+                message: "-s heißt „du“. Für „ihr“ stünde exspectātis."
+          - target: Venīte, amīcī!
+            source: Kommt, Freunde!
+            mistakes:
+              - answer: Die Freunde kommen.
+                message: "venīte ist ein Imperativ Plural: eine Aufforderung. amīcī ist hier die Anrede."
+        explanation: Satzzeichen, Fragewort und Imperativ zeigen dir die Satzart.
+  - type: section
+    id: rueckblick
+    title: Dein Satzbild nach Kapitel 1
+    blocks:
+      - type: text
+        text: >-
+          In diesem Kapitel hast du alle Bausteine kennengelernt, die am Kern andocken: Subjekt, Akkusativobjekt,
+          Dativobjekt, adverbiale Bestimmungen und bei esse das Prädikatsnomen im Kern. So sieht ein Satz mit fast allen
+          zusammen aus:
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Crās
+              rolle: adverbiale
+              frage: Wann?
+            - text: pater
+              rolle: subjekt
+            - text: fīliae
+              rolle: datobjekt
+            - text: in lītore
+              rolle: adverbiale
+              frage: Wo?
+            - text: nāvem
+              rolle: akkobjekt
+            - text: mōnstrat
+              rolle: praedikat
+          deutsch: Morgen zeigt der Vater der Tochter am Strand das Schiff.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Crās pater fīliae in lītore nāvem mōnstrat.“ (Morgen zeigt der Vater der Tochter am Strand das
+          Schiff.): Kern ist das Prädikat mōnstrat. Am Kern docken an: crās (adverbiale Bestimmung, Wann?), pater
+          (Subjekt), fīliae (Dativobjekt, Wem?), in lītore (adverbiale Bestimmung, Wo?), nāvem (Akkusativobjekt, Wen
+          oder was?).
+      - type: text
+        text: >-
+          Das Schiff legt an. Im nächsten Kapitel wird ausgeladen: große Kisten, guter Wein. Dann lernst du Bausteine,
+          die nicht am Kern andocken, sondern an anderen Bausteinen hängen.
