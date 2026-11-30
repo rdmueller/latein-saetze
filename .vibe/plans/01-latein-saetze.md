@@ -222,6 +222,15 @@ Aus dem Bauauftrag des Creators (Nachricht an den Builder, lernapps/apps#532):
 - Finding the app: (guess) „Latein Satzglieder bestimmen“, „Satzlehre Latein“, „KNG-Kongruenz“, „Nebensätze
   Latein“, „Einrückmethode“, „Satzbild“.
 
+**Prüfungen der ganzen App (Code):** Fachprüfung (Latein-Lehrkraft) und Lernenden-Check (Kl. 6) als getrennte
+Sub-Agents. Behoben: Zeitablauf und Ort der Geschichte (Vater am Strand, Schiff kommt heute, Steuermann erzählt),
+fehlende Längen (vocā), Vokativ Titus → Claudia, fehlende Wortbedeutungen (novus, adesse, quis, tempestās, epistula,
+portāre, dare, laetus, in forō), doppeldeutige Sätze (Vīnum servī laudant, Vīnum bonum est), absolute Regeln mit
+„meist“/„in diesem Kapitel“, Meldungen enden mit der Frage statt der Rolle, „Trotz welchen Umstands?“, kein Futur bei sī,
+Positionsmuster in Auswahl-Aufgaben, Prädikat nicht immer hinten, verratende Vorgaben in choice, Übersetzungsvarianten
+(erwarten, schreien, Ufer, Sturmes, Wortstellung), Szenenbilder eingebunden. Bleibt (Laufzeit): „Loslegen“ überspringt
+die Wiederholungsseite (so gewollt); Tutor-Seite nennt Rechnen-Wörter; Auswahllisten < 44 px (lernapps/app-templates#262).
+
 **Creator-Antworten zum Plan (Checkpoint a):** Geschichte Ostia ja (erfunden gekennzeichnet); vorgegebene
 Wortgruppen ja, aber Gruppengrenzen verraten nichts (bei `andocken` Attribut und Bezugswort nicht immer in einer
 Gruppe); cum nur als Präposition; dum + Präsens nur erklären; quod nur „weil“; nur v/u-Perfekte.
@@ -382,10 +391,10 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] Seite satz-im-satz/hauptsatz-und-nebensatz: Einrückmethode, Modus ebene, Nebensatz als Baustein
 - [x] Seite satz-im-satz/adverbialsaetze-indikativ: postquam, dum, quod, quia, quamquam mit Sinnrichtung
 - [x] Seite satz-im-satz/konditionalsaetze: sī und nisi (Realis), Rückblick Satzbild Kapitel 3
-- [ ] Szenenbilder je Kapitel (Hafen, Ausladen, Seemann erzählt) zeichnen und einbinden
-- [ ] Fachprüfung (Latein-Lehrkraft) der ganzen App als eigener Sub-Agent, Befunde beheben
+- [x] Szenenbilder je Kapitel (Hafen, Ausladen, Seemann erzählt) zeichnen und einbinden
+- [x] Fachprüfung (Latein-Lehrkraft) der ganzen App als eigener Sub-Agent, Befunde beheben
 <!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.

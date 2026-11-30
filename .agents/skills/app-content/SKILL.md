@@ -213,7 +213,9 @@ novus, -a, -um neu; multus, -a, -um viel; fessus, -a, -um müde; mōnstrāre zei
 placēre gefallen; gaudēre sich freuen (kein Perfekt); crās morgen; diū lange; bene gut; libenter gern; māne früh am
 Morgen; nox, noctis f. Nacht (nocte „in der Nacht“); propter (+ Akk.) wegen; postquam nachdem; dum während; quod weil; quia
 weil; quamquam obwohl; sī wenn, falls; nisi wenn nicht; nam denn; quis? wer?; quid? was?; ubi? wo?; cūr? warum?
-Neue Wörter hier eintragen, wenn eine Seite sie zuerst braucht.
+Neue Wörter hier eintragen, wenn eine Seite sie zuerst braucht. Jedes Wort steht im Wortblock der Seite, auf der es
+zuerst vorkommt (auch in Erklärung, Satzbild und Merke), z. B. epistula, portāre, dare auf `objekte`, laetus und
+Mārcus auf `praedikatsnomen`.
 
 ## Adding a chapter or round
 
@@ -254,6 +256,13 @@ Aus dieser App:
 - Kein Futur im Rahmen: Bedingungen allgemein formulieren, nicht „morgen“ (Fachprüfung).
 - Vokativ beachten: „Tite!“, nicht „Titus!“ in der Anrede; für Anreden lieber Claudia (Vokativ = Nominativ).
 - Geschichte: Zeitablauf und Ort jeder Person vor jedem Satz prüfen (Vater am Strand, Schiff kommt heute).
+- Optionen von single-choice und multiple-choice nie im selben Muster (nicht immer 2., nicht immer 1/3/5); in
+  `Satzglieder` das Prädikat nicht immer hinten, das Attribut nicht immer direkt nach dem Bezugswort (Lernenden-Check
+  der ganzen App).
+- Vorgaben in `choice` nennen nicht die Antwort aus der Tabelle („Gegengrund:“): den deutschen Satz mit „…“ an der
+  Stelle der Subjunktion geben (Lernenden-Check).
+- Wahr/falsch-Aussagen auf einen neuen Satz anwenden, nicht einen Satz der Seite wiederholen (Lernenden-Check).
+- Aufgabentitel wie „Was der Steuermann erzählt“ nur, wenn jeder Satz dazu passt (Lernenden-Check).
 - Vor jedem Satz prüfen: ein Gen. Sg. als zweite Lesart (servī, puerī) kann einen Satz doppeldeutig machen
   („Vīnum servī laudant“); dann ein eindeutiges Wort nehmen.
 - `Satzglieder` meldet die Antwort erst, wenn jede Gruppe gewählt ist; sonst las „Leider nicht richtig“ sich als Urteil
