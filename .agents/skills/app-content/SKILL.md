@@ -82,8 +82,9 @@ Partizipien, nd-Formen (#534); Nebensätze im Konjunktiv, cum als Subjunktion (#
 - Geschichte (erfunden; in `intro` und auf der ersten Inhaltsseite so gesagt): Im Hafen von Ostia, dem Hafen Roms.
   Claudia (11, lange dunkle Zöpfe, blaue Tunika) und ihr Freund Titus (12, kurze rote Haare, grüne Tunika) helfen
   Claudias Vater, einem Händler (lateinisch `mercātor`, ohne Namen). Kapitel 1: Sie warten am Strand auf sein Schiff.
-  Kapitel 2: Das Schiff ist da, Waren werden ausgeladen (Amphoren, Wein, Getreide). Kapitel 3: Ein Seemann erzählt vom
-  Sturm; der Vater plant die nächste Fahrt. Im deutschen Text deutsche Namen (Claudia, Titus, Ostia), im Latein
+  Kapitel 2: Das Schiff ist da, Waren werden ausgeladen (Amphoren, Wein, Getreide). Kapitel 3: Abends erzählt der Steuermann
+  (graues Haar, rote Mütze) vom Sturm; der Vater plant die nächste Fahrt. Der Vater wartet in Kapitel 1 am Strand
+  auf sein Schiff (es kommt „heute“, hodiē); das Schiff bringt seine Waren, gesteuert vom Steuermann. Im deutschen Text deutsche Namen (Claudia, Titus, Ostia), im Latein
   Claudia, Titus. Niemand außer dem Vater hat Kinder; Claudia ist seine Tochter (`fīlia`).
 
 ## Terminology
@@ -101,7 +102,7 @@ Partizipien, nd-Formen (#534); Nebensätze im Konjunktiv, cum als Subjunktion (#
   **Einrückmethode** (Hauptsatz links, Nebensatz eine Stufe eingerückt).
 - Fragen (immer genau so): Subjekt „Wer oder was?“, Akk.-Objekt „Wen oder was?“, Dat.-Objekt „Wem?“, adverbiale
   Bestimmung „Wo?“, „Wohin?“, „Wann?“, „Wie?“, „Warum?“, Prädikatsnomen „Was ist …?“ / „Wie ist …?“, Attribut
-  „Was für ein …?“.
+  „Was für ein …?“ (bei Possessivpronomen „Wessen …?“).
 - Markierung, jede Rolle mit Farbe **und** Linie (aus `src/data/rollen.yaml`): Prädikat rot, doppelt unterstrichen;
   Subjekt blau, einfach; Akk.-Objekt grün, gestrichelt; Dat.-Objekt türkis, gepunktet; adverbiale Bestimmung orange,
   strichpunktiert; Prädikatsnomen rot, gestrichelt doppelt (gehört zum Kern); Attribut violett, gewellt; Subjunktion grau mit
@@ -197,15 +198,19 @@ Verben (3. Person, Infinitiv in Klammern): exspectāre warten auf, erwarten; voc
 schreien; salūtāre grüßen; portāre tragen; spectāre anschauen; labōrāre arbeiten; nāvigāre segeln; timēre fürchten;
 vidēre sehen; habēre haben; narrāre erzählen; dare geben (nur Präsens); esse sein; posse können; adesse da sein.
 Adverbien: hodiē heute; saepe oft; subitō plötzlich; statim sofort; tandem endlich; iam schon; nōn nicht.
-Adjektive: magnus groß; parvus klein; laetus froh; longus lang; pulcher schön; miser arm, elend; bonus gut.
+Adjektive: magnus groß (bei ventus: stark); parvus klein; laetus froh; longus lang; pulcher schön; miser arm, elend; bonus gut.
 
-Aus #531 (dort geprüft): cantāre singen; rīdēre lachen; dormīre schlafen; et und.
+Aus #531 (dort geprüft): cantāre singen; rīdēre lachen; dormīre schlafen; et und; laudāre loben; lūdere spielen;
+venīre kommen (nur Präsens, Imperativ venī); terrēre erschrecken; appārēre, appāruī erscheinen, auftauchen; parāre,
+parāvī vorbereiten; servāre, servāvī retten; sed aber; timēre fürchten (ohne Objekt: sich fürchten); Mārcus (Name,
+nur im Beispiel der Karte). Präpositionalausdrücke als Ganzes: in lītore am Strand, ad lītus an den Strand, in forō
+auf dem Marktplatz, in vīllā im Landhaus, propter ventum wegen des Windes, propter tempestātem wegen des Sturms.
 
 Neu, in Wiktionary geprüft: Claudia; Titus; amphora, amphorae f. Amphore (Krug); ventus, ventī m. Wind; lītus,
 lītoris n. Strand, Ufer; nāvis, nāvis f. Schiff (nur nāvem); vīnum, vīnī n. Wein; frūmentum, frūmentī n. Getreide;
 cista, cistae f. Kiste; unda, undae f. Welle; gubernātor, gubernātōris m. Steuermann; fīlia, fīliae f. Tochter;
-novus, -a, -um neu; multus, -a, -um viel; fessus, -a, -um müde; mōnstrāre zeigen; respondēre antworten (nur Präsens);
-placēre gefallen; gaudēre sich freuen (nur Präsens); crās morgen; diū lange; bene gut; libenter gern; māne früh am
+novus, -a, -um neu; multus, -a, -um viel; fessus, -a, -um müde; mōnstrāre zeigen; respondēre antworten (kein Perfekt);
+placēre gefallen; gaudēre sich freuen (kein Perfekt); crās morgen; diū lange; bene gut; libenter gern; māne früh am
 Morgen; nox, noctis f. Nacht (nocte „in der Nacht“); propter (+ Akk.) wegen; postquam nachdem; dum während; quod weil; quia
 weil; quamquam obwohl; sī wenn, falls; nisi wenn nicht; nam denn; quis? wer?; quid? was?; ubi? wo?; cūr? warum?
 Neue Wörter hier eintragen, wenn eine Seite sie zuerst braucht.
@@ -242,6 +247,15 @@ Aus dieser App:
   Beispiele in Rückmeldungen nur mit solchen Wörtern (Fachprüfung der Musterseite).
 - Mehrdeutige Formen (puerī, nautae, lītus) nie mit nur einer Lesart erklären (Fachprüfung der Musterseite).
 - Rückmeldungen nennen nicht das abgefragte Wort mit seiner Lösung (Fachprüfung der Musterseite).
+- Meldungen in `Satzglieder` enden mit der Frage („Frag: Wann?“), nie mit dem Namen der Rolle: mit dem Vorsatz
+  „Schau noch einmal auf …“ stand sonst die Lösung da (Fachprüfung der ganzen App).
+- Regeln nicht absolut formulieren, wenn Kapitel 4 Ausnahmen bringt: „meist“, „in diesem Kapitel“ (Präpositional-
+  ausdruck, Prädikatsnomen nur bei esse, Nebensatz beginnt mit Subjunktion, sī ≠ „ob“ nur im Bedingungsgefüge).
+- Kein Futur im Rahmen: Bedingungen allgemein formulieren, nicht „morgen“ (Fachprüfung).
+- Vokativ beachten: „Tite!“, nicht „Titus!“ in der Anrede; für Anreden lieber Claudia (Vokativ = Nominativ).
+- Geschichte: Zeitablauf und Ort jeder Person vor jedem Satz prüfen (Vater am Strand, Schiff kommt heute).
+- Vor jedem Satz prüfen: ein Gen. Sg. als zweite Lesart (servī, puerī) kann einen Satz doppeldeutig machen
+  („Vīnum servī laudant“); dann ein eindeutiges Wort nehmen.
 - `Satzglieder` meldet die Antwort erst, wenn jede Gruppe gewählt ist; sonst las „Leider nicht richtig“ sich als Urteil
   über eine richtige Teilwahl. Die Meldung beginnt mit „Schau noch einmal auf „…“.“ (Lernenden-Check).
 - In `language-task` `choice` darf die Vorgabe (`source`) die Lösung nicht verraten: das Verb mit Bedeutung statt des

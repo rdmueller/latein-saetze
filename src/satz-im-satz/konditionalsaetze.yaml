@@ -9,7 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Claudias Vater plant schon die nächste Fahrt. Er sagt zum Steuermann, unter welcher Bedingung sie losfahren.
+          Claudias Vater plant schon die nächste Fahrt. Er erklärt dem Steuermann seine Regel: unter welcher Bedingung sie
+          losfahren.
 
 
           Nach dieser Seite kannst du ein **Bedingungsgefüge** mit sī oder nisi erkennen und übersetzen. Auf der Seite
@@ -28,7 +29,7 @@ blocks:
             correct: false
             info: "„weil“ hieße quod oder quia. sī nennt keinen Grund, sondern eine Bedingung."
         explanation: >-
-          Der Nebensatz mit sī nennt eine Bedingung. Ob der Wind morgen gut ist, weiß noch niemand.
+          Der Nebensatz mit sī nennt eine Bedingung. Ob der Wind gut ist, lässt der Satz offen.
   - type: section
     id: satzbild
     title: Wenn – dann
@@ -70,7 +71,7 @@ blocks:
       - type: text
         text: >-
           Stehen beide Prädikate im **Indikativ** (der normalen Form, die du kennst), heißt das Bedingungsgefüge
-          **Realis**: Die Bedingung kann wirklich eintreten. Du übersetzt beide Teile mit dem Indikativ.
+          **Realis**: Der Sprecher lässt offen, ob die Bedingung erfüllt ist, und hält sie für wirklich möglich. Du übersetzt beide Teile mit dem Indikativ.
       - type: table
         caption: Bedingungen mit sī und nisi
         header: [Subjunktion, Bedeutung]
@@ -82,8 +83,8 @@ blocks:
         blocks:
           - type: text
             text: >-
-              nisi enthält das „nicht“ schon: „Nisi pater adest, …“ heißt „Wenn der Vater nicht da ist, …“. Und sī heißt
-              nie „ob“: Es stellt eine Bedingung, keine Frage.
+              nisi enthält das „nicht“ schon: „Nisi pater adest, …“ heißt „Wenn der Vater nicht da ist, …“. Und in einem
+              Bedingungsgefüge heißt sī „wenn, falls“, nicht „ob“: Es stellt eine Bedingung, keine Frage.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -161,7 +162,7 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz nennt aber eine Bedingung: adverbiale Bestimmung."
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Unter welcher Bedingung segeln sie?"
               regel: "Ein Nebensatz mit sī dockt als adverbiale Bestimmung an: Unter welcher Bedingung?"
               deutsch: Wenn der Wind gut ist, segeln die Seeleute.
             - modus: rolle
@@ -266,8 +267,8 @@ blocks:
         answer: false
         hint: "Was bedeutet sī? Sagt der Satz, wie der Wind ist, oder stellt er eine Bedingung?"
         explanation: >-
-          sī „wenn, falls“ stellt eine Bedingung. Der Realis sagt nur: Die Bedingung kann wirklich eintreten. Ob der
-          Wind gut ist, bleibt offen.
+          sī „wenn, falls“ stellt eine Bedingung. Der Realis lässt offen, ob die Bedingung erfüllt ist. Ob der Wind gut
+          ist, sagt der Satz nicht.
       - type: language-task
         id: ks-uebersetzen
         task: "Die Pläne für die nächste Fahrt: Übersetze ins Deutsche."
@@ -279,7 +280,7 @@ blocks:
             source: (Wenn|Falls) der Wind gut ist, segelt der Vater.
             mistakes:
               - answer: Ob der Wind gut ist, segelt der Vater.
-                message: "sī heißt „wenn, falls“, nie „ob“."
+                message: "In einem Bedingungsgefüge heißt sī „wenn, falls“, nicht „ob“."
           - target: Nisi gubernātor adest, nōn nāvigāmus.
             source: (Wenn|Falls) der Steuermann nicht da ist, segeln wir nicht.
             mistakes:
@@ -316,7 +317,7 @@ blocks:
                   rolle: praedikat
             - text: Claudia
               rolle: subjekt
-            - text: patrem
+            - text: gubernātōrem
               rolle: akkobjekt
             - text: bonum
               rolle: attribut
@@ -326,12 +327,12 @@ blocks:
               frage: Wo?
             - text: salūtāvit
               rolle: praedikat
-          deutsch: Nachdem das Schiff aufgetaucht war, begrüßte Claudia den guten Vater am Strand.
+          deutsch: Nachdem das Schiff aufgetaucht war, begrüßte Claudia den guten Steuermann am Strand.
           texte: *satzbild-texte
         nojs: >-
-          Satzbild zu „Postquam nāvis appāruit, Claudia patrem bonum in lītore salūtāvit.“: Kern des Hauptsatzes ist
+          Satzbild zu „Postquam nāvis appāruit, Claudia gubernātōrem bonum in lītore salūtāvit.“: Kern des Hauptsatzes ist
           salūtāvit. Daran docken an: der Nebensatz „postquam nāvis appāruit“ (Wann?, mit eigenem Kern appāruit und
-          Subjekt nāvis), Claudia (Subjekt), patrem (Akkusativobjekt, mit dem Attribut bonum) und in lītore (adverbiale
+          Subjekt nāvis), Claudia (Subjekt), gubernātōrem (Akkusativobjekt, mit dem Attribut bonum) und in lītore (adverbiale
           Bestimmung, Wo?).
       - type: text
         text: >-

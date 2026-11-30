@@ -45,7 +45,7 @@ blocks:
         caption: Woran du die Satzart erkennst
         header: [Satzart, Signale]
         rows:
-          - [Aussagesatz, "Punkt; Prädikat mit Personalendung"]
+          - [Aussagesatz, "Punkt; weder Frage noch Imperativ"]
           - [Fragesatz, "Fragezeichen; oft ein Fragewort am Anfang"]
           - [Aufforderungssatz, "Prädikat im Imperativ (-ā, -āte …); oft ein Ausrufezeichen"]
       - type: text
@@ -89,6 +89,8 @@ blocks:
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: quis?
+            source: wer?
           - target: quid?
             source: was?
           - target: ubi?
@@ -199,7 +201,7 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Das Fragewort fragt nach dem Grund (warum?). Eine Antwort wäre ein Baustein wie propter ventum: eine adverbiale Bestimmung."
+                  message: "Das Fragewort fragt nach dem Grund (warum?). Setz eine Antwort ein, zum Beispiel propter ventum, und frag: Welcher Baustein ist das?"
               regel: "Fragt das Fragewort nach Ort, Zeit oder Grund, steht es für eine adverbiale Bestimmung."
               deutsch: Warum lachen die Jungen?
             - modus: rolle
@@ -218,7 +220,7 @@ blocks:
                   message: "-or ist in der 3. Deklination Nominativ Singular, wie mercātor; der Akkusativ endet auf -em."
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Das Fragewort fragt nach dem Ort (wo?). Eine Antwort wäre in lītore: eine adverbiale Bestimmung."
+                  message: "Das Fragewort fragt nach dem Ort (wo?). Setz eine Antwort ein, zum Beispiel in lītore, und frag: Welcher Baustein ist das?"
               regel: "Setz eine Antwort ein: „Gubernātor in lītore est.“ Welchen Baustein ersetzt das Fragewort?"
               deutsch: Wo ist der Steuermann?
             - modus: rolle
@@ -274,8 +276,8 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - target: "Titus, [venī]!"
-            source: "venīre (kommen): Titus soll kommen."
+          - target: "Claudia, [venī]!"
+            source: "venīre (kommen): Claudia soll kommen."
             distractors: [[venit]]
             mistakes:
               - answer: venit
@@ -286,12 +288,12 @@ blocks:
             mistakes:
               - answer: spectant
                 message: "-nt heißt „sie schauen“: eine Aussage. Eine Aufforderung an mehrere braucht den Imperativ Plural auf -te."
-          - target: "Pater [nāvem] exspectat."
-            source: "exspectāre (warten auf): eine Aussage über den Vater."
-            distractors: [[nāvis]]
+          - target: "Claudia [spectat] nāvem."
+            source: "spectāre (anschauen): eine Aussage über Claudia."
+            distractors: [[spectā]]
             mistakes:
-              - answer: nāvis
-                message: "Wen oder was erwartet er? Das Objekt steht im Akkusativ; der Akkusativ der 3. Deklination endet auf -em."
+              - answer: spectā
+                message: "spectā ist ein Imperativ: eine Aufforderung. Eine Aussage über jemanden braucht eine Personalendung, wie clāmat."
         explanation: Imperativ Singular für eine Person, Imperativ Plural auf -te für mehrere; eine Aussage hat eine Personalendung.
       - type: single-choice
         id: sa-wer
@@ -327,10 +329,10 @@ blocks:
             mistakes:
               - answer: Warum rufen sie?
                 message: "-tis heißt „ihr“. Für „sie rufen“ stünde clāmant."
-          - target: Ubi est pater?
-            source: Wo ist (der|mein) Vater?
+          - target: Ubi est gubernātor?
+            source: Wo ist der Steuermann?
             mistakes:
-              - answer: Wer ist der Vater?
+              - answer: Wer ist der Steuermann?
                 message: "ubi heißt „wo?“. Für „wer?“ stünde quis."
           - target: Quid exspectās?
             source: (Was erwartest du|Worauf wartest du)?
@@ -357,7 +359,7 @@ blocks:
         props:
           rollen: { data: rollen }
           satz:
-            - text: Crās
+            - text: Hodiē
               rolle: adverbiale
               frage: Wann?
             - text: pater
@@ -371,11 +373,11 @@ blocks:
               rolle: akkobjekt
             - text: mōnstrat
               rolle: praedikat
-          deutsch: Morgen zeigt der Vater der Tochter am Strand das Schiff.
+          deutsch: Heute zeigt der Vater der Tochter am Strand das Schiff.
           texte: *satzbild-texte
         nojs: >-
-          Satzbild zu „Crās pater fīliae in lītore nāvem mōnstrat.“ (Morgen zeigt der Vater der Tochter am Strand das
-          Schiff.): Kern ist das Prädikat mōnstrat. Am Kern docken an: crās (adverbiale Bestimmung, Wann?), pater
+          Satzbild zu „Hodiē pater fīliae in lītore nāvem mōnstrat.“ (Heute zeigt der Vater der Tochter am Strand das
+          Schiff.): Kern ist das Prädikat mōnstrat. Am Kern docken an: hodiē (adverbiale Bestimmung, Wann?), pater
           (Subjekt), fīliae (Dativobjekt, Wem?), in lītore (adverbiale Bestimmung, Wo?), nāvem (Akkusativobjekt, Wen
           oder was?).
       - type: text

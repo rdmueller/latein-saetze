@@ -100,6 +100,8 @@ blocks:
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: Mārcus
+            source: Marcus (ein Name)
           - target: gubernātor, gubernātōris
             source: der Steuermann
             gender: m
@@ -175,7 +177,7 @@ blocks:
               falsch:
                 - gruppe: 1
                   wahl: praedikatsnomen
-                  message: "Ein Prädikatsnomen gibt es nur bei esse, und es steht im Nominativ. Hier steht ein anderes Verb und ein Akkusativ (-um): Wen grüßt er?"
+                  message: "Ein Prädikatsnomen gibt es in diesem Kapitel nur bei esse, und es steht im Nominativ. Hier steht ein anderes Verb und ein Akkusativ (-um): Wen grüßt er?"
               regel: "Erst das Prädikat ansehen: esse oder ein anderes Verb? Dann den Fall."
               deutsch: Titus grüßt den Freund.
             - modus: rolle
@@ -196,7 +198,7 @@ blocks:
                   message: "Ein Adjektiv mit Endung im Nominativ bei esse sagt, wie jemand ist: Prädikatsnomen. Frag: Wie ist er?"
                 - gruppe: 1
                   wahl: praedikatsnomen
-                  message: "Ein Adverb wie crās hat keine Endung und sagt, wann: adverbiale Bestimmung."
+                  message: "Ein Adverb wie crās hat keine Endung. Frag: Wann ist er müde?"
               regel: "Frag: Wann? (adverbiale Bestimmung) Wie ist er? (Prädikatsnomen)"
               deutsch: Der Steuermann ist heute müde.
             - modus: rolle
@@ -302,9 +304,9 @@ blocks:
         id: pn-alle
         text: In welchen Sätzen steht ein Prädikatsnomen? Kreuze alle an.
         options:
-          - text: Vīnum bonum est.
+          - text: Cista parva est.
             correct: true
-            info: "bonum sagt bei est, wie der Wein ist: Prädikatsnomen."
+            info: "parva sagt bei est, wie die Kiste ist: Prädikatsnomen."
           - text: Puer vīnum portat.
             correct: false
             info: "portāre ist nicht esse. vīnum ist hier das Akkusativobjekt: Was trägt er?"
@@ -314,7 +316,7 @@ blocks:
           - text: Amīcī in vīllā sunt.
             correct: false
             info: "in vīllā (im Landhaus) sagt, wo sie sind: eine adverbiale Bestimmung."
-        explanation: Ein Prädikatsnomen gibt es nur bei esse. Es sagt, was oder wie das Subjekt ist.
+        explanation: Ein Prädikatsnomen gibt es in diesem Kapitel nur bei esse. Es sagt, was oder wie das Subjekt ist.
       - type: language-task
         id: pn-bilden
         task: "Übersetze ins Lateinische. Längenstriche musst du nicht schreiben."

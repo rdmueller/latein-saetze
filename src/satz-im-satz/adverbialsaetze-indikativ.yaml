@@ -32,7 +32,7 @@ blocks:
           „obwohl“.
   - type: section
     id: satzbild
-    title: Wann? Warum? Trotz was?
+    title: Wann? Warum? Trotz welchen Umstands?
     blocks:
       - type: text
         text: >-
@@ -58,14 +58,14 @@ blocks:
               rolle: subjekt
             - text: timēbant
               rolle: praedikat
-          deutsch: Weil ein Sturm war, fürchteten sich die Seeleute.
+          deutsch: Weil Sturm herrschte, fürchteten sich die Seeleute.
           texte:
             kern: "Kern:"
             deutsch: "Deutsch:"
             legende: Legende
             nebensatz: Nebensatz
         nojs: >-
-          Satzbild zu „Quia tempestās erat, nautae timēbant.“ (Weil ein Sturm war, fürchteten sich die Seeleute.): Kern
+          Satzbild zu „Quia tempestās erat, nautae timēbant.“ (Weil Sturm herrschte, fürchteten sich die Seeleute.): Kern
           des Hauptsatzes ist timēbant mit dem Subjekt nautae. Der Nebensatz „quia tempestās erat“ dockt als ein
           Baustein an (Warum? kausal); er hat den eigenen Kern erat mit dem Subjekt tempestās.
       - type: table
@@ -104,6 +104,9 @@ blocks:
             source: weil
           - target: quia
             source: weil
+          - target: tempestās, tempestātis
+            source: der Sturm
+            gender: f
           - target: quamquam
             source: obwohl
           - target: appārēre, appāreō, appāruī
@@ -158,19 +161,19 @@ blocks:
             - modus: rolle
               auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
               gruppen:
-                - text: Quia ventus magnus erat
+                - text: Quia pater adest
                   loesung: adverbiale
-                - text: nautae
+                - text: Claudia
                   loesung: subjekt
-                - text: timēbant
+                - text: cantat
                   loesung: praedikat
               wahl: [praedikat, subjekt, akkobjekt, adverbiale]
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Im Nebensatz steht ein eigenes Subjekt, aber der ganze Nebensatz sagt, warum etwas geschieht: eine adverbiale Bestimmung."
-              regel: "Ein Nebensatz mit Subjunktion dockt als adverbiale Bestimmung an. Frag: Wann? Warum? Trotz was?"
-              deutsch: Weil der Wind stark war, fürchteten sich die Seeleute.
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Warum singt sie?"
+              regel: "Ein Nebensatz mit Subjunktion dockt meist als adverbiale Bestimmung an. Frag: Wann? Warum? Trotz welchen Umstands?"
+              deutsch: Weil der Vater da ist, singt Claudia.
             - modus: rolle
               auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
               gruppen:
@@ -188,7 +191,7 @@ blocks:
                   wahl: akkobjekt
                   message: "Ein Nebensatz mit Subjunktion antwortet hier nicht auf „Wen oder was?“, sondern sagt, trotz welchen Umstands etwas geschieht."
               regel: "Der Nebensatz steht hinten, dockt aber genauso als adverbiale Bestimmung an."
-              deutsch: Der Steuermann rettete das Schiff, obwohl ein Sturm war.
+              deutsch: Der Steuermann rettete das Schiff, obwohl Sturm herrschte.
             - modus: rolle
               auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
               gruppen:
@@ -204,7 +207,7 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz sagt aber, wann etwas geschieht: adverbiale Bestimmung."
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Wann bereitete er vor?"
                 - gruppe: 2
                   wahl: subjekt
                   message: "-ās ist Akkusativ Plural der a-Deklination. Das Subjekt des Hauptsatzes passt zu -t (Singular)."
@@ -223,7 +226,7 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: akkobjekt
-                  message: "Der Nebensatz antwortet auf „Wann?“, nicht auf „Wen oder was?“: adverbiale Bestimmung."
+                  message: "Frag, worauf der Nebensatz antwortet: „Wen oder was?“ oder „Wann?“"
               regel: "Ein Adverbialsatz dockt als adverbiale Bestimmung an. Die Subjunktion zeigt die Frage."
               deutsch: Nachdem das Schiff aufgetaucht war, rief Claudia.
             - modus: rolle
@@ -239,7 +242,7 @@ blocks:
               falsch:
                 - gruppe: 2
                   wahl: subjekt
-                  message: "Im Nebensatz steht ein Nominativ, aber er ist das Subjekt des Nebensatzes. Der ganze Nebensatz sagt, warum: adverbiale Bestimmung."
+                  message: "Im Nebensatz steht ein Nominativ, aber er ist das Subjekt des Nebensatzes. Der Hauptsatz hat sein eigenes Subjekt. Frag: Warum lachte er?"
               regel: "Der Hauptsatz hat sein eigenes Subjekt. Der Nebensatz ist als Ganzes ein Baustein."
               deutsch: Titus lachte, weil der Steuermann sang.
         examples:
@@ -267,12 +270,12 @@ blocks:
             mistakes:
               - answer: Quamquam
                 message: "quamquam nennt einen Gegengrund. Hier geschieht eins nach dem anderen: Gesucht ist „nachdem“."
-          - target: "Nautae timēbant, [quod] tempestās erat."
-            source: "Grund: Darum hatten sie Angst."
+          - target: "Gubernātor clāmat, [quod] ventus magnus est."
+            source: "Grund: Darum ruft er."
             distractors: [[quamquam]]
             mistakes:
               - answer: quamquam
-                message: "quamquam heißt „obwohl“. Der Sturm ist aber der Grund für die Angst: „weil“."
+                message: "quamquam heißt „obwohl“. Der Wind ist aber der Grund für das Rufen: Gesucht ist „weil“."
           - target: "[Dum] gubernātor labōrat, nautae dormiēbant."
             source: "Zeit: beides zur selben Zeit."
             distractors: [[Postquam]]
@@ -312,11 +315,12 @@ blocks:
             mistakes:
               - answer: Obwohl der Wind stark war, segelte der Vater nicht.
                 message: "quia heißt „weil“: Der Wind ist der Grund."
-          - target: Dum Titus dormit, Claudia cantābat.
-            source: Während Titus schlief, sang Claudia.
+          - target: Dum Titus dormit, Claudia cantat.
+            source: Während Titus schläft, singt Claudia.
+            accepted: [Claudia singt, während Titus schläft.]
             mistakes:
-              - answer: Während Titus schläft, sang Claudia.
-                message: "Nach dum steht im Lateinischen oft das Präsens. Im Deutschen passt du die Zeit an den Hauptsatz an: schlief."
+              - answer: Weil Titus schläft, singt Claudia.
+                message: "dum heißt „während“: temporal. „weil“ hieße quod oder quia."
           - target: Postquam nautae nāvem servāvērunt, gaudēbant.
             source: Nachdem die Seeleute das Schiff gerettet hatten, freuten sie sich.
             mistakes:

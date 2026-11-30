@@ -20,7 +20,7 @@ blocks:
       - **esse und posse:** Ich kann die Formen von esse und posse im Präsens, Imperfekt und Perfekt bilden und
         übersetzen.
 
-      - **Imperativ:** Ich kann den Imperativ im Singular und Plural bilden und erkennen, zum Beispiel voca und vocate.
+      - **Imperativ:** Ich kann den Imperativ im Singular und Plural bilden und erkennen, zum Beispiel vocā und vocāte.
   - type: table
     caption: "Personalendungen im Präsens, am Beispiel vocāre (rufen)"
     header: [Singular, Plural]
@@ -47,7 +47,7 @@ blocks:
         right: "esse: 1. Person Plural"
       - left: possunt
         right: "posse: 3. Person Plural"
-      - left: amīcōs
+      - left: amīcōs (Freunde)
         right: Akkusativ Plural männlich
       - left: vocāte!
         right: Imperativ Plural

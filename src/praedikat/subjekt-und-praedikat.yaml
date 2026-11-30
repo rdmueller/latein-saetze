@@ -175,6 +175,7 @@ blocks:
             source: rufen
           - target: timēre, timeō
             source: fürchten
+            note: "ohne Objekt: sich fürchten"
           - target: exspectāre, exspectō
             source: warten auf, erwarten
   - type: section
@@ -353,7 +354,7 @@ blocks:
             distractors: [[rīdet]]
             mistakes:
               - answer: rīdet
-                message: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es das einzige Nomen, also Nominativ Plural (wie servī in „Servī clāmant.“). Ein Subjekt im Plural verlangt -nt."
+                message: "Eine Form auf -ī kann Gen. Sg. oder Nom. Pl. sein (wie servī). Als Gen. Sg. („des Jungen“) hätte der Satz kein Subjekt; es passt nur Nom. Pl., und der verlangt -nt."
           - target: "Pater [labōrat]."
             source: labōrāre (arbeiten)
             distractors: [[labōrant]]
@@ -371,7 +372,7 @@ blocks:
             distractors: [[dormiunt]]
             mistakes:
               - answer: dormiunt
-                message: "servus ist Nominativ Singular (-us). Ein Subjekt im Singular verlangt -t."
+                message: "servus ist Nominativ Singular (-us, o-Deklination). Ein Subjekt im Singular verlangt -t."
         explanation: Subjekt und Prädikat stimmen in der Zahl überein. Singular → -t, Plural → -nt.
       - type: true-false
         id: sp-wahr
@@ -399,7 +400,7 @@ blocks:
             info: "amīca ist Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
           - text: Timētis.
             correct: true
-            info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr fürchtet euch."
+            info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr fürchtet (etwas)."
         explanation: >-
           Steht kein Wort im Nominativ da, das zum Prädikat passt, steckt das Subjekt in der Personalendung.
       - type: language-task

@@ -37,8 +37,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein **Hauptsatz** kann allein stehen. Ein **Nebensatz** kann es nicht: Er beginnt mit einer **Subjunktion**
-          (einem unterordnenden Bindewort) wie quod „weil“ oder postquam „nachdem“ und endet meist mit seinem
+          Ein **Hauptsatz** kann allein stehen. Ein **Nebensatz** kann es nicht: Er beginnt mit einem unterordnenden
+          Wort, auf dieser Seite immer mit einer **Subjunktion** (einem unterordnenden Bindewort) wie quod „weil“ oder postquam „nachdem“ und endet meist mit seinem
           Prädikat. Der Nebensatz ist ein ganzer Satz mit eigenem Kern und eigenen Bausteinen. Im Hauptsatz dockt er
           als **ein** Baustein an: Hier antwortet er auf „Warum?“.
       - type: vue-component
@@ -91,7 +91,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Achte auf das Bindewort am Anfang: Subjunktion → Nebensatz, eine Stufe eingerückt. Konjunktion →
+              Achte auf das Bindewort am Anfang: Subjunktion → Nebensatz, eine Stufe eingerückt (später kommen weitere unterordnende Wörter dazu). Konjunktion →
               gleichrangig, oft ein weiterer Hauptsatz. Ein Nebensatz hat immer ein eigenes Prädikat.
   - type: section
     id: woerter
@@ -123,6 +123,11 @@ blocks:
             source: segeln
           - target: esse, sum, fuī
             source: sein
+          - target: adesse, adsum, adfuī
+            source: da sein
+          - target: magnus, magna, magnum
+            source: groß
+            note: "ventus magnus: ein starker Wind"
           - target: eōs
             source: sie (Akkusativ Plural, männlich)
           - target: portāre, portō, portāvī
@@ -257,14 +262,14 @@ blocks:
               gruppen:
                 - text: Claudia gaudet,
                   loesung: hs
-                - text: nam pater adest
+                - text: nam nāvis adest
                   loesung: hs
               falsch:
                 - gruppe: 1
                   wahl: ns
                   message: "nam (denn) ist eine Konjunktion. Wie im Deutschen nach „denn“ folgt ein Hauptsatz."
               regel: "nam „denn“ verbindet zwei Hauptsätze, quod „weil“ leitet einen Nebensatz ein."
-              deutsch: Claudia freut sich, denn der Vater ist da.
+              deutsch: Claudia freut sich, denn das Schiff ist da.
         examples:
           accepted:
             - { answer: { wahl: [hs, ns] }, seed: 1 }
@@ -302,10 +307,10 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - target: Claudia gaudet, quod pater adest.
-            source: Claudia freut sich, weil (der|ihr) Vater da ist.
+          - target: Claudia gaudet, quod gubernātor adest.
+            source: Claudia freut sich, weil der Steuermann da ist.
             mistakes:
-              - answer: Claudia freut sich, denn der Vater ist da.
+              - answer: Claudia freut sich, denn der Steuermann ist da.
                 message: "quod heißt „weil“ und leitet einen Nebensatz ein; „denn“ hieße nam."
           - target: Postquam nautae cistās portāvērunt, pater eōs laudāvit.
             source: Nachdem die Seeleute die Kisten getragen hatten, lobte (der Vater sie|sie der Vater).

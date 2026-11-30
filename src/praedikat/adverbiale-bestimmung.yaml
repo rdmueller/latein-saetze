@@ -16,7 +16,7 @@ blocks:
           **adverbialen Bestimmungen**. Auf der Seite davor hast du die Objekte kennengelernt.
       - type: single-choice
         id: adv-einstieg
-        text: "Der Seemann sagt: „Crās nāvis ad lītus venit.“ (venit: es kommt) Welches Wort sagt, wann das Schiff kommt?"
+        text: "Der Seemann sagt: „Hodiē nāvis ad lītus venit.“ (venit: es kommt) Welches Wort sagt, wann das Schiff kommt?"
         options:
           - text: nāvis
             correct: false
@@ -24,11 +24,11 @@ blocks:
           - text: ad lītus
             correct: false
             info: "ad lītus antwortet auf „Wohin?“: an den Strand. Das ist ein Ort, keine Zeit."
-          - text: crās
+          - text: hodiē
             correct: true
-            info: "crās heißt „morgen“ und antwortet auf „Wann?“."
+            info: "hodiē heißt „heute“ und antwortet auf „Wann?“."
         explanation: >-
-          crās (morgen) sagt, wann das Schiff kommt; ad lītus sagt, wohin. Beide docken am Prädikat venit an.
+          hodiē (heute) sagt, wann das Schiff kommt; ad lītus sagt, wohin. Beide docken am Prädikat venit an.
   - type: section
     id: satzbild
     title: Wo? Wann? Wie? Warum?
@@ -90,7 +90,8 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Ein Präpositionalausdruck ist ein Baustein, kein Objekt, auch wenn darin ein Akkusativ steht: in vīllam
+              Ein Präpositionalausdruck ist in dieser App eine adverbiale Bestimmung, kein Akkusativobjekt, auch wenn
+              darin ein Akkusativ steht: in vīllam
               „in das Landhaus“ antwortet auf „Wohin?“, nicht auf „Wen oder was?“. Frag immer zuerst nach der
               Präposition.
   - type: section
@@ -127,10 +128,9 @@ blocks:
             source: wegen des Sturms
           - target: nōn
             source: nicht
+            note: "gehört zum Prädikat: nōn nāvigat – segelt nicht"
           - target: lūdere, lūdō
             source: spielen
-          - target: currere, currō
-            source: laufen
           - target: nāvigāre, nāvigō
             source: segeln
   - type: section
@@ -179,7 +179,7 @@ blocks:
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
               gruppen:
-                - text: Crās
+                - text: Diū
                   loesung: adverbiale
                 - text: pater
                   loesung: subjekt
@@ -191,9 +191,9 @@ blocks:
               falsch:
                 - gruppe: 0
                   wahl: subjekt
-                  message: "Ein Adverb wie hodiē hat keine Kasusendung und kann nicht Subjekt sein. Frag: Wann?"
-              regel: "Frag das Prädikat: Wer oder was? Wen oder was? Wann?"
-              deutsch: Morgen erwartet der Vater das Schiff.
+                  message: "Ein Adverb wie saepe hat keine Kasusendung und kann nicht Subjekt sein. Frag: Wie lange?"
+              regel: "Frag das Prädikat: Wer oder was? Wen oder was? Wie lange?"
+              deutsch: Lange erwartet der Vater das Schiff.
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
               gruppen:
@@ -213,7 +213,7 @@ blocks:
                 - gruppe: 2
                   wahl: adverbiale
                   message: "Hier steht keine Präposition: -um ist Akkusativ der o-Deklination. Frag: Wen oder was ruft sie?"
-              regel: "Erst nach Präpositionen schauen: Präposition + Nomen ist ein Baustein für Ort, Zeit oder Grund."
+              regel: "Erst nach Präpositionen schauen: Präposition + Nomen ist hier meist ein Baustein für Ort, Zeit oder Grund."
               deutsch: Claudia ruft den Freund an den Strand.
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
@@ -273,7 +273,7 @@ blocks:
                 - gruppe: 1
                   wahl: subjekt
                   message: "-ās ist Akkusativ Plural der a-Deklination, wie puellās. Das Subjekt steht im Nominativ."
-              regel: "Präpositionalausdruck = adverbiale Bestimmung; Akkusativ ohne Präposition = Akkusativobjekt."
+              regel: "Akkusativ ohne Präposition: Akkusativobjekt. Akkusativ nach einer Präposition gehört zum Präpositionalausdruck."
               deutsch: Wegen des Sturms erwarten wir die Seeleute.
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
@@ -354,5 +354,5 @@ blocks:
           Eine adverbiale Bestimmung übersetzt du als eigenen Baustein: am Strand, plötzlich, wegen des Sturms.
       - type: text
         text: >-
-          Morgen kommt das Schiff also an den Strand. Claudia will wissen, wer der Mann am Steuer ist. Auf der nächsten
+          Heute kommt das Schiff also an den Strand. Claudia will wissen, wer der Mann am Steuer ist. Auf der nächsten
           Seite lernst du, wie man sagt, was jemand ist: mit esse und dem Prädikatsnomen.

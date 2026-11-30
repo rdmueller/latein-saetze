@@ -37,7 +37,7 @@ blocks:
       - type: text
         text: >-
           Ein **Attribut** (Beifügung) bestimmt ein Nomen näher. Du findest es mit der Frage „Was für ein …?“: Was für
-          ein Sklave? Ein neuer. Ein Attribut dockt nicht am Kern an. Es **hängt an** dem Baustein, den es näher
+          ein Sklave? Ein neuer. Bei einem Possessivpronomen fragst du „Wessen …?“: Wessen Freund? Meiner. Ein Attribut dockt nicht am Kern an. Es **hängt an** dem Baustein, den es näher
           bestimmt, und gehört zu diesem Satzglied dazu. Es ist also kein eigenes Satzglied.
       - type: text
         text: >-
@@ -81,9 +81,9 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Attribut oder Prädikatsnomen? Bei esse kann ein Adjektiv das Prädikatsnomen sein: „Vīnum bonum est.“ – Der
-              Wein ist gut. Steht ein anderes Verb, hängt das Adjektiv als Attribut am Nomen: „Vīnum bonum laudāmus.“ –
-              Wir loben den guten Wein.
+              Attribut oder Prädikatsnomen? Bei esse kann ein Adjektiv das Prädikatsnomen sein: „Amphora magna est.“ –
+              Die Amphore ist groß. Steht ein anderes Verb, hängt das Adjektiv meist als Attribut am Nomen: „Amphoram
+              magnam spectāmus.“ – Wir schauen die große Amphore an.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -99,6 +99,8 @@ blocks:
           - target: amphora, amphorae
             source: die Amphore (großer Krug)
             gender: f
+          - target: novus, nova, novum
+            source: neu
           - target: parvus, parva, parvum
             source: klein
           - target: fessus, fessa, fessum
@@ -189,7 +191,7 @@ blocks:
               falsch:
                 - gruppe: 1
                   wahl: "2"
-                  message: "Das Bezugswort steht im Akkusativ Plural weiblich; das Attribut hieße dann fessās. Diese Form ist Nominativ Plural männlich."
+                  message: "Das Bezugswort steht im Akkusativ Plural weiblich; das Attribut hieße dann fessās. Diese Form ist Nominativ Plural männlich (oder Gen. Sg.)."
               regel: "Das Attribut hat denselben Fall, dieselbe Zahl und dasselbe Geschlecht wie sein Bezugswort; die Endung kann anders aussehen."
               deutsch: Die müden Seeleute tragen Amphoren.
             - modus: andocken
@@ -281,7 +283,7 @@ blocks:
         options:
           - text: amīcus meus
             correct: true
-            info: "meus (mein) bestimmt amīcus näher: Was für ein Freund? Meiner."
+            info: "meus (mein) bestimmt amīcus näher: Wessen Freund? Meiner."
           - text: in lītore
             correct: false
             info: "in lītore ist ein Präpositionalausdruck: eine adverbiale Bestimmung (Wo?)."
@@ -293,7 +295,7 @@ blocks:
             info: "Zwei Namen mit et sind zusammen ein Satzglied, aber keiner bestimmt den anderen näher."
           - text: puellae parvae
             correct: true
-            info: "parvae bestimmt puellae näher: Was für ein Mädchen? Ein kleines."
+            info: "parvae bestimmt puellae näher (je nach Satz Gen./Dat. Sg. oder Nom. Pl.): Was für ein Mädchen? Ein kleines. Oder: Was für Mädchen? Kleine."
         explanation: Ein Attribut beantwortet „Was für ein …?“ und gehört zu einem Nomen.
       - type: language-task
         id: attr-uebersetzen

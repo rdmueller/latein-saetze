@@ -102,7 +102,8 @@ blocks:
             text: >-
               Manche Formen haben mehrere Lesarten. amīcae kann Genitiv Singular, Dativ Singular oder Nominativ Plural
               sein. Dann hilft das Prädikat: dat hat -t und braucht ein Subjekt im Singular. amīcae kann hier also
-              nicht das Subjekt sein; die Frage „Wem gibt er den Brief?“ passt. Ein Neutrum hat im Nominativ und
+              nicht das Subjekt sein; als Genitiv ergäbe der Satz keinen Empfänger. Die Frage „Wem gibt er den Brief?“
+              passt. Ein Neutrum hat im Nominativ und
               Akkusativ dieselbe Form; auch da entscheidet der Satz.
   - type: section
     id: woerter
@@ -265,7 +266,7 @@ blocks:
               gruppen:
                 - text: Vīnum
                   loesung: akkobjekt
-                - text: servī
+                - text: mercātōrēs
                   loesung: subjekt
                 - text: laudant
                   loesung: praedikat
@@ -276,9 +277,9 @@ blocks:
                   message: "Ein Neutrum hat im Nominativ und Akkusativ Singular dieselbe Form. -nt verlangt aber ein Subjekt im Plural."
                 - gruppe: 1
                   wahl: datobjekt
-                  message: "-ī ist in der o-Deklination Nom. Pl. oder Gen. Sg., kein Dativ (der endet auf -ō oder -īs). Welches Wort passt als Plural zu -nt?"
+                  message: "-ēs ist in der 3. Deklination Nom. oder Akk. Plural, kein Dativ (der endet auf -ibus). Welches Wort passt als Plural zu -nt?"
               regel: "Das Subjekt steht im Nominativ und passt in der Zahl zum Prädikat. Dann frag: Wen oder was?"
-              deutsch: Die Sklaven loben den Wein.
+              deutsch: Die Händler loben den Wein.
             - modus: rolle
               auftrag: Bestimme jedes Satzglied.
               gruppen:
@@ -314,29 +315,29 @@ blocks:
         mode: choice
         items:
           - target: "Puer [mercātōrī] respondet."
-            source: Der Junge antwortet dem Händler.
+            source: "respondēre (antworten): Wem antwortet der Junge?"
             distractors: [[mercātōrem]]
             mistakes:
               - answer: mercātōrem
                 message: "respondēre steht mit dem Dativ (Wem?). -em ist Akkusativ; der Dativ der 3. Deklination endet auf -ī, wie patrī."
           - target: "Servus [cistam] portat."
-            source: Der Sklave trägt die Kiste.
+            source: "portāre (tragen): Was trägt der Sklave?"
             distractors: [[cistae]]
             mistakes:
               - answer: cistae
                 message: "Gefragt ist „Wen oder was trägt er?“: der Akkusativ. In der a-Deklination endet er auf -am, wie puellam."
           - target: "Pater [fīliae] vīllam mōnstrat."
-            source: Der Vater zeigt der Tochter das Landhaus.
+            source: "mōnstrāre (zeigen): Wer bekommt etwas gezeigt?"
             distractors: [[fīliam]]
             mistakes:
               - answer: fīliam
                 message: "Gefragt ist „Wem zeigt er etwas?“: der Dativ. In der a-Deklination endet der Dativ Singular auf -ae."
           - target: "Puella [ventum] timet."
-            source: Das Mädchen fürchtet den Wind.
+            source: "timēre (fürchten): Was fürchtet das Mädchen?"
             distractors: [[ventō]]
             mistakes:
               - answer: ventō
-                message: "Gefragt ist „Wen oder was fürchtet er?“: der Akkusativ. In der o-Deklination endet er auf -um, wie amīcum."
+                message: "Gefragt ist „Wen oder was fürchtet sie?“: der Akkusativ. In der o-Deklination endet er auf -um, wie amīcum."
         explanation: Das Prädikat entscheidet, welche Objekte es braucht. Die Endung zeigt den Fall.
       - type: multiple-choice
         id: obj-alle
