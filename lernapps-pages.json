@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "strand": "latein/satzlehre",
+  "pages": [
+    {
+      "path": "praedikat/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/personalendungen",
+        "latein/kasus-numerus-genus",
+        "latein/esse-und-posse",
+        "latein/imperativ"
+      ]
+    },
+    {
+      "path": "praedikat/subjekt-und-praedikat/",
+      "title": "Subjekt und Prädikat",
+      "competencies": [
+        "subjekt-und-praedikat"
+      ]
+    },
+    {
+      "path": "praedikat/objekte/",
+      "title": "Akkusativ- und Dativobjekt",
+      "competencies": [
+        "objekte"
+      ]
+    },
+    {
+      "path": "praedikat/adverbiale-bestimmung/",
+      "title": "Adverbiale Bestimmung",
+      "competencies": [
+        "adverbiale-bestimmung"
+      ]
+    },
+    {
+      "path": "praedikat/praedikatsnomen/",
+      "title": "Prädikatsnomen",
+      "competencies": [
+        "praedikatsnomen"
+      ]
+    },
+    {
+      "path": "praedikat/satzarten/",
+      "title": "Satzarten",
+      "competencies": [
+        "satzarten"
+      ]
+    },
+    {
+      "path": "zusammen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "latein/adjektive-a-o-deklination"
+    },
+    {
+      "path": "zusammen/attribut/",
+      "title": "Attribut",
+      "competencies": [
+        "attribut"
+      ]
+    },
+    {
+      "path": "zusammen/kng-kongruenz/",
+      "title": "KNG-Kongruenz",
+      "competencies": [
+        "kng-kongruenz"
+      ]
+    },
+    {
+      "path": "satz-im-satz/hauptsatz-und-nebensatz/",
+      "title": "Hauptsatz und Nebensatz",
+      "competencies": [
+        "hauptsatz-und-nebensatz"
+      ]
+    },
+    {
+      "path": "satz-im-satz/adverbialsaetze-indikativ/",
+      "title": "Adverbialsätze im Indikativ",
+      "competencies": [
+        "adverbialsaetze-indikativ"
+      ]
+    },
+    {
+      "path": "satz-im-satz/konditionalsaetze/",
+      "title": "Konditionalsätze (Realis)",
+      "competencies": [
+        "konditionalsaetze"
+      ]
+    }
+  ]
+}
