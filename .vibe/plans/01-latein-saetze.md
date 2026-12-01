@@ -416,18 +416,20 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Creator: Merge liegt beim Menschen; der Mensch hat PR #1 als Squash-Commit zusammengeführt.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -452,16 +454,28 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche und Plan bestätigt (Checkpoint a), Musterseite bestätigt (Checkpoint b), Veröffentlichen bestätigt
+(Checkpoint c), PR #1 als Squash-Commit auf main zusammengeführt, Pages-Lauf grün, App unter
+https://rdmueller.github.io/latein-saetze/ erreichbar. Listing-PR öffnet der Creator (nicht Teil dieses Auftrags).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Musterseite freigegeben, Hinweise für objekte, praedikatsnomen und Kapitel 3; (2) Veröffentlichen-Checkpoint
+angenommen, Merge liegt beim Menschen; (3) Bestätigung, dass CI grün ist, war eine Meldung des Builders, keine Frage.
+Ohne Rückfragen des Builders nach dem Plan.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Satzbild als HTML/CSS-Baustein statt SVG, damit er bei 360 px umbricht.
+- Übungsbaustein `Satzglieder` mit vorgegebenen Wortgruppen (vom Creator bestätigt) und drei Modi.
+- Rolle „anderes Satzglied“ auf der ersten Seite, bevor Objekte und Adverbiale eingeführt sind.
+- Linienarten und Farben der Rollen.
+- Geschichte (Ostia, Claudia 11, Titus 12, Vater Händler, Steuermann) – vom Creator bestätigt.
+- Nebensatz mit sī als adverbiale Bestimmung („Unter welcher Bedingung?“).
+- Kein `generated`, kein `scope`, keine `open-task`.
+- Suchbegriffe im Katalogeintrag (keine Antwort des Creators zu „Finding the app“).
+- Pages-Einstellung nicht prüfbar (API-Pfad über den Proxy gesperrt); `gh-pages` und Default-Branch geprüft, Pages laut
+  Creator eingerichtet.
+- Zwei Hinweise `explainer-text-load` (subjekt-und-praedikat, objekte) bewusst gelassen.
