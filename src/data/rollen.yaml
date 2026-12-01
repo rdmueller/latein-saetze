@@ -1,0 +1,65 @@
+# Die Rollen im Satzbild: Name, Kurzname, Frage, Farbe (hell und dunkel) und Linie. Beide Bausteine (Satzbild,
+# Satzglieder) lesen diese Datei. Jede Rolle hat Farbe und Linie, damit sie auch ohne Farbe erkennbar ist.
+- id: praedikat
+  name: Prädikat
+  kurz: Prädikat
+  frage: Was wird ausgesagt?
+  farbe: "#c0182a"
+  farbeDunkel: "#ff8a94"
+  linie: doppelt
+- id: subjekt
+  name: Subjekt
+  kurz: Subjekt
+  frage: Wer oder was?
+  farbe: "#1f5fbf"
+  farbeDunkel: "#8fb8ff"
+  linie: einfach
+- id: akkobjekt
+  name: Akkusativobjekt
+  kurz: Akk.-Objekt
+  frage: Wen oder was?
+  farbe: "#1d7a35"
+  farbeDunkel: "#7fd99a"
+  linie: gestrichelt
+- id: datobjekt
+  name: Dativobjekt
+  kurz: Dat.-Objekt
+  frage: Wem?
+  farbe: "#0b7480"
+  farbeDunkel: "#6fd6e0"
+  linie: gepunktet
+- id: adverbiale
+  name: adverbiale Bestimmung
+  kurz: Adv. Bestimmung
+  frage: Wo? Wann? Wie? Warum?
+  farbe: "#a35200"
+  farbeDunkel: "#ffb366"
+  linie: strichpunktiert
+- id: praedikatsnomen
+  name: Prädikatsnomen
+  kurz: Prädikatsnomen
+  frage: Was ist …?
+  farbe: "#c0182a"
+  farbeDunkel: "#ff8a94"
+  linie: gestrichelt-doppelt
+- id: attribut
+  name: Attribut
+  kurz: Attribut
+  frage: Was für ein …?
+  farbe: "#7a2fb3"
+  farbeDunkel: "#d1a3f5"
+  linie: gewellt
+- id: subjunktion
+  name: Subjunktion
+  kurz: Subjunktion
+  frage: (leitet den Nebensatz ein)
+  farbe: "#555555"
+  farbeDunkel: "#bbbbbb"
+  linie: rahmen
+- id: anderes
+  name: anderes Satzglied
+  kurz: anderes Satzglied
+  frage: (kommt auf den nächsten Seiten)
+  farbe: "#666666"
+  farbeDunkel: "#aaaaaa"
+  linie: keine

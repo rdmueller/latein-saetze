@@ -1,0 +1,385 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: KNG-Kongruenz
+description: "Mit der KNG-Regel finden, welches Adjektiv zu welchem Nomen gehört, auch über Abstand und über Deklinationen hinweg."
+competencies: [kng-kongruenz]
+blocks:
+  - type: section
+    id: einstieg
+    title: Durcheinander gerufen
+    blocks:
+      - type: text
+        text: >-
+          Ein Seemann ruft beim Ausladen, wer gerade was trägt. Aber er stellt die Wörter um, wie es im Lateinischen oft
+          vorkommt. Titus muss überlegen, was zusammengehört.
+
+
+          Nach dieser Seite kannst du mit der **KNG-Regel** erkennen, welches Adjektiv zu welchem Nomen gehört, auch
+          wenn sie weit auseinander stehen. Auf der Seite davor hast du Attribute kennengelernt.
+      - type: single-choice
+        id: kng-einstieg
+        text: "Der Seemann ruft: „Magnam mercātor amphoram portat.“ Was ist groß?"
+        options:
+          - text: die Amphore
+            correct: true
+            info: "magnam und amphoram sind beide Akkusativ Singular weiblich."
+          - text: der Händler
+            correct: false
+            info: "mercātor steht im Nominativ. magnam ist Akkusativ: Es passt nicht zu mercātor."
+          - text: das Tragen
+            correct: false
+            info: "portat ist das Prädikat. Ein Adjektiv gehört zu einem Nomen."
+        explanation: >-
+          Der Händler trägt die große Amphore. magnam steht ganz vorn, gehört aber zu amphoram.
+  - type: section
+    id: satzbild
+    title: Kasus, Numerus, Genus
+    blocks:
+      - type: text
+        text: >-
+          Ein Attribut stimmt mit seinem Bezugswort in drei Dingen überein: im **K**asus (Fall), im **N**umerus (Zahl)
+          und im **G**enus (Geschlecht). Das ist die **KNG-Regel**. Im Lateinischen darf ein Attribut weit von seinem
+          Nomen entfernt stehen. Dann findest du sein Nomen so: Erst bestimmst du beim Adjektiv alle Möglichkeiten für
+          Kasus, Numerus und Genus. Dann suchst du das Nomen, das eine davon hat.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Magnum
+              rolle: attribut
+              an: [2]
+              frage: Was für ein Geschenk?
+            - text: rēx
+              rolle: subjekt
+            - text: dōnum
+              rolle: akkobjekt
+            - text: dat
+              rolle: praedikat
+          deutsch: Der König gibt ein großes Geschenk.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Magnum rēx dōnum dat.“ (Der König gibt ein großes Geschenk.): Kern ist dat. Am Kern docken an:
+          rēx (Subjekt) und dōnum (Akkusativobjekt). Das Attribut magnum hängt an dōnum, obwohl es am Satzanfang steht.
+      - type: text
+        text: >-
+          magnum kann Akkusativ Singular männlich sein oder Nominativ/Akkusativ Singular sächlich. rēx ist Nominativ
+          männlich: passt nicht. dōnum ist Akkusativ Singular sächlich: passt.
+      - type: text
+        text: >-
+          Wichtig: Die Endungen müssen nicht gleich aussehen. Das Adjektiv folgt immer seiner eigenen Deklination
+          (bonus, bona, bonum), das Nomen seiner.
+      - type: table
+        caption: Gleiches KNG, verschiedene Endungen
+        header: [Nomen, passendes Adjektiv]
+        rows:
+          - ["agricola (Nom. Sg. m., a-Deklination)", "agricola bonus"]
+          - ["rēx (Nom. Sg. m., 3. Deklination)", "rēx bonus"]
+          - ["rēgem (Akk. Sg. m., 3. Deklination)", "rēgem bonum"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Gleiche Endung heißt nicht gleiches KNG, und verschiedene Endungen schließen es nicht aus. agricola ist
+              männlich, obwohl es auf -a endet: Darum heißt es agricola bonus, nicht agricola bona. Prüf immer alle
+              drei: Kasus, Numerus, Genus.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k (agricola wie „agrikola“). Bei Nomen steht das Geschlecht dabei: m männlich, f weiblich,
+          n sächlich. Das brauchst du für die KNG-Regel.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: agricola, agricolae
+            source: der Bauer
+            gender: m
+          - target: rēx, rēgis
+            source: der König
+            gender: m
+          - target: nauta, nautae
+            source: der Seemann
+            gender: m
+          - target: gubernātor, gubernātōris
+            source: der Steuermann
+            gender: m
+          - target: mercātor, mercātōris
+            source: der Händler
+            gender: m
+          - target: cista, cistae
+            source: die Kiste
+            gender: f
+          - target: fīlia, fīliae
+            source: die Tochter
+            gender: f
+          - target: vīnum, vīnī
+            source: der Wein
+            gender: n
+          - target: novus, nova, novum
+            source: neu
+          - target: parvus, parva, parvum
+            source: klein
+          - target: fessus, fessa, fessum
+            source: müde
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        component: Satzglieder
+        id: kng-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: andocken
+              auftrag: "Wo hängt das Attribut? Bestimme erst sein KNG."
+              gruppen:
+                - text: Magnam
+                  rolle: attribut
+                  ziel: 2
+                - text: servus
+                  rolle: subjekt
+                - text: cistam
+                  rolle: akkobjekt
+                - text: portat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 0
+                  wahl: "1"
+                  message: "Das Bezugswort steht im Nominativ männlich; dazu passte die Form auf -us. Diese Form ist Akkusativ Singular weiblich."
+              regel: "Bestimme beim Adjektiv Kasus, Numerus, Genus. Dann such das Nomen mit demselben KNG, auch weiter hinten."
+              deutsch: Der Sklave trägt die große Kiste.
+            - modus: andocken
+              auftrag: "Wo hängt das Attribut? Bestimme erst sein KNG."
+              gruppen:
+                - text: Bonus
+                  rolle: attribut
+                  ziel: 2
+                - text: nautās
+                  rolle: akkobjekt
+                - text: gubernātor
+                  rolle: subjekt
+                - text: laudat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 0
+                  wahl: "1"
+                  message: "Das Bezugswort steht im Akkusativ Plural; dazu passte die Form auf -ōs. Diese Form ist Nominativ Singular männlich."
+              regel: "Die Endungen müssen nicht gleich sein: Ein Nomen der 3. Deklination auf -or kann Nominativ Singular männlich sein."
+              deutsch: Der gute Steuermann lobt die Seeleute.
+            - modus: andocken
+              auftrag: "Wo hängt das Attribut? Bestimme erst sein KNG."
+              gruppen:
+                - text: Fessōs
+                  rolle: attribut
+                  ziel: 2
+                - text: pater
+                  rolle: subjekt
+                - text: nautās
+                  rolle: akkobjekt
+                - text: salūtat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 0
+                  wahl: "1"
+                  message: "Das Bezugswort steht im Nominativ Singular; dazu passte die Form auf -us. Diese Form ist Akkusativ Plural männlich."
+              regel: "nauta ist männlich, auch wenn es zur a-Deklination gehört. Akkusativ Plural männlich passt zu -ās von nauta."
+              deutsch: Der Vater grüßt die müden Seeleute.
+            - modus: andocken
+              auftrag: "Wo hängt das Attribut? Bestimme erst sein KNG."
+              gruppen:
+                - text: Mercātōrī
+                  rolle: datobjekt
+                - text: vīnum
+                  rolle: akkobjekt
+                - text: dant
+                  rolle: praedikat
+                - text: novō
+                  rolle: attribut
+                  ziel: 0
+              falsch:
+                - gruppe: 3
+                  wahl: "1"
+                  message: "Das Bezugswort steht im Akkusativ (oder Nominativ) sächlich; dazu passte novum. Diese Form ist Dativ oder Ablativ."
+              regel: "Dativ Singular männlich: Das Adjektiv endet auf -ō, ein Nomen der 3. Deklination auf -ī. Gleiches KNG, andere Endung."
+              deutsch: Sie geben dem neuen Händler Wein.
+            - modus: andocken
+              auftrag: "Wo hängen die Attribute? Bestimme erst ihr KNG."
+              gruppen:
+                - text: Parvus
+                  rolle: attribut
+                  ziel: 1
+                - text: nauta
+                  rolle: subjekt
+                - text: amphoram
+                  rolle: akkobjekt
+                - text: portat
+                  rolle: praedikat
+                - text: magnam
+                  rolle: attribut
+                  ziel: 2
+              falsch:
+                - gruppe: 0
+                  wahl: "2"
+                  message: "Das Bezugswort ist Akkusativ weiblich; dazu passte die Form auf -am. Diese Form ist Nominativ Singular männlich."
+                - gruppe: 4
+                  wahl: "1"
+                  message: "Das Bezugswort ist Nominativ männlich; dazu passte die Form auf -us. Diese Form ist Akkusativ Singular weiblich."
+              regel: "Ein Wort auf -a kann männlich sein (wie agricola). Bestimme bei jedem Adjektiv das KNG und such das passende Nomen."
+              deutsch: Der kleine Seemann trägt die große Amphore.
+        examples:
+          accepted:
+            - { answer: { wahl: ["2", null, null, null] }, seed: 1 }
+            - { answer: { wahl: ["1", null, null, null, "2"] }, seed: 5 }
+          rejected:
+            - { answer: { wahl: ["1", null, null, null] }, seed: 1 }
+            - { answer: { wahl: ["2", null, null, null, "1"] }, seed: 5 }
+      - type: multiple-choice
+        id: kng-alle
+        text: Zu welchen Nomen kann die Form magnum passen? Kreuze alle an.
+        options:
+          - text: vīnum
+            correct: true
+            info: "vīnum ist Nominativ oder Akkusativ Singular sächlich. magnum hat diese Möglichkeit."
+          - text: nautam
+            correct: true
+            info: "nauta ist männlich. nautam ist Akkusativ Singular männlich: magnum passt."
+          - text: cistam
+            correct: false
+            info: "cista ist weiblich. Zu cistam passte magnam."
+          - text: gubernātōrem
+            correct: true
+            info: "gubernātōrem ist Akkusativ Singular männlich (3. Deklination): magnum passt, obwohl die Endung anders aussieht."
+          - text: servōs
+            correct: false
+            info: "servōs ist Plural. Zu servōs passte magnōs."
+        explanation: >-
+          magnum kann Akkusativ Singular männlich sein oder Nominativ/Akkusativ Singular sächlich. Darum passt es zu
+          vīnum, nautam und gubernātōrem.
+      - type: language-task
+        id: kng-waehlen
+        task: Welche Form des Adjektivs passt? Wähle.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "Nautae [fessī] dormiunt."
+            source: "fessus (müde) zu nautae"
+            distractors: [[fessae]]
+            mistakes:
+              - answer: fessae
+                message: "Ein Wort der a-Deklination kann männlich sein, wie agricola. Nominativ Plural männlich hat beim Adjektiv die Endung -ī."
+          - target: "Nautam [bonum] vocāmus."
+            source: "bonus (gut) zu nautam"
+            distractors: [[bonam]]
+            mistakes:
+              - answer: bonam
+                message: "Ein Wort der a-Deklination kann männlich sein, wie agricola. Akkusativ Singular männlich: -um."
+          - target: "Mercātōrī [novō] respondet."
+            source: "novus (neu) zu mercātōrī"
+            distractors: [[novī]]
+            mistakes:
+              - answer: novī
+                message: "mercātōrī ist Dativ Singular männlich. Das Adjektiv folgt der o-Deklination: Dativ -ō."
+        explanation: Das Adjektiv übernimmt Kasus, Numerus und Genus, aber nicht die Endung seines Nomens.
+      - type: language-task
+        id: kng-bilden
+        task: "Bilde die Form des Adjektivs, die zum Nomen passt. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "parvus → passend zu fīliam"
+            target: parvam
+            mistakes:
+              - answer: parvum
+                message: "fīlia ist weiblich: Akkusativ Singular weiblich endet auf -am."
+          - cue: "magnus → passend zu gubernātōrem"
+            target: magnum
+            mistakes:
+              - answer: magnem
+                message: "Das Adjektiv folgt nicht der 3. Deklination seines Nomens, sondern der o-Deklination: magnum."
+          - cue: "novus → passend zu nautae (Nominativ Plural)"
+            target: novī
+            mistakes:
+              - answer: novae
+                message: "Schau im Wortblock nach dem Geschlecht: m. Nominativ Plural männlich: -ī."
+          - cue: "fessus → passend zu fīliae (Dativ Singular)"
+            target: fessae
+            mistakes:
+              - answer: fessō
+                message: "fīlia ist weiblich: Dativ Singular weiblich endet auf -ae."
+        explanation: Bestimme KNG des Nomens und bilde dazu die Form des Adjektivs nach bonus, bona, bonum.
+      - type: true-false
+        id: kng-wahr
+        text: "In „Nautam bonum vocant.“ gehört bonum nicht zu nautam, weil die Endungen verschieden sind."
+        answer: false
+        hint: "Denk an ein Nomen der 3. Deklination oder an ein männliches Wort auf -a."
+        explanation: >-
+          nauta ist männlich; nautam ist Akkusativ Singular männlich wie bonum. Entscheidend ist das KNG, nicht die
+          Endung: Der gute Seemann wird gerufen.
+  - type: section
+    id: rueckblick
+    title: Dein Satzbild nach Kapitel 2
+    blocks:
+      - type: text
+        text: >-
+          Jetzt hängen auch Attribute im Satzbild: Sie docken nicht am Kern an, sondern an ihrem Baustein. Die KNG-Regel
+          zeigt dir, an welchem.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Crās
+              rolle: adverbiale
+              frage: Wann?
+            - text: pater
+              rolle: subjekt
+            - text: bonus
+              rolle: attribut
+              an: [1]
+            - text: fīliae
+              rolle: datobjekt
+            - text: parvae
+              rolle: attribut
+              an: [3]
+            - text: dōnum
+              rolle: akkobjekt
+            - text: magnum
+              rolle: attribut
+              an: [5]
+            - text: dat
+              rolle: praedikat
+          deutsch: Morgen gibt der gute Vater der kleinen Tochter ein großes Geschenk.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Crās pater bonus fīliae parvae dōnum magnum dat.“: Kern ist dat. Am Kern docken an: crās
+          (adverbiale Bestimmung), pater (Subjekt, mit dem Attribut bonus), fīliae (Dativobjekt, mit dem Attribut
+          parvae), dōnum (Akkusativobjekt, mit dem Attribut magnum).
+      - type: text
+        text: >-
+          Die Arbeit ist getan, es wird Abend. Im nächsten Kapitel lernst du Sätze, die selbst als Baustein in einem
+          anderen Satz stecken.

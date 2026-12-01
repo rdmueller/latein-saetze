@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Personalendungen, Kasus, Numerus und Genus, esse und posse, der Imperativ."
+recap: [latein/personalendungen, latein/kasus-numerus-genus, latein/esse-und-posse, latein/imperativ]
+blocks:
+  - type: text
+    text: >-
+      In diesem Kapitel baust du Sätze aus Bausteinen. Dafür brauchst du vier Dinge, die du schon kennst. Prüf im
+      Kopf, ob du sie kannst. Wenn nicht: Im
+      [Konjugationsbaukasten](https://rdmueller.github.io/latein-konjugation/) und im
+      [Deklinationsbaukasten](https://rdmueller.github.io/latein-deklination/) kannst du sie üben.
+
+
+      - **Personalendungen:** Ich kann an der Personalendung eines Verbs erkennen, wer handelt, und Person und Numerus
+        bestimmen.
+
+      - **Kasus, Numerus und Genus:** Ich kann bei einem Nomen Kasus, Numerus und Genus bestimmen und die sechs
+        lateinischen Kasus nennen.
+
+      - **esse und posse:** Ich kann die Formen von esse und posse im Präsens, Imperfekt und Perfekt bilden und
+        übersetzen.
+
+      - **Imperativ:** Ich kann den Imperativ im Singular und Plural bilden und erkennen, zum Beispiel vocā und vocāte.
+  - type: table
+    caption: "Personalendungen im Präsens, am Beispiel vocāre (rufen)"
+    header: [Singular, Plural]
+    rows:
+      - ["vocō – ich rufe", "vocāmus – wir rufen"]
+      - ["vocās – du rufst", "vocātis – ihr ruft"]
+      - ["vocat – er, sie, es ruft", "vocant – sie rufen"]
+  - type: table
+    caption: "esse (sein) im Präsens"
+    header: [Singular, Plural]
+    rows:
+      - ["sum – ich bin", "sumus – wir sind"]
+      - ["es – du bist", "estis – ihr seid"]
+      - ["est – er, sie, es ist", "sunt – sie sind"]
+  - type: text
+    text: >-
+      Die sechs Fälle in der Reihenfolge der Schulbücher: Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ. Der
+      Imperativ ist die Befehlsform: vocā! „Ruf!“, vocāte! „Ruft!“.
+  - type: matching
+    id: wdh-zuordnen
+    text: Ordne jeder Form die passende Bestimmung zu.
+    pairs:
+      - left: sumus
+        right: "esse: 1. Person Plural"
+      - left: possunt
+        right: "posse: 3. Person Plural"
+      - left: amīcōs (Freunde)
+        right: Akkusativ Plural männlich
+      - left: vocāte!
+        right: Imperativ Plural
+    explanation: >-
+      sumus „wir sind“, possunt „sie können“, amīcōs ist Akk. Pl. von amīcus (o-Deklination), vocāte! „Ruft!“ ist der
+      Imperativ Plural.

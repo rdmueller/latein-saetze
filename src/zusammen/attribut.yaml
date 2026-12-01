@@ -1,0 +1,333 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Attribut
+description: "Attribute hängen an einem Baustein: erkennen und dem Wort zuordnen, das sie näher bestimmen."
+competencies: [attribut]
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Schiff wird ausgeladen
+    blocks:
+      - type: text
+        text: >-
+          Das Schiff von Claudias Vater ist da und liegt am Strand. Seeleute tragen Amphoren, Kisten und Säcke an Land. Claudia und
+          Titus schauen zu und hören, was die Männer rufen.
+
+
+          Nach dieser Seite kannst du **Attribute** erkennen und dem Wort zuordnen, das sie näher bestimmen. In Kapitel 1
+          hast du alle Bausteine kennengelernt, die am Kern andocken.
+      - type: figure
+        image: images/szene-ausladen.svg
+        alt: "Am Strand liegt ein Segelschiff. Claudias Vater mit dunklem Bart steht bei drei Amphoren, links Claudia, rechts Titus."
+        caption: "Das Schiff ist da: Claudias Vater bei den Amphoren."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: attr-einstieg
+        text: "Titus hört: „Nauta parvus mercātōrem magnum salūtat.“ (parvus: klein) Wer ist groß?"
+        options:
+          - text: der Seemann
+            correct: false
+            info: "Zum Seemann (nauta, Nominativ) gehört parvus, ebenfalls Nominativ: Der Seemann ist klein."
+          - text: der Händler
+            correct: true
+            info: "magnum steht im Akkusativ wie mercātōrem: Es gehört zum Händler."
+          - text: der Gruß
+            correct: false
+            info: "salūtat ist das Prädikat. magnum muss zu einem Nomen gehören, das im selben Fall steht."
+        explanation: >-
+          Der kleine Seemann grüßt den großen Händler. magnum gehört zu mercātōrem, parvus zu nauta.
+  - type: section
+    id: satzbild
+    title: Bausteine an Bausteinen
+    blocks:
+      - type: text
+        text: >-
+          Ein **Attribut** (Beifügung) bestimmt ein Nomen näher. Du findest es mit der Frage „Was für ein …?“: Was für
+          ein Sklave? Ein neuer. Bei einem Possessivpronomen fragst du „Wessen …?“: Wessen Freund? Meiner. Ein Attribut dockt nicht am Kern an. Es **hängt an** dem Baustein, den es näher
+          bestimmt, und gehört zu diesem Satzglied dazu. Es ist also kein eigenes Satzglied.
+      - type: text
+        text: >-
+          Im Satzbild hängt das Attribut eingerückt unter seinem Baustein, violett und gewellt unterstrichen. Darüber
+          steht seine Frage.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Servus
+              rolle: subjekt
+            - text: novus
+              rolle: attribut
+              an: [0]
+              frage: Was für ein Sklave?
+            - text: cistam
+              rolle: akkobjekt
+            - text: magnam
+              rolle: attribut
+              an: [2]
+              frage: Was für eine Kiste?
+            - text: portat
+              rolle: praedikat
+          deutsch: Der neue Sklave trägt eine große Kiste.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Servus novus cistam magnam portat.“ (Der neue Sklave trägt eine große Kiste.): Kern ist das
+          Prädikat portat. Am Kern docken an: servus (Subjekt) und cistam (Akkusativobjekt). An servus hängt das Attribut
+          novus (Was für ein Sklave?), an cistam das Attribut magnam (Was für eine Kiste?).
+      - type: text
+        text: >-
+          Ein Attribut kann ein Adjektiv sein wie novus oder ein Possessivpronomen wie meus „mein“. Es steht im selben
+          Fall wie sein Bezugswort. Woran du es noch genauer erkennst, lernst du auf der nächsten Seite.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Attribut oder Prädikatsnomen? Bei esse kann ein Adjektiv das Prädikatsnomen sein: „Amphora magna est.“ –
+              Die Amphore ist groß. Steht ein anderes Verb, hängt das Adjektiv meist als Attribut am Nomen: „Amphoram
+              magnam spectāmus.“ – Wir schauen die große Amphore an.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: ae wie „ai“, ph wie f (amphora wie „amfora“). Bei Adjektiven stehen die Formen für männlich,
+          weiblich und sächlich.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: amphora, amphorae
+            source: die Amphore (großer Krug)
+            gender: f
+          - target: novus, nova, novum
+            source: neu
+          - target: parvus, parva, parvum
+            source: klein
+          - target: fessus, fessa, fessum
+            source: müde
+          - target: multus, multa, multum
+            source: viel
+          - target: bonus, bona, bonum
+            source: gut
+          - target: meus, mea, meum
+            source: mein
+          - target: habēre, habeō
+            source: haben
+          - target: dare, dō
+            source: geben
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: attr-frage
+        text: "„Mercātor novus nautam fessum vocat.“ Was für einen Seemann ruft der Händler?"
+        options:
+          - text: einen müden
+            correct: true
+            info: "fessum steht im Akkusativ wie nautam: Es gehört zum Seemann."
+          - text: einen neuen
+            correct: false
+            info: "novus steht im Nominativ wie mercātor: Es gehört zum Händler."
+          - text: einen kleinen
+            correct: false
+            info: "„klein“ hieße parvus. Im Satz steht kein solches Wort."
+        explanation: Der neue Händler ruft den müden Seemann. Das Attribut steht im Fall seines Bezugsworts.
+      - type: vue-component
+        component: Satzglieder
+        id: attr-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: andocken
+              auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
+              gruppen:
+                - text: Mercātor
+                  rolle: subjekt
+                - text: bonum
+                  rolle: attribut
+                  ziel: 2
+                - text: vīnum
+                  rolle: akkobjekt
+                - text: laudat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 1
+                  wahl: "0"
+                  message: "Das Bezugswort steht im Nominativ Singular männlich. Dazu passte die Form auf -us, wie novus."
+                - gruppe: 1
+                  wahl: "3"
+                  message: "Ein Attribut hängt an einem Nomen, nicht am Prädikat. Frag: Was für ein …?"
+              regel: "Ein Attribut hängt an einem Nomen. Frag: Was für ein …? Das Attribut steht im selben Fall."
+              deutsch: Der Händler lobt den guten Wein.
+            - modus: andocken
+              auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
+              gruppen:
+                - text: Nautae
+                  rolle: subjekt
+                - text: fessī
+                  rolle: attribut
+                  ziel: 0
+                - text: amphorās
+                  rolle: akkobjekt
+                - text: portant
+                  rolle: praedikat
+              falsch:
+                - gruppe: 1
+                  wahl: "2"
+                  message: "Das Bezugswort steht im Akkusativ Plural weiblich; das Attribut hieße dann fessās. Diese Form ist Nominativ Plural männlich (oder Gen. Sg.)."
+              regel: "Das Attribut hat denselben Fall, dieselbe Zahl und dasselbe Geschlecht wie sein Bezugswort; die Endung kann anders aussehen."
+              deutsch: Die müden Seeleute tragen Amphoren.
+            - modus: andocken
+              auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
+              gruppen:
+                - text: Amīcus
+                  rolle: subjekt
+                - text: meus
+                  rolle: attribut
+                  ziel: 0
+                - text: nāvem
+                  rolle: akkobjekt
+                - text: exspectat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 1
+                  wahl: "2"
+                  message: "Das Bezugswort steht im Akkusativ Singular weiblich; dann hieße das Possessivpronomen meam. Diese Form ist Nominativ."
+              regel: "Auch ein Possessivpronomen wie meus ist ein Attribut. Es steht im Fall seines Bezugsworts."
+              deutsch: Mein Freund erwartet das Schiff.
+            - modus: andocken
+              auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
+              gruppen:
+                - text: Bonus
+                  rolle: attribut
+                  ziel: 1
+                - text: pater
+                  rolle: subjekt
+                - text: fīliae
+                  rolle: datobjekt
+                - text: parvae
+                  rolle: attribut
+                  ziel: 2
+                - text: dōnum
+                  rolle: akkobjekt
+                - text: dat
+                  rolle: praedikat
+              falsch:
+                - gruppe: 3
+                  wahl: "4"
+                  message: "Das Bezugswort ist sächlich Singular; dazu passte parvum. Diese Form ist weiblich (Gen./Dat. Sg. oder Nom. Pl.)."
+                - gruppe: 0
+                  wahl: "4"
+                  message: "Die Form auf -us ist Nominativ männlich. Das Bezugswort im Akkusativ sächlich hätte bonum."
+              regel: "Jedes Attribut hängt am Nomen mit gleichem Fall, gleicher Zahl und gleichem Geschlecht."
+              deutsch: Der gute Vater gibt der kleinen Tochter ein Geschenk.
+            - modus: andocken
+              auftrag: An welchem Wort hängt das Attribut? Wähle für jedes Attribut sein Bezugswort.
+              gruppen:
+                - text: Servī
+                  rolle: subjekt
+                - text: novī
+                  rolle: attribut
+                  ziel: 0
+                - text: vīnum
+                  rolle: akkobjekt
+                - text: multum
+                  rolle: attribut
+                  ziel: 2
+                - text: portant
+                  rolle: praedikat
+              falsch:
+                - gruppe: 3
+                  wahl: "0"
+                  message: "Das Bezugswort steht im Nominativ Plural; dazu passte die Form auf -ī. Diese Form ist Singular."
+                - gruppe: 1
+                  wahl: "2"
+                  message: "Das Bezugswort ist sächlich Singular; dazu passte novum. Diese Form ist Plural männlich (oder Gen. Sg.)."
+              regel: "Prüf bei jedem Attribut Fall, Zahl und Geschlecht und such das passende Nomen."
+              deutsch: Die neuen Sklaven tragen viel Wein.
+        examples:
+          accepted:
+            - { answer: { wahl: [null, "2", null, null] }, seed: 1 }
+            - { answer: { wahl: ["1", null, null, "2", null, null] }, seed: 4 }
+          rejected:
+            - { answer: { wahl: [null, "0", null, null] }, seed: 1 }
+            - { answer: { wahl: ["1", null, null, "4", null, null] }, seed: 4 }
+      - type: true-false
+        id: attr-wahr
+        text: "In „Amīcus meus rīdet.“ ist meus ein eigenes Satzglied."
+        answer: false
+        hint: "Denk an die Umstellprobe: Was bleibt beim Umstellen zusammen?"
+        explanation: >-
+          Ein Attribut gehört zu seinem Bezugswort und bildet mit ihm zusammen ein Satzglied: „servus novus“ ist ein
+          Subjekt. Darum hängt es im Satzbild am Baustein, nicht am Kern.
+      - type: multiple-choice
+        id: attr-alle
+        text: Welche Wortgruppen enthalten ein Attribut? Kreuze alle an.
+        options:
+          - text: in lītore
+            correct: false
+            info: "in lītore ist ein Präpositionalausdruck: eine adverbiale Bestimmung (Wo?)."
+          - text: amīcus meus
+            correct: true
+            info: "meus (mein) bestimmt amīcus näher: Wessen Freund? Meiner."
+          - text: Titus et Claudia
+            correct: false
+            info: "Zwei Namen mit et sind zusammen ein Satzglied, aber keiner bestimmt den anderen näher."
+          - text: puellae parvae
+            correct: true
+            info: "parvae bestimmt puellae näher (je nach Satz Gen./Dat. Sg. oder Nom. Pl.): Was für ein Mädchen? Ein kleines. Oder: Was für Mädchen? Kleine."
+          - text: vīnum bonum
+            correct: true
+            info: "bonum bestimmt vīnum näher: Was für ein Wein? Ein guter."
+        explanation: Ein Attribut beantwortet „Was für ein …?“ und gehört zu einem Nomen.
+      - type: language-task
+        id: attr-uebersetzen
+        task: "Beim Ausladen: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Puer parvus amīcum novum salūtat.
+            source: Der kleine Junge grüßt den neuen Freund.
+            mistakes:
+              - answer: Der neue Junge grüßt den kleinen Freund.
+                message: "parvus steht im Nominativ wie puer, novum im Akkusativ wie amīcum. Das Attribut gehört zum Wort im selben Fall."
+          - target: Servī multum vīnum portant.
+            source: Die Sklaven tragen viel Wein.
+            mistakes:
+              - answer: Viele Sklaven tragen Wein.
+                message: "multum ist Akkusativ Singular sächlich wie vīnum: viel Wein. „Viele Sklaven“ hieße multī servī."
+          - target: Pater meus amphoram magnam habet.
+            source: Mein Vater hat eine große Amphore.
+            accepted: [Mein Vater hat die große Amphore.]
+            mistakes:
+              - answer: Mein großer Vater hat eine Amphore.
+                message: "magnam steht im Akkusativ wie amphoram: Die Amphore ist groß."
+        explanation: Übersetze das Attribut zusammen mit seinem Bezugswort.
+      - type: text
+        text: >-
+          Die Amphoren stehen am Strand. Aber ein Seemann ruft die Wörter durcheinander, und Titus muss überlegen, was
+          zusammengehört. Auf der nächsten Seite lernst du die Regel, die dabei hilft: die KNG-Regel.

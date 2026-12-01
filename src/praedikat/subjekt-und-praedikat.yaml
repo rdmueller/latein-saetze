@@ -1,0 +1,447 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Subjekt und Prädikat
+description: "Das Prädikat ist der Kern des Satzes: Subjekt und Prädikat bestimmen, auch wenn das Subjekt im Prädikat steckt."
+competencies: [subjekt-und-praedikat]
+blocks:
+  - type: section
+    id: einstieg
+    title: Warten am Strand
+    blocks:
+      - type: text
+        text: >-
+          Claudia ist 11 Jahre alt, ihr Freund Titus ist 12. Die beiden sitzen mit Claudias Vater am Strand von Ostia. Er
+          ist Händler und wartet auf sein Schiff, das seine Waren bringt.
+
+
+          Nach dieser Seite kannst du in einem lateinischen Satz das **Prädikat** und das **Subjekt** finden, auch
+          wenn das Subjekt gar nicht als Wort dasteht. Du brauchst dazu die Personalendungen und die Fälle, die du
+          schon kennst.
+      - type: figure
+        image: images/szene-strand.svg
+        alt: "Claudia mit langen dunklen Zöpfen und blauer Tunika und Titus mit kurzen roten Haaren und grüner Tunika sitzen am Strand; draußen auf dem Meer ein Segelschiff."
+        caption: "Claudia und Titus am Strand von Ostia."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: sp-einstieg
+        text: "Ein alter Seemann zeigt auf Claudia und sagt: „Nāvem exspectat.“ Wer wartet auf das Schiff?"
+        options:
+          - text: das Schiff
+            correct: false
+            info: "nāvem ist ein Akkusativ (Endung -em). Das Subjekt steht im Nominativ."
+          - text: der Seemann
+            correct: false
+            info: "Spräche er von sich, hieße es exspectō „ich warte“ (Endung -ō)."
+          - text: Claudia
+            correct: true
+            info: "Die Endung -t von exspectat heißt „er, sie oder es“. Der Seemann meint Claudia."
+        explanation: >-
+          Im Satz steht kein Wort für Claudia. Trotzdem weißt du, wer wartet: Die Endung -t des Verbs sagt „er, sie
+          oder es“.
+  - type: section
+    id: satzbild
+    title: Der Kern des Satzes
+    blocks:
+      - type: text
+        text: >-
+          Ein Satz besteht aus **Satzgliedern**. Ein Satzglied ist ein Wort oder eine Wortgruppe, die beim
+          Umstellen zusammenbleibt und eine Frage beantwortet. Das wichtigste Satzglied ist das **Prädikat** (die Satzaussage): Es sagt, was geschieht.
+          Es enthält immer eine Verbform mit Personalendung. Im Satzbild ist das Prädikat der **Kern**, an dem die anderen Satzglieder
+          wie Bausteine **andocken**.
+
+
+          Das **Subjekt** (der Satzgegenstand) findest du mit der Frage „Wer oder was?“ an das Prädikat: Wer oder
+          was ruft? Der Seemann. Das Subjekt steht im Nominativ. Nach dem Prädikat selbst fragst du: Was wird ausgesagt?
+
+
+          Alles, was weder Prädikat noch Subjekt ist, heißt auf dieser Seite noch **anderes Satzglied** (grau, ohne
+          Linie). Welche Satzglieder das sind und mit welchen Fragen du sie findest, lernst du auf den nächsten Seiten.
+      - type: text
+        text: >-
+          So liest du das Satzbild: Oben steht der lateinische Satz. Jedes Satzglied hat eine eigene Linie und Farbe:
+          das Prädikat fett, doppelt und rot unterstrichen, das Subjekt einfach und blau. Darunter steht der Kern im
+          doppelten Rahmen. Unter dem Kern liegt eine Leiste: Dort docken die Bausteine an. Jeder Baustein hat einen
+          Rahmen in der Farbe seines Satzglieds, und oben im Baustein steht die Frage, mit der du ihn findest.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Nauta
+              rolle: subjekt
+            - text: clāmat
+              rolle: praedikat
+          deutsch: Der Seemann ruft.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Nauta clāmat.“ (Der Seemann ruft.): Kern ist das Prädikat clāmat (doppelt unterstrichen). Am
+          Kern dockt mit der Frage „Wer oder was?“ das Subjekt nauta an (einfach unterstrichen).
+      - type: text
+        text: >-
+          Oft steht kein eigenes Wort für das Subjekt da. Dann **steckt das Subjekt im Prädikat**, in seiner
+          Personalendung: labōrat heißt „er arbeitet“ oder „sie arbeitet“. Wer gemeint ist, weiß man aus dem
+          Zusammenhang, zum Beispiel aus einem Satz davor. Im Satzbild steht das Subjekt dann schräg gedruckt und ohne
+          Linie: Es ist kein Wort des Satzes.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Labōrat
+              rolle: praedikat
+            - text: "steckt in -t: er/sie/es"
+              rolle: subjekt
+              verborgen: true
+          deutsch: Er, sie oder es arbeitet.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Labōrat.“ (Er, sie oder es arbeitet.): Kern ist das Prädikat labōrat. Das Subjekt ist kein Wort
+          des Satzes; es steckt in der Endung -t (er, sie, es).
+      - type: table
+        caption: Welches Subjekt steckt in der Endung?
+        header: [Endung, Subjekt im Prädikat]
+        rows:
+          - ["-ō / -m", ich]
+          - ["-s", du]
+          - ["-t", "er, sie, es"]
+          - ["-mus", wir]
+          - ["-tis", ihr]
+          - ["-nt", "sie (Plural)"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Im Lateinischen ist die Wortstellung frei. Das erste Wort ist nicht immer das Subjekt. In „Clāmat
+              nauta.“ steht das Prädikat vorn und das Subjekt hinten. Entscheidend ist: Das Subjekt steht im
+              Nominativ und passt in der Zahl zum Prädikat (bei einem Nomen als Subjekt: Singular → -t, Plural → -nt).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c spricht man immer wie k (Claudia wie „Klaudia“), v wie w, ae wie „ai“ (puellae wie
+          „puellai“). Ein Strich über einem Vokal (ā) heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: puer, puerī
+            source: der Junge
+            gender: m
+          - target: puella, puellae
+            source: das Mädchen
+            gender: f
+          - target: amīca, amīcae
+            source: die Freundin
+            gender: f
+          - target: servus, servī
+            source: der Sklave
+            gender: m
+          - target: mercātor, mercātōris
+            source: der Händler
+            gender: m
+          - target: pater, patris
+            source: der Vater
+            gender: m
+          - target: ventus, ventī
+            source: der Wind
+            gender: m
+          - target: nauta, nautae
+            source: der Seemann
+            gender: m
+          - target: nāvis, nāvis
+            source: das Schiff
+            gender: f
+          - target: lītus, lītoris
+            source: der Strand, das Ufer
+            gender: n
+          - target: et
+            source: und
+          - target: clāmāre, clāmō
+            source: (laut) rufen, schreien
+          - target: labōrāre, labōrō
+            source: arbeiten
+          - target: cantāre, cantō
+            source: singen
+          - target: rīdēre, rīdeō
+            source: lachen
+          - target: dormīre, dormiō
+            source: schlafen
+          - target: spectāre, spectō
+            source: anschauen
+          - target: salūtāre, salūtō
+            source: grüßen
+          - target: vocāre, vocō
+            source: rufen
+          - target: timēre, timeō
+            source: fürchten
+            note: "ohne Objekt: sich fürchten"
+          - target: exspectāre, exspectō
+            source: warten auf, erwarten
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: sp-steckt
+        text: Welches Subjekt steckt im Prädikat? Ordne zu.
+        pairs:
+          - left: spectās
+            right: du
+          - left: exspectāmus
+            right: wir
+          - left: vocant
+            right: sie (Plural)
+          - left: salūtō
+            right: ich
+          - left: rīdētis
+            right: ihr
+        distractors: ["er, sie, es"]
+        explanation: >-
+          Die Personalendung zeigt, wer handelt: -ō ich, -s du, -t er/sie/es, -mus wir, -tis ihr, -nt sie. So steckt
+          das Subjekt im Prädikat.
+      - type: vue-component
+        component: Satzglieder
+        id: sp-bausteine
+        props:
+          rollen: { data: rollen }
+          texte: &satzglieder-texte
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Puella
+                  loesung: subjekt
+                - text: cantat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              falsch:
+                - gruppe: 0
+                  wahl: praedikat
+                  message: "Das Prädikat ist ein Verb und sagt, was geschieht, wie clāmat „er ruft“. Such das Verb mit Personalendung."
+                - gruppe: -1
+                  wahl: steckt
+                  message: "Such ein Wort im Nominativ, das in der Zahl zum Prädikat passt. Gibt es eins, steht das Subjekt als eigenes Wort da."
+              regel: "Erst das Verb suchen: Das ist das Prädikat. Dann fragen: Wer oder was tut das? Das Subjekt steht im Nominativ."
+              deutsch: Das Mädchen singt.
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Rīdent
+                  loesung: praedikat
+                - text: puerī
+                  loesung: subjekt
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              falsch:
+                - gruppe: 1
+                  wahl: anderes
+                  message: "Eine Form auf -ī kann Nom. Pl. sein (wie servī). Das Verb hat -nt (Plural). Welches Wort passt als Nominativ Plural dazu?"
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Das erste Wort ist nicht immer das Subjekt. Die Endung -nt zeigt ein Verb, wie in clāmant „sie rufen“."
+              regel: "Die Wortstellung ist frei. Frag das Verb: Wer oder was tut das? Die Antwort steht im Nominativ."
+              deutsch: Die Jungen lachen.
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Amīcam
+                  loesung: anderes
+                - text: salūtat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              steckt: "steckt in -t: er/sie/es"
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Die Endung -am ist Akkusativ, wie puellam. Das Subjekt steht im Nominativ."
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ. Dann steckt das Subjekt in der Endung des Verbs: -t heißt er, sie oder es."
+              regel: "Das Subjekt steht im Nominativ. Fehlt so ein Wort, steckt das Subjekt in der Personalendung."
+              deutsch: Er (oder sie) grüßt die Freundin.
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Mercātōrem
+                  loesung: anderes
+                - text: servus
+                  loesung: subjekt
+                - text: vocat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Das erste Wort ist nicht immer das Subjekt. -em ist eine Akkusativ-Endung, wie in patrem. Such den Nominativ."
+                - gruppe: 1
+                  wahl: anderes
+                  message: "In der o-Deklination ist -us Nominativ Singular, wie amīcus. Frag das Prädikat: Wer oder was ruft?"
+              regel: "Das Subjekt steht im Nominativ. Frag das Prädikat: Wer oder was ruft?"
+              deutsch: Der Sklave ruft den Händler.
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Ventum
+                  loesung: anderes
+                - text: timent
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              steckt: "steckt in -nt: sie"
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Bei männlichen Wörtern der o-Deklination ist -um Akkusativ Singular, wie amīcum. Außerdem verlangt -nt ein Subjekt im Plural."
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ Plural. Dann steckt das Subjekt in der Endung -nt: sie (Plural)."
+              regel: "Das Subjekt steht im Nominativ und passt in der Zahl zum Prädikat. Fehlt so ein Wort, steckt es in der Endung."
+              deutsch: Sie fürchten den Wind.
+            - modus: rolle
+              auftrag: "Bestimme jede Wortgruppe: Prädikat, Subjekt oder ein anderes Satzglied?"
+              gruppen:
+                - text: Claudia et Titus
+                  loesung: subjekt
+                - text: lītus
+                  loesung: anderes
+                - text: spectant
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, anderes]
+              subjektFrage: true
+              falsch:
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "Ein sächliches Wort (Neutrum) hat im Nominativ und Akkusativ Singular dieselbe Form. Dann entscheidet die Zahl: -nt verlangt ein Subjekt im Plural."
+                - gruppe: 0
+                  wahl: anderes
+                  message: "Zwei Namen mit et (und) sind zusammen ein Subjekt im Plural, wie „puer et puella“. Sie passen zu -nt."
+              regel: "Das Subjekt passt in der Zahl zum Prädikat: -nt verlangt ein Subjekt im Plural."
+              deutsch: Claudia und Titus schauen den Strand an.
+        examples:
+          accepted:
+            - { answer: { wahl: [subjekt, praedikat], subjekt: wort }, seed: 1 }
+            - { answer: { wahl: [anderes, praedikat], subjekt: steckt }, seed: 3 }
+          rejected:
+            - { answer: { wahl: [praedikat, subjekt], subjekt: wort }, seed: 1 }
+            - { answer: { wahl: [subjekt, anderes, praedikat], subjekt: wort }, seed: 4 }
+      - type: language-task
+        id: sp-endung
+        task: Welche Form des Prädikats passt zum Subjekt? Wähle.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "Puerī [rīdent]."
+            source: rīdēre (lachen)
+            distractors: [[rīdet]]
+            mistakes:
+              - answer: rīdet
+                message: "Eine Form auf -ī kann Gen. Sg. oder Nom. Pl. sein (wie servī). Als Gen. Sg. („des Jungen“) hätte der Satz kein Subjekt; es passt nur Nom. Pl., und der verlangt -nt."
+          - target: "Pater [labōrat]."
+            source: labōrāre (arbeiten)
+            distractors: [[labōrant]]
+            mistakes:
+              - answer: labōrant
+                message: "pater ist ein Wort im Singular. Zu einem Subjekt im Singular gehört die Endung -t."
+          - target: "Claudia et Titus [exspectant]."
+            source: exspectāre (warten)
+            distractors: [[exspectat]]
+            mistakes:
+              - answer: exspectat
+                message: "Zwei Personen mit et sind zusammen ein Plural. Dann braucht das Prädikat -nt, wie in „Puer et puella clāmant.“."
+          - target: "Servus [dormit]."
+            source: dormīre (schlafen)
+            distractors: [[dormiunt]]
+            mistakes:
+              - answer: dormiunt
+                message: "servus ist Nominativ Singular (-us, o-Deklination). Ein Subjekt im Singular verlangt -t."
+        explanation: Subjekt und Prädikat stimmen in der Zahl überein. Singular → -t, Plural → -nt.
+      - type: true-false
+        id: sp-wahr
+        text: "Im Satz „Puellam puer salūtat.“ ist puer das Subjekt."
+        answer: true
+        hint: "Schau auf die Endungen: Welches Wort steht im Nominativ? Frag dann das Prädikat: Wer grüßt?"
+        explanation: >-
+          puellam hat die Akkusativ-Endung -am. puer ist Nominativ Singular und passt zu salūtat (-t). Also: Der
+          Junge grüßt das Mädchen.
+      - type: multiple-choice
+        id: sp-alle
+        text: In welchen Sätzen steckt das Subjekt im Prädikat? Kreuze alle an.
+        options:
+          - text: Puer dormit.
+            correct: false
+            info: "puer ist ein Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
+          - text: Cantāmus.
+            correct: true
+            info: "Kein Wort im Nominativ: Das Subjekt steckt in -mus, „wir“ – wir singen."
+          - text: Amīca rīdet.
+            correct: false
+            info: "amīca ist Nominativ Singular und passt zu -t: Das Subjekt steht als Wort da."
+          - text: Timētis.
+            correct: true
+            info: "Kein Nomen: Das Subjekt steckt in -tis, „ihr“ – ihr fürchtet (etwas)."
+          - text: Mercātōrem spectant.
+            correct: true
+            info: "mercātōrem ist Akkusativ. Das Subjekt steckt in -nt, „sie“ – sie schauen den Händler an."
+        explanation: >-
+          Steht kein Wort im Nominativ da, das zum Prädikat passt, steckt das Subjekt in der Personalendung.
+      - type: language-task
+        id: sp-uebersetzen
+        task: "Am Strand: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Titus rīdet.
+            source: Titus lacht.
+            mistakes:
+              - answer: Titus lachen.
+                message: "rīdet hat die Endung -t: er lacht. Im Deutschen braucht das Verb auch die Endung für „er“."
+          - target: Exspectant.
+            source: Sie (warten|erwarten|erwarten jemanden|erwarten etwas).
+            mistakes:
+              - answer: Er wartet.
+                message: "-nt ist Plural: „sie“ (mehrere). Für „er wartet“ stünde exspectat."
+              - answer: Sie wartet.
+                message: "-nt ist Plural: Mehrere warten. Für eine Person stünde exspectat."
+          - target: Puella dormit.
+            source: Das Mädchen schläft.
+            mistakes:
+              - answer: Die Mädchen schlafen.
+                message: "puella ist Singular, das zeigt auch dormit mit -t. Also: ein Mädchen."
+          - target: Mercātōrem salūtat.
+            source: (Er|Sie|Es) (grüßt|begrüßt) den Händler.
+            accepted: [Den Händler grüßt er., Den Händler grüßt sie., Den Händler begrüßt er., Den Händler begrüßt sie.]
+            mistakes:
+              - answer: Der Händler grüßt.
+                message: "mercātōrem ist Akkusativ (-em): Er wird gegrüßt. Das Subjekt steckt in -t: er oder sie."
+        explanation: >-
+          Erst das Prädikat suchen, dann das Subjekt: als Wort im Nominativ oder in der Personalendung.
+      - type: text
+        text: >-
+          Da ruft ein Seemann vom Wasser her. Er ruft nicht einfach so: Er ruft jemanden. Auf der nächsten Seite
+          lernst du die Bausteine kennen, die das Prädikat außer dem Subjekt oft noch braucht: die Objekte.

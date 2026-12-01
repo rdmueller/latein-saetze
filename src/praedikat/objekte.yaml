@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Akkusativ- und Dativobjekt
+description: "Objekte ergänzen das Prädikat: Akkusativobjekt (Wen oder was?) und Dativobjekt (Wem?) erkennen und übersetzen."
+competencies: [objekte]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Seemann kommt an den Strand
+    blocks:
+      - type: text
+        text: >-
+          Ein Seemann kommt an den Strand und spricht mit Claudias Vater, dem Händler. Claudia und Titus hören zu.
+
+
+          Nach dieser Seite kannst du die Bausteine finden, die das Prädikat außer dem Subjekt oft braucht: das
+          **Akkusativobjekt** und das **Dativobjekt**. Auf der Seite davor hast du gelernt, Prädikat und Subjekt zu
+          bestimmen.
+      - type: single-choice
+        id: obj-einstieg
+        text: "Titus hört: „Mercātōrem nauta salūtat.“ Was bedeutet der Satz?"
+        options:
+          - text: Der Händler grüßt den Seemann.
+            correct: false
+            info: "mercātōrem hat die Akkusativ-Endung -em. Der Händler wird gegrüßt, er grüßt nicht selbst."
+          - text: Der Seemann grüßt den Händler.
+            correct: true
+            info: "nauta ist der Nominativ: Der Seemann grüßt. mercātōrem ist Akkusativ: Ihn grüßt er."
+          - text: Der Händler und der Seemann grüßen.
+            correct: false
+            info: "salūtat hat die Endung -t: Nur einer grüßt. Für zwei hieße es salūtant."
+        explanation: >-
+          Das Subjekt nauta steht im Nominativ. mercātōrem steht im Akkusativ: Es sagt, wen der Seemann grüßt. Die
+          Stelle im Satz entscheidet nicht.
+  - type: section
+    id: satzbild
+    title: Wen oder was? Wem?
+    blocks:
+      - type: text
+        text: >-
+          Viele Prädikate brauchen außer dem Subjekt noch eine Ergänzung: Wer trägt, trägt *etwas*. Diese Ergänzung
+          heißt **Objekt**. Du findest sie wieder mit einer Frage an das Prädikat.
+
+
+          Das **Akkusativobjekt** antwortet auf „Wen oder was?“ und steht im Akkusativ. Im Satzbild ist es grün und
+          gestrichelt unterstrichen.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Nauta
+              rolle: subjekt
+            - text: epistulam
+              rolle: akkobjekt
+            - text: portat
+              rolle: praedikat
+          deutsch: Der Seemann trägt einen Brief.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Nauta epistulam portat.“ (Der Seemann trägt einen Brief.): Kern ist das Prädikat portat. Am Kern
+          docken an: das Subjekt nauta (Wer oder was?) und das Akkusativobjekt epistulam (Wen oder was?, grün
+          gestrichelt).
+      - type: text
+        text: >-
+          Das **Dativobjekt** antwortet auf „Wem?“ und steht im Dativ. Es kommt oft bei Verben des Gebens, Zeigens und
+          Sagens vor: Wem gibt er etwas? Im Satzbild ist es türkis und gepunktet unterstrichen. Jetzt docken drei
+          Bausteine am Kern an.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Nauta
+              rolle: subjekt
+            - text: amīcae
+              rolle: datobjekt
+            - text: epistulam
+              rolle: akkobjekt
+            - text: dat
+              rolle: praedikat
+          deutsch: Der Seemann gibt der Freundin einen Brief.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Nauta amīcae epistulam dat.“ (Der Seemann gibt der Freundin einen Brief.): Kern ist das Prädikat
+          dat. Am Kern docken an: das Subjekt nauta (Wer oder was?), das Dativobjekt amīcae (Wem?, türkis gepunktet)
+          und das Akkusativobjekt epistulam (Wen oder was?).
+      - type: table
+        caption: Endungen, an denen du die Objekte erkennst (Singular)
+        header: [Akkusativ, Dativ]
+        rows:
+          - ["a-Deklination: -am", "a-Deklination: -ae"]
+          - ["o-Deklination: -um", "o-Deklination: -ō"]
+          - ["3. Deklination: -em", "3. Deklination: -ī"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Manche Formen haben mehrere Lesarten. amīcae kann Genitiv Singular, Dativ Singular oder Nominativ Plural
+              sein. Dann hilft das Prädikat: dat hat -t und braucht ein Subjekt im Singular. amīcae kann hier also
+              nicht das Subjekt sein; als Genitiv ergäbe der Satz keinen Empfänger. Die Frage „Wem gibt er den Brief?“
+              passt. Ein Neutrum hat im Nominativ und
+              Akkusativ dieselbe Form; auch da entscheidet der Satz.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k (cista wie „kista“), v wie w (vīnum wie „winum“), ae wie „ai“ (fīliae wie „filiai“).
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: epistula, epistulae
+            source: der Brief
+            gender: f
+          - target: portāre, portō
+            source: tragen
+          - target: dare, dō
+            source: geben
+          - target: fīlia, fīliae
+            source: die Tochter
+            gender: f
+          - target: amīcus, amīcī
+            source: der Freund
+            gender: m
+          - target: cista, cistae
+            source: die Kiste
+            gender: f
+          - target: vīnum, vīnī
+            source: der Wein
+            gender: n
+          - target: dōnum, dōnī
+            source: das Geschenk
+            gender: n
+          - target: vīlla, vīllae
+            source: das Landhaus
+            gender: f
+          - target: mōnstrāre, mōnstrō
+            source: zeigen
+          - target: respondēre, respondeō
+            source: antworten
+            note: "mit Dativ: Wem antwortet er?"
+          - target: narrāre, narrō
+            source: erzählen
+          - target: laudāre, laudō
+            source: loben
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: obj-fragen
+        text: "„Mercātor fīliae vīnum mōnstrat.“ Welche Frage findet welches Satzglied?"
+        pairs:
+          - left: mercātor
+            right: Wer oder was?
+          - left: fīliae
+            right: Wem?
+          - left: vīnum
+            right: Wen oder was?
+          - left: mōnstrat
+            right: Was wird ausgesagt?
+        explanation: >-
+          Der Händler (Subjekt, Nominativ) zeigt der Tochter (Dativobjekt) den Wein (Akkusativobjekt). mōnstrat ist das
+          Prädikat.
+      - type: vue-component
+        component: Satzglieder
+        id: obj-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Vocat
+                  loesung: praedikat
+                - text: mercātor
+                  loesung: subjekt
+                - text: servōs
+                  loesung: akkobjekt
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              falsch:
+                - gruppe: 2
+                  wahl: datobjekt
+                  message: "-ōs ist in der o-Deklination Akkusativ Plural, wie amīcōs. Ein Dativ Plural endet dort auf -īs."
+                - gruppe: 2
+                  wahl: subjekt
+                  message: "-ōs ist Akkusativ Plural. Das Subjekt steht im Nominativ und passt zu -t (Singular)."
+              regel: "Frag das Prädikat: Wer oder was? (Nominativ) Wen oder was? (Akkusativ) Wem? (Dativ)"
+              deutsch: Der Händler ruft die Sklaven.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Fīliae
+                  loesung: datobjekt
+                - text: pater
+                  loesung: subjekt
+                - text: nāvem
+                  loesung: akkobjekt
+                - text: mōnstrat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "-ae kann Gen. Sg., Dat. Sg. oder Nom. Pl. sein. Als Subjekt müsste es zu -t passen (Singular). Such den Nominativ Singular."
+                - gruppe: 2
+                  wahl: datobjekt
+                  message: "-em ist in der 3. Deklination Akkusativ Singular, wie patrem. Der Dativ endet dort auf -ī."
+              regel: "Frag das Prädikat: Wem zeigt er etwas? Wen oder was zeigt er? Prüf bei -ae alle Lesarten."
+              deutsch: Der Vater zeigt der Tochter das Schiff.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Amīcō
+                  loesung: datobjekt
+                - text: cistam
+                  loesung: akkobjekt
+                - text: mōnstrant
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              subjektFrage: true
+              steckt: "steckt in -nt: sie"
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "-ō ist in der o-Deklination Dativ oder Ablativ Singular, kein Nominativ. Außerdem verlangt -nt ein Subjekt im Plural."
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ Plural. Dann steckt das Subjekt in der Endung -nt."
+              regel: "Erst das Prädikat, dann das Subjekt (Nominativ, passt zur Zahl), dann die Objekte mit Wen oder was? und Wem?"
+              deutsch: Sie zeigen dem Freund die Kiste.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Puer
+                  loesung: subjekt
+                - text: respondet
+                  loesung: praedikat
+                - text: mercātōrī
+                  loesung: datobjekt
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              falsch:
+                - gruppe: 2
+                  wahl: akkobjekt
+                  message: "-ī ist in der 3. Deklination Dativ Singular, wie patrī. Frag: Wem antwortet er?"
+              regel: "respondēre steht mit dem Dativ: Wem antwortet jemand? Nicht jedes Prädikat hat ein Akkusativobjekt."
+              deutsch: Der Junge antwortet dem Händler.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Vīnum
+                  loesung: akkobjekt
+                - text: mercātōrēs
+                  loesung: subjekt
+                - text: laudant
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Ein Neutrum hat im Nominativ und Akkusativ Singular dieselbe Form. -nt verlangt aber ein Subjekt im Plural."
+                - gruppe: 1
+                  wahl: datobjekt
+                  message: "-ēs ist in der 3. Deklination Nom. oder Akk. Plural, kein Dativ (der endet auf -ibus). Welches Wort passt als Plural zu -nt?"
+              regel: "Das Subjekt steht im Nominativ und passt in der Zahl zum Prädikat. Dann frag: Wen oder was?"
+              deutsch: Die Händler loben den Wein.
+            - modus: rolle
+              auftrag: Bestimme jedes Satzglied.
+              gruppen:
+                - text: Vīllam
+                  loesung: akkobjekt
+                - text: amīcīs
+                  loesung: datobjekt
+                - text: mōnstrāmus
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, datobjekt]
+              subjektFrage: true
+              steckt: "steckt in -mus: wir"
+              falsch:
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-īs ist Dativ oder Ablativ Plural. Das Subjekt steht im Nominativ."
+                - gruppe: -1
+                  wahl: wort
+                  message: "Kein Wort steht im Nominativ. -mus heißt „wir“: Das Subjekt steckt im Prädikat."
+              regel: "Frag: Wer zeigt? (Endung -mus) Wen oder was? Wem?"
+              deutsch: Wir zeigen den Freunden das Landhaus.
+        examples:
+          accepted:
+            - { answer: { wahl: [praedikat, subjekt, akkobjekt] }, seed: 1 }
+            - { answer: { wahl: [datobjekt, akkobjekt, praedikat], subjekt: steckt }, seed: 3 }
+          rejected:
+            - { answer: { wahl: [praedikat, subjekt, datobjekt] }, seed: 1 }
+            - { answer: { wahl: [subjekt, subjekt, akkobjekt, praedikat] }, seed: 2 }
+      - type: language-task
+        id: obj-waehlen
+        task: Welche Form passt? Wähle.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "Puer [mercātōrī] respondet."
+            source: "respondēre (antworten): Wem antwortet der Junge?"
+            distractors: [[mercātōrem]]
+            mistakes:
+              - answer: mercātōrem
+                message: "respondēre steht mit dem Dativ (Wem?). -em ist Akkusativ; der Dativ der 3. Deklination endet auf -ī, wie patrī."
+          - target: "Servus [cistam] portat."
+            source: "portāre (tragen): Was trägt der Sklave?"
+            distractors: [[cistae]]
+            mistakes:
+              - answer: cistae
+                message: "Gefragt ist „Wen oder was trägt er?“: der Akkusativ. In der a-Deklination endet er auf -am, wie puellam."
+          - target: "Pater [fīliae] vīllam mōnstrat."
+            source: "mōnstrāre (zeigen): Wer bekommt etwas gezeigt?"
+            distractors: [[fīliam]]
+            mistakes:
+              - answer: fīliam
+                message: "Gefragt ist „Wem zeigt er etwas?“: der Dativ. In der a-Deklination endet der Dativ Singular auf -ae."
+          - target: "Puella [ventum] timet."
+            source: "timēre (fürchten): Was fürchtet das Mädchen?"
+            distractors: [[ventō]]
+            mistakes:
+              - answer: ventō
+                message: "Gefragt ist „Wen oder was fürchtet sie?“: der Akkusativ. In der o-Deklination endet er auf -um, wie amīcum."
+        explanation: Das Prädikat entscheidet, welche Objekte es braucht. Die Endung zeigt den Fall.
+      - type: multiple-choice
+        id: obj-alle
+        text: Welche Formen können ein Dativobjekt sein? Kreuze alle an.
+        options:
+          - text: cistam
+            correct: false
+            info: "-am ist Akkusativ Singular der a-Deklination."
+          - text: puerō
+            correct: true
+            info: "-ō ist in der o-Deklination Dativ oder Ablativ Singular."
+          - text: mercātōrī
+            correct: true
+            info: "-ī ist in der 3. Deklination Dativ Singular."
+          - text: servōs
+            correct: false
+            info: "-ōs ist Akkusativ Plural der o-Deklination."
+          - text: patrem
+            correct: false
+            info: "-em ist Akkusativ Singular der 3. Deklination."
+          - text: fīliae
+            correct: true
+            info: "-ae kann Gen. Sg., Dat. Sg. oder Nom. Pl. sein. Als Dativ ist es möglich."
+        explanation: >-
+          Dativ Singular: a-Deklination -ae, o-Deklination -ō, 3. Deklination -ī. Ob eine Form im Satz wirklich Dativ
+          ist, zeigt die Frage „Wem?“.
+      - type: single-choice
+        id: obj-dativ
+        text: "„Puerī patrī respondent.“ Welches Wort ist das Dativobjekt?"
+        options:
+          - text: patrī
+            correct: true
+            info: "patrī ist der Dativ der 3. Deklination (-ī): Wem antworten sie?"
+          - text: puerī
+            correct: false
+            info: "puerī kann Gen. Sg. oder Nom. Pl. sein. Hier ist es Nominativ Plural und passt zu respondent (-nt): das Subjekt."
+          - text: respondent
+            correct: false
+            info: "respondent ist ein Verb mit Personalendung: das Prädikat."
+        explanation: >-
+          Die Jungen antworten dem Vater. Gleiche Endung -ī, verschiedene Fälle: In der o-Deklination ist -ī Nom. Pl.
+          oder Gen. Sg., in der 3. Deklination Dativ Singular.
+      - type: language-task
+        id: obj-uebersetzen
+        task: "Am Strand: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Servus mercātōrī nāvem mōnstrat.
+            source: Der Sklave zeigt dem Händler (das|ein) Schiff.
+            accepted:
+              [
+                Dem Händler zeigt der Sklave das Schiff.,
+                Dem Händler zeigt der Sklave ein Schiff.,
+                Der Sklave zeigt das Schiff dem Händler.,
+                Der Sklave zeigt ein Schiff dem Händler.,
+              ]
+            mistakes:
+              - answer: Der Händler zeigt dem Sklaven das Schiff.
+                message: "servus ist der Nominativ: Der Sklave zeigt. mercātōrī ist Dativ: Wem zeigt er es? Dem Händler."
+          - target: Amīcōs vocāmus.
+            source: Wir rufen die Freunde.
+            mistakes:
+              - answer: Die Freunde rufen uns.
+                message: "amīcōs ist Akkusativ Plural: Sie werden gerufen. Das Subjekt steckt in -mus: wir."
+          - target: Pater Titō cistam mōnstrat.
+            source: Der Vater zeigt Titus (die|eine) Kiste.
+            accepted: [Dem Titus zeigt der Vater die Kiste., Dem Titus zeigt der Vater eine Kiste.]
+            mistakes:
+              - answer: Titus zeigt dem Vater die Kiste.
+                message: "pater ist Nominativ: Der Vater zeigt. Titō ist Dativ (o-Deklination -ō): Wem zeigt er die Kiste?"
+        explanation: >-
+          Erst Prädikat und Subjekt, dann die Objekte: „Wen oder was?“ für den Akkusativ, „Wem?“ für den Dativ.
+      - type: text
+        text: >-
+          Der Seemann bringt Neuigkeiten: Das Schiff von Claudias Vater kommt bald. Aber wann, und wo legt es an? Auf
+          der nächsten Seite lernst du die Bausteine für Ort, Zeit, Art und Grund kennen: die adverbialen Bestimmungen.

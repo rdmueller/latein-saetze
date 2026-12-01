@@ -1,0 +1,333 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adverbialsätze im Indikativ
+description: "Nebensätze mit postquam, dum, quod, quia und quamquam als temporal, kausal oder konzessiv bestimmen und übersetzen."
+competencies: [adverbialsaetze-indikativ]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Sturm
+    blocks:
+      - type: text
+        text: >-
+          Der Steuermann erzählt weiter: Mitten auf dem Meer kam ein Sturm. Claudia und Titus hören gespannt zu.
+
+
+          Nach dieser Seite kannst du bestimmen, was ein Nebensatz angibt: eine **Zeit**, einen **Grund** oder einen
+          **Gegengrund**. Auf der Seite davor hast du Haupt- und Nebensatz unterschieden.
+      - type: single-choice
+        id: as-einstieg
+        text: "„Quamquam ventus magnus erat, nautae nāvigāvērunt.“ (Der Wind war stark; die Seeleute segelten.) Was bedeutet quamquam hier?"
+        options:
+          - text: weil
+            correct: false
+            info: "Ein starker Wind ist kein Grund zum Segeln. „Weil“ passt nicht zum Sinn."
+          - text: obwohl
+            correct: true
+            info: "Der Wind spricht gegen das Segeln, und sie segeln trotzdem: obwohl."
+          - text: nachdem
+            correct: false
+            info: "Der Wind war während der Fahrt da, nicht vorher vorbei. „Nachdem“ passt nicht."
+        explanation: >-
+          Der Nebensatz nennt einen Umstand, der gegen die Handlung spricht. Trotzdem geschieht sie: quamquam heißt
+          „obwohl“.
+  - type: section
+    id: satzbild
+    title: Wann? Warum? Trotz welchen Umstands?
+    blocks:
+      - type: text
+        text: >-
+          Ein Nebensatz mit einer Subjunktion dockt im Hauptsatz meist als **adverbiale Bestimmung** an. Er heißt dann
+          **Adverbialsatz**. Die Subjunktion zeigt seine **Sinnrichtung**: Gibt er eine Zeit an (temporal), einen Grund
+          (kausal) oder einen Gegengrund (konzessiv)? Die Frage im Satzbild sagt es dir.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Quia tempestās erat
+              rolle: adverbiale
+              frage: Warum? (kausal)
+              nebensatz:
+                - text: Quia
+                  rolle: subjunktion
+                - text: tempestās
+                  rolle: subjekt
+                - text: erat
+                  rolle: praedikat
+            - text: nautae
+              rolle: subjekt
+            - text: timēbant
+              rolle: praedikat
+          deutsch: Weil Sturm herrschte, fürchteten sich die Seeleute.
+          texte:
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Quia tempestās erat, nautae timēbant.“ (Weil Sturm herrschte, fürchteten sich die Seeleute.): Kern
+          des Hauptsatzes ist timēbant mit dem Subjekt nautae. Der Nebensatz „quia tempestās erat“ dockt als ein
+          Baustein an (Warum? kausal); er hat den eigenen Kern erat mit dem Subjekt tempestās.
+      - type: table
+        caption: Subjunktionen und ihre Sinnrichtung
+        header: [Subjunktion, "Bedeutung – Sinnrichtung"]
+        rows:
+          - [postquam, "nachdem – temporal (Zeit)"]
+          - [dum, "während – temporal (Zeit)"]
+          - ["quod, quia", "weil – kausal (Grund)"]
+          - [quamquam, "obwohl – konzessiv (Gegengrund)"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Zwei Besonderheiten beim Übersetzen: Nach postquam steht im Lateinischen das Perfekt; im Deutschen nimmst
+              du das Plusquamperfekt („nachdem sie … hatten“). Nach dum steht meist das Präsens, auch in einer Erzählung
+              in der Vergangenheit: „Dum servī dormiunt, pater labōrāvit.“ heißt „Während die Sklaven schliefen,
+              arbeitete der Vater.“
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: qu wie „kw“ (quamquam wie „kwamkwam“, quia wie „kwia“).
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: postquam
+            source: nachdem
+          - target: dum
+            source: während
+          - target: quod
+            source: weil
+          - target: quia
+            source: weil
+          - target: tempestās, tempestātis
+            source: der Sturm
+            gender: f
+          - target: quamquam
+            source: obwohl
+          - target: appārēre, appāreō, appāruī
+            source: erscheinen, auftauchen
+          - target: servāre, servō, servāvī
+            source: retten
+          - target: timēre, timeō, timuī
+            source: fürchten
+            note: "ohne Objekt: sich fürchten"
+          - target: cantāre, cantō, cantāvī
+            source: singen
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: as-subjunktion
+        text: Was bedeutet die Subjunktion, und welche Sinnrichtung zeigt sie? Ordne zu.
+        pairs:
+          - left: postquam
+            right: nachdem – Zeit
+          - left: dum
+            right: während – Zeit
+          - left: quia
+            right: weil – Grund
+          - left: quamquam
+            right: obwohl – Gegengrund
+        explanation: >-
+          postquam und dum sind temporal, quia (wie quod) ist kausal, quamquam ist konzessiv.
+      - type: vue-component
+        component: Satzglieder
+        id: as-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Quia pater adest
+                  loesung: adverbiale
+                - text: Claudia
+                  loesung: subjekt
+                - text: cantat
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Warum singt sie?"
+              regel: "Ein Nebensatz mit Subjunktion dockt meist als adverbiale Bestimmung an. Frag: Wann? Warum? Trotz welchen Umstands?"
+              deutsch: Weil der Vater da ist, singt Claudia.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Gubernātor
+                  loesung: subjekt
+                - text: nāvem
+                  loesung: akkobjekt
+                - text: servāvit
+                  loesung: praedikat
+                - text: quamquam tempestās erat
+                  loesung: adverbiale
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 3
+                  wahl: akkobjekt
+                  message: "Ein Nebensatz mit Subjunktion antwortet hier nicht auf „Wen oder was?“, sondern sagt, trotz welchen Umstands etwas geschieht."
+              regel: "Der Nebensatz steht hinten, dockt aber genauso als adverbiale Bestimmung an."
+              deutsch: Der Steuermann rettete das Schiff, obwohl Sturm herrschte.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Dum puerī dormiunt
+                  loesung: adverbiale
+                - text: pater
+                  loesung: subjekt
+                - text: cistās
+                  loesung: akkobjekt
+                - text: parāvit
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Wann bereitete er vor?"
+                - gruppe: 2
+                  wahl: subjekt
+                  message: "-ās ist Akkusativ Plural der a-Deklination. Das Subjekt des Hauptsatzes passt zu -t (Singular)."
+              regel: "Erst den Nebensatz als Baustein abtrennen, dann die Satzglieder des Hauptsatzes bestimmen."
+              deutsch: Während die Jungen schliefen, bereitete der Vater die Kisten vor.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Postquam nāvis appāruit
+                  loesung: adverbiale
+                - text: Claudia
+                  loesung: subjekt
+                - text: clāmāvit
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: akkobjekt
+                  message: "Frag, worauf der Nebensatz antwortet: „Wen oder was?“ oder „Wann?“"
+              regel: "Ein Adverbialsatz dockt als adverbiale Bestimmung an. Die Subjunktion zeigt die Frage."
+              deutsch: Nachdem das Schiff aufgetaucht war, rief Claudia.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Titus
+                  loesung: subjekt
+                - text: rīdēbat
+                  loesung: praedikat
+                - text: quia gubernātor cantābat
+                  loesung: adverbiale
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 2
+                  wahl: subjekt
+                  message: "Im Nebensatz steht ein Nominativ, aber er ist das Subjekt des Nebensatzes. Der Hauptsatz hat sein eigenes Subjekt. Frag: Warum lachte er?"
+              regel: "Der Hauptsatz hat sein eigenes Subjekt. Der Nebensatz ist als Ganzes ein Baustein."
+              deutsch: Titus lachte, weil der Steuermann sang.
+        examples:
+          accepted:
+            - { answer: { wahl: [adverbiale, subjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [subjekt, praedikat, adverbiale] }, seed: 5 }
+          rejected:
+            - { answer: { wahl: [subjekt, subjekt, praedikat] }, seed: 1 }
+            - { answer: { wahl: [subjekt, praedikat, subjekt] }, seed: 5 }
+      - type: language-task
+        id: as-waehlen
+        task: Welche Subjunktion passt zum Sinn? Wähle.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "[Quamquam] ventus magnus erat, nautae nāvigāvērunt."
+            source: "… der Wind stark war, segelten die Seeleute."
+            distractors: [[Quia]]
+            mistakes:
+              - answer: Quia
+                message: "quia heißt „weil“ und nennt einen Grund. Ein starker Wind spricht aber gegen das Segeln: Gesucht ist ein Gegengrund."
+          - target: "[Postquam] nāvem parāvērunt, nautae nāvigāvērunt."
+            source: "… sie das Schiff vorbereitet hatten, segelten die Seeleute."
+            distractors: [[Quamquam]]
+            mistakes:
+              - answer: Quamquam
+                message: "quamquam nennt einen Gegengrund. Hier geschieht eins nach dem anderen: Gesucht ist „nachdem“."
+          - target: "Gubernātor clāmat, [quod] ventus magnus est."
+            source: "Der Steuermann ruft, … der Wind stark ist."
+            distractors: [[quamquam]]
+            mistakes:
+              - answer: quamquam
+                message: "quamquam heißt „obwohl“. Der Wind ist aber der Grund für das Rufen: Gesucht ist „weil“."
+          - target: "[Dum] gubernātor labōrat, nautae dormiēbant."
+            source: "… der Steuermann arbeitet, schliefen die Seeleute."
+            distractors: [[Postquam]]
+            mistakes:
+              - answer: Postquam
+                message: "postquam heißt „nachdem“: eins nach dem anderen. Hier geschieht beides gleichzeitig: dum „während“."
+        explanation: "Die Subjunktion muss zur Sinnrichtung passen: Zeit, Grund oder Gegengrund."
+      - type: single-choice
+        id: as-sinn
+        text: "„Quamquam nautae fessī erant, labōrāvērunt.“ Welche Sinnrichtung hat der Nebensatz?"
+        options:
+          - text: temporal (Zeit)
+            correct: false
+            info: "Temporal wäre postquam oder dum: wann etwas geschieht."
+          - text: kausal (Grund)
+            correct: false
+            info: "Müde sein ist kein Grund zu arbeiten. Kausal wäre quod oder quia."
+          - text: konzessiv (Gegengrund)
+            correct: true
+            info: "quamquam „obwohl“: Die Müdigkeit spricht dagegen, und sie arbeiten trotzdem."
+        explanation: Obwohl die Seeleute müde waren, arbeiteten sie. quamquam leitet einen konzessiven Nebensatz ein.
+      - type: true-false
+        id: as-wahr
+        text: "quod und quia bedeuten beide „weil“."
+        answer: true
+        hint: "Schau in die Tabelle der Subjunktionen."
+        explanation: Beide leiten einen kausalen Nebensatz ein und werden mit „weil“ übersetzt.
+      - type: language-task
+        id: as-uebersetzen
+        task: "Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Quia ventus magnus erat, nautae nōn dormiēbant.
+            source: Weil der Wind (stark|groß) war, schliefen die Seeleute nicht.
+            mistakes:
+              - answer: Obwohl der Wind stark war, segelte der Vater nicht.
+                message: "quia heißt „weil“: Der Wind ist der Grund."
+          - target: Dum Titus dormit, Claudia cantat.
+            source: Während Titus schläft, singt Claudia.
+            accepted: [Claudia singt, während Titus schläft.]
+            mistakes:
+              - answer: Weil Titus schläft, singt Claudia.
+                message: "dum heißt „während“: temporal. „weil“ hieße quod oder quia."
+          - target: Postquam nautae nāvem servāvērunt, gaudēbant.
+            source: Nachdem die Seeleute das Schiff gerettet hatten, freuten sie sich.
+            mistakes:
+              - answer: Nachdem die Seeleute das Schiff retteten, freuten sie sich.
+                message: "Nach postquam steht das Perfekt; im Deutschen nimmst du das Plusquamperfekt: gerettet hatten."
+        explanation: Bestimme zuerst die Subjunktion und ihre Sinnrichtung, dann übersetze Haupt- und Nebensatz.
+      - type: text
+        text: >-
+          Das Schiff ist gerettet. Claudias Vater plant schon die nächste Fahrt: „Wenn der Wind gut ist, segeln wir.“ Auf
+          der nächsten Seite lernst du solche Bedingungen mit sī und nisi kennen.

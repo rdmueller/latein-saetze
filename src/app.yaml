@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/satzlehre
+title: Sätze bauen und zerlegen
+intro: >-
+  Ein lateinischer Satz ist um sein Prädikat gebaut: Die anderen Satzglieder docken daran an wie Bausteine, und du
+  findest sie mit Fragen wie „Wer oder was?“ oder „Wen oder was?“. Im Satzbild siehst du, was woran hängt. Die
+  Beispiele spielen im Hafen von Ostia, dem Hafen des alten Rom. Die Personen und ihre Geschichte sind erfunden. Für Latein als zweite
+  Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+chapters: [praedikat, zusammen, satz-im-satz]

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Prädikat und seine Bausteine
+summary: >-
+  Prädikat, Subjekt, Objekte, adverbiale Bestimmungen und Prädikatsnomen: Satzglieder mit Fragen finden und im
+  Satzbild an das Prädikat andocken. Dazu die drei Satzarten.
+pages: [das-brauchst-du, subjekt-und-praedikat, objekte, adverbiale-bestimmung, praedikatsnomen, satzarten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /praedikat/subjekt-und-praedikat/#sp-bausteine
+        - /praedikat/subjekt-und-praedikat/#sp-bausteine
+        - /praedikat/objekte/#obj-bausteine
+    - exercises:
+        - /praedikat/objekte/#obj-alle
+        - /praedikat/adverbiale-bestimmung/#adv-bausteine
+        - /praedikat/adverbiale-bestimmung/#adv-fragen
+    - exercises:
+        - /praedikat/praedikatsnomen/#pn-bausteine
+        - /praedikat/praedikatsnomen/#pn-waehlen
+        - /praedikat/satzarten/#sa-bausteine
+        - /praedikat/satzarten/#sa-wer

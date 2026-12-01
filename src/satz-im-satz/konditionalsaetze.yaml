@@ -1,0 +1,341 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Konditionalsätze (Realis)
+description: "Bedingungen mit sī und nisi im Indikativ (Realis) erkennen und übersetzen."
+competencies: [konditionalsaetze]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die nächste Fahrt
+    blocks:
+      - type: text
+        text: >-
+          Claudias Vater plant schon die nächste Fahrt. Er erklärt dem Steuermann seine Regel: unter welcher Bedingung sie
+          losfahren.
+
+
+          Nach dieser Seite kannst du ein **Bedingungsgefüge** mit sī oder nisi erkennen und übersetzen. Auf der Seite
+          davor hast du Nebensätze für Zeit, Grund und Gegengrund kennengelernt.
+      - type: single-choice
+        id: ks-einstieg
+        text: "Der Vater sagt: „Sī ventus bonus est, nāvigāmus.“ (sī: wenn) Wann segeln sie?"
+        options:
+          - text: auf jeden Fall
+            correct: false
+            info: "Der Nebensatz mit sī stellt eine Bedingung: Das Segeln hängt vom Wind ab."
+          - text: nur, wenn der Wind gut ist
+            correct: true
+            info: "sī heißt „wenn, falls“: Der gute Wind ist die Bedingung für das Segeln."
+          - text: weil der Wind gut ist
+            correct: false
+            info: "„weil“ hieße quod oder quia. sī nennt keinen Grund, sondern eine Bedingung."
+        explanation: >-
+          Der Nebensatz mit sī nennt eine Bedingung. Ob der Wind gut ist, lässt der Satz offen.
+  - type: section
+    id: satzbild
+    title: Wenn – dann
+    blocks:
+      - type: text
+        text: >-
+          Ein Nebensatz mit **sī** „wenn, falls“ nennt eine **Bedingung**; der Hauptsatz sagt, was dann geschieht.
+          Zusammen heißen sie **Bedingungsgefüge** (Konditionalsatz). **nisi** heißt „wenn nicht“. Im Satzbild dockt der
+          Nebensatz als adverbiale Bestimmung an und antwortet auf „Unter welcher Bedingung?“.
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Sī pater adest
+              rolle: adverbiale
+              frage: Unter welcher Bedingung?
+              nebensatz:
+                - text: Sī
+                  rolle: subjunktion
+                - text: pater
+                  rolle: subjekt
+                - text: adest
+                  rolle: praedikat
+            - text: Claudia
+              rolle: subjekt
+            - text: gaudet
+              rolle: praedikat
+          deutsch: Wenn der Vater da ist, freut sich Claudia.
+          texte: &satzbild-texte
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+        nojs: >-
+          Satzbild zu „Sī pater adest, Claudia gaudet.“ (Wenn der Vater da ist, freut sich Claudia.): Kern des
+          Hauptsatzes ist gaudet mit dem Subjekt Claudia. Der Nebensatz „sī pater adest“ dockt als ein Baustein an
+          (Unter welcher Bedingung?); er hat den eigenen Kern adest mit dem Subjekt pater.
+      - type: text
+        text: >-
+          Stehen beide Prädikate im **Indikativ** (der normalen Form, die du kennst), heißt das Bedingungsgefüge
+          **Realis**: Der Sprecher lässt offen, ob die Bedingung erfüllt ist, und hält sie für wirklich möglich. Du übersetzt beide Teile mit dem Indikativ.
+      - type: table
+        caption: Bedingungen mit sī und nisi
+        header: [Subjunktion, Bedeutung]
+        rows:
+          - [sī, "wenn, falls"]
+          - [nisi, "wenn nicht"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              nisi enthält das „nicht“ schon: „Nisi pater adest, …“ heißt „Wenn der Vater nicht da ist, …“. Und in einem
+              Bedingungsgefüge heißt sī „wenn, falls“, nicht „ob“: Es stellt eine Bedingung, keine Frage.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k, v wie w. sī spricht man mit langem i.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: sī
+            source: wenn, falls
+          - target: nisi
+            source: wenn nicht
+          - target: nōn
+            source: nicht
+          - target: adesse, adsum
+            source: da sein
+          - target: venīre, veniō
+            source: kommen
+          - target: nāvigāre, nāvigō
+            source: segeln
+          - target: bonus, bona, bonum
+            source: gut
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        component: Satzglieder
+        id: ks-bausteine
+        props:
+          rollen: { data: rollen }
+          texte:
+            subjektFrage: "Steht das Subjekt als eigenes Wort im Satz?"
+            subjektWort: ja, als eigenes Wort
+            subjektPraedikat: nein, es steckt im Prädikat
+            hs: Hauptsatz
+            ns: Nebensatz
+            andocken: "An welchem Wort hängt {wort}?"
+            stand: "Deine Wahl: {liste}"
+            offen: noch offen
+            tastatur: "Mit der Tastatur: Tab springt zur nächsten Wortgruppe, die Pfeiltasten wählen."
+            ohne: Wähle erst für jede Wortgruppe etwas aus.
+            kern: "Kern:"
+            deutsch: "Deutsch:"
+            legende: Legende
+            nebensatz: Nebensatz
+            eingerueckt: "Eingerückt geschrieben:"
+          tasks:
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Sī amīcī veniunt,
+                  loesung: ns
+                - text: Titus gaudet
+                  loesung: hs
+              falsch:
+                - gruppe: 0
+                  wahl: hs
+                  message: "Dieser Teil beginnt mit einer Subjunktion (wenn): Er nennt eine Bedingung und kann nicht allein stehen."
+              regel: "Der Teil mit sī oder nisi ist der Nebensatz, der andere der Hauptsatz."
+              deutsch: Wenn die Freunde kommen, freut sich Titus.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Sī ventus bonus est
+                  loesung: adverbiale
+                - text: nautae
+                  loesung: subjekt
+                - text: nāvigant
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 0
+                  wahl: subjekt
+                  message: "Im Nebensatz steht ein eigenes Subjekt. Der ganze Nebensatz ist aber ein Baustein des Hauptsatzes. Frag: Unter welcher Bedingung segeln sie?"
+              regel: "Ein Nebensatz mit sī dockt als adverbiale Bestimmung an: Unter welcher Bedingung?"
+              deutsch: Wenn der Wind gut ist, segeln die Seeleute.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Nisi gubernātor adest
+                  loesung: adverbiale
+                - text: nāvem
+                  loesung: akkobjekt
+                - text: nōn parāmus
+                  loesung: praedikat
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              subjektFrage: true
+              steckt: "steckt in -mus: wir"
+              falsch:
+                - gruppe: 1
+                  wahl: subjekt
+                  message: "-em ist in der 3. Deklination Akkusativ Singular, wie patrem. Frag: Wen oder was bereiten wir vor?"
+                - gruppe: -1
+                  wahl: wort
+                  message: "Im Hauptsatz steht kein Nominativ. -mus heißt „wir“: Das Subjekt steckt im Prädikat."
+              regel: "Erst den Nebensatz als Baustein abtrennen, dann im Hauptsatz Prädikat, Subjekt und Objekt suchen."
+              deutsch: Wenn der Steuermann nicht da ist, bereiten wir das Schiff nicht vor.
+            - modus: rolle
+              auftrag: "Bestimme die Satzglieder des Hauptsatzes. Der Nebensatz ist ein Baustein."
+              gruppen:
+                - text: Claudia
+                  loesung: subjekt
+                - text: cantat
+                  loesung: praedikat
+                - text: sī pater nāvigat
+                  loesung: adverbiale
+              wahl: [praedikat, subjekt, akkobjekt, adverbiale]
+              falsch:
+                - gruppe: 2
+                  wahl: akkobjekt
+                  message: "Der Nebensatz antwortet nicht auf „Wen oder was?“, sondern auf „Unter welcher Bedingung?“."
+              regel: "Auch hinten dockt ein Nebensatz mit sī als adverbiale Bestimmung an."
+              deutsch: Claudia singt, wenn der Vater segelt.
+            - modus: ebene
+              auftrag: Hauptsatz oder Nebensatz? Wähle für jeden Teil.
+              gruppen:
+                - text: Nautae timent,
+                  loesung: hs
+                - text: nisi gubernātor adest
+                  loesung: ns
+              falsch:
+                - gruppe: 1
+                  wahl: hs
+                  message: "Dieser Teil beginnt mit einer Subjunktion (wenn nicht): Nebensatz."
+              regel: "nisi ist wie sī eine Subjunktion: Sie leitet einen Nebensatz ein."
+              deutsch: Die Seeleute fürchten sich, wenn der Steuermann nicht da ist.
+        examples:
+          accepted:
+            - { answer: { wahl: [ns, hs] }, seed: 1 }
+            - { answer: { wahl: [adverbiale, akkobjekt, praedikat], subjekt: steckt }, seed: 3 }
+          rejected:
+            - { answer: { wahl: [hs, hs] }, seed: 1 }
+            - { answer: { wahl: [adverbiale, subjekt, praedikat], subjekt: wort }, seed: 3 }
+      - type: language-task
+        id: ks-waehlen
+        task: sī oder nisi? Wähle, was zum Sinn passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - target: "[Sī] ventus bonus est, nāvigāmus."
+            source: "… der Wind gut ist, segeln wir."
+            distractors: [[Nisi]]
+            mistakes:
+              - answer: Nisi
+                message: "nisi heißt „wenn nicht“. Bei gutem Wind segelt man: Gesucht ist „wenn“."
+          - target: "[Nisi] gubernātor adest, nōn nāvigāmus."
+            source: "… der Steuermann da ist, segeln wir nicht."
+            distractors: [[Sī]]
+            mistakes:
+              - answer: Sī
+                message: "Mit sī hieße es „Wenn der Steuermann da ist, segeln wir nicht“. Gesucht ist „wenn nicht“."
+          - target: "Nautae timent, [sī] tempestās est."
+            source: "Die Seeleute fürchten sich, … Sturm ist."
+            distractors: [[nisi]]
+            mistakes:
+              - answer: nisi
+                message: "Mit nisi hieße es „wenn kein Sturm ist“. Angst haben sie aber bei Sturm: „wenn“."
+        explanation: sī heißt „wenn, falls“, nisi heißt „wenn nicht“.
+      - type: single-choice
+        id: ks-sinn
+        text: "Was bedeutet: „Nisi nautae labōrant, nāvis nōn nāvigat.“?"
+        options:
+          - text: Wenn die Seeleute arbeiten, segelt das Schiff nicht.
+            correct: false
+            info: "Hier fehlt das „nicht“ von nisi. Mit sī stünde „wenn die Seeleute arbeiten“."
+          - text: Weil die Seeleute nicht arbeiten, segelt das Schiff nicht.
+            correct: false
+            info: "„weil“ hieße quod oder quia. nisi nennt eine Bedingung, keinen Grund."
+          - text: Wenn die Seeleute nicht arbeiten, segelt das Schiff nicht.
+            correct: true
+            info: "nisi heißt „wenn nicht“: Die Arbeit der Seeleute ist die Bedingung."
+        explanation: nisi „wenn nicht“ nennt eine Bedingung. Ohne die Arbeit der Seeleute segelt das Schiff nicht.
+      - type: true-false
+        id: ks-wahr
+        text: "„Sī ventus bonus est, nāvigāmus.“ sagt sicher, dass der Wind gut ist."
+        answer: false
+        hint: "Was bedeutet sī? Sagt der Satz, wie der Wind ist, oder stellt er eine Bedingung?"
+        explanation: >-
+          sī „wenn, falls“ stellt eine Bedingung. Der Realis lässt offen, ob die Bedingung erfüllt ist. Ob der Wind gut
+          ist, sagt der Satz nicht.
+      - type: language-task
+        id: ks-uebersetzen
+        task: "Die Pläne für die nächste Fahrt: Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Sī ventus bonus est, pater nāvigat.
+            source: (Wenn|Falls) der Wind gut ist, segelt der Vater.
+            mistakes:
+              - answer: Ob der Wind gut ist, segelt der Vater.
+                message: "In einem Bedingungsgefüge heißt sī „wenn, falls“, nicht „ob“."
+          - target: Nisi gubernātor adest, nōn nāvigāmus.
+            source: (Wenn|Falls) der Steuermann nicht da ist, segeln wir nicht.
+            mistakes:
+              - answer: Wenn der Steuermann da ist, segeln wir nicht.
+                message: "nisi enthält das „nicht“: „wenn der Steuermann nicht da ist“."
+          - target: Sī amīcī veniunt, Claudia gaudet.
+            source: (Wenn|Falls) die Freunde kommen, freut sich Claudia.
+            accepted: [Wenn die Freunde kommen, freut Claudia sich., Falls die Freunde kommen, freut Claudia sich.]
+            mistakes:
+              - answer: Weil die Freunde kommen, freut sich Claudia.
+                message: "sī nennt eine Bedingung, keinen Grund: „wenn“."
+        explanation: Im Realis übersetzt du beide Teile mit dem Indikativ.
+  - type: section
+    id: rueckblick
+    title: Dein Satzbild nach Kapitel 3
+    blocks:
+      - type: text
+        text: >-
+          Jetzt kann ein ganzer Satz als Baustein im Satzbild andocken: der Nebensatz mit seinem eigenen Kern. Zusammen
+          mit den Bausteinen aus Kapitel 1 und den Attributen aus Kapitel 2 sieht das so aus:
+      - type: vue-component
+        component: Satzbild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - text: Postquam nāvis appāruit
+              rolle: adverbiale
+              frage: Wann? (temporal)
+              nebensatz:
+                - text: Postquam
+                  rolle: subjunktion
+                - text: nāvis
+                  rolle: subjekt
+                - text: appāruit
+                  rolle: praedikat
+            - text: Claudia
+              rolle: subjekt
+            - text: gubernātōrem
+              rolle: akkobjekt
+            - text: bonum
+              rolle: attribut
+              an: [2]
+            - text: in lītore
+              rolle: adverbiale
+              frage: Wo?
+            - text: salūtāvit
+              rolle: praedikat
+          deutsch: Nachdem das Schiff aufgetaucht war, begrüßte Claudia den guten Steuermann am Strand.
+          texte: *satzbild-texte
+        nojs: >-
+          Satzbild zu „Postquam nāvis appāruit, Claudia gubernātōrem bonum in lītore salūtāvit.“: Kern des Hauptsatzes ist
+          salūtāvit. Daran docken an: der Nebensatz „postquam nāvis appāruit“ (Wann?, mit eigenem Kern appāruit und
+          Subjekt nāvis), Claudia (Subjekt), gubernātōrem (Akkusativobjekt, mit dem Attribut bonum) und in lītore (adverbiale
+          Bestimmung, Wo?).
+      - type: text
+        text: >-
+          Damit kennst du die Bausteine des lateinischen Satzes: den Kern, die Satzglieder, die Attribute und die
+          Nebensätze. Claudia, Titus und der Vater warten jetzt auf guten Wind für die nächste Fahrt.
