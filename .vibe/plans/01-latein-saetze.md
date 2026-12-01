@@ -429,7 +429,7 @@ Lemmata in Wiktionary prüfen; Seiten nach dem Seitenaufbau oben.
 - [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
       Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
